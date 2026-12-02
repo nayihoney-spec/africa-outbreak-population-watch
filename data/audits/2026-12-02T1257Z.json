@@ -5154,7 +5154,7 @@
     "job_id": 143161481231,
     "conclusion": "failure",
     "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/46793446855",
-    "latest_pages_run_id": 46885626772,
+    "latest_pages_run_id": 46886855571,
     "latest_pages_conclusion": "success",
     "outcome": "Latest collector failed only at Surface blocked update;validation,fetch,advisory reads and persistence succeeded. Configured mismatch retained lastgood."
   },
@@ -5189,7 +5189,30 @@
     "snapshot_age_hours": 456.28,
     "snapshot_over_48_hours": true,
     "snapshot_stale_threshold_hours": 48,
-    "stale_transition": false
+    "stale_transition": false,
+    "post_publication_inspection": {
+      "html": {
+        "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
+        "checked_at": "2026-12-02T13:00:33.323987+00:00",
+        "status": 200,
+        "cors": null,
+        "sha256": "aed49bed41807d5ba3e76796da3a86dc3df12bbfe720582382f597a0f45df1fa",
+        "source_exact_match": true,
+        "canonical_url_present": false,
+        "csp_meta": [
+          "<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://ipwho.is https://raw.githubusercontent.com; base-uri 'self'; form-action 'self'; frame-ancestors 'none'\">"
+        ]
+      },
+      "loader": {
+        "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js",
+        "checked_at": "2026-12-02T13:00:41.285451+00:00",
+        "status": 200,
+        "cors": null,
+        "sha256": "a9b5fdbbfa9dd23f9a8ae2d7af73463b4e0876d196f107d2c81387b4ca6da3f9",
+        "source_exact_match": true,
+        "canonical_url_present": true
+      }
+    }
   },
   "validation": {
     "python_unit_tests": "24 passed",
@@ -5282,10 +5305,10 @@
     "evidence": "INSPregistrylatest186unchanged;ministryregistrylatest15Novemberunchanged.KnownrecentPDFsbyte-identical."
   },
   "github_pages_review": {
-    "run_id": 46885626772,
+    "run_id": 46886855571,
     "conclusion": "success",
-    "commit": "a1fc2daad28802f1f97d38b2a8df6c5164c0901a",
-    "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/46885626772",
+    "commit": "bc7bbbd964a097a3d40df26dd104203b1262d1ad",
+    "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/46886855571",
     "outcome": "New canonical commit built/deployed successfully; no Sites redeployment needed."
   },
   "current_run_review": {
@@ -6013,5 +6036,31 @@
       }
     ],
     "status": "resolved; fresh canonical main and commit raw semantically match base revision with CORS*"
+  },
+  "publication_readback": {
+    "checked_at": "2026-12-02T13:00:57.428815+00:00",
+    "github_commit": "bc7bbbd964a097a3d40df26dd104203b1262d1ad",
+    "github_all_seven_semantic_match": true,
+    "public_raw_commit_and_main": [
+      {
+        "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/bc7bbbd964a097a3d40df26dd104203b1262d1ad/data/published.json?t=1796216427.868396",
+        "checked_at": "2026-12-02T13:00:34.159933+00:00",
+        "status": 200,
+        "cors": "*",
+        "sha256": "0d9dedc3964a7a18b924169acc3489752a2dcf356207804cb4c5507eaad96abe",
+        "revision": "f0f75df901c19f38",
+        "semantic_match": true
+      },
+      {
+        "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?t=1796216434.1603806",
+        "checked_at": "2026-12-02T13:00:37.980552+00:00",
+        "status": 200,
+        "cors": "*",
+        "sha256": "0d9dedc3964a7a18b924169acc3489752a2dcf356207804cb4c5507eaad96abe",
+        "revision": "f0f75df901c19f38",
+        "semantic_match": true
+      }
+    ],
+    "status": "passed"
   }
 }
