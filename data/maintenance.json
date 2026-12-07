@@ -3771,7 +3771,7 @@
         "cumulative_cases": 12318,
         "cumulative_deaths": 6056,
         "publication_status": "audit-only,older cutoff",
-        "limitations": "Cover meeting2December distinct from article7December. Page4 title28November but table29November;Recovered3406 matches previously reviewed ministry198 but differs from INSP198 series;no reconciliation inferred. Metadata titleSE14 conflicts with visibleSE47;use visiblecover. Rt and child-death samples have separate dates/definitions and incomplete recent ascertainment;not population estimates.",
+        "limitations": "Cover meeting2December distinct from article7December. Page4 title28November but table29November;Recovered3406 remains a separately dated weekly figure;not merged with the daily series. Metadata titleSE14 conflicts with visibleSE47;use visiblecover. Rt and child-death samples have separate dates/definitions and incomplete recent ascertainment;not population estimates.",
         "outcome": "Weekly provincial197+253+38+9=497 cases and91+145+10=246 deaths agree. Mixed-cutoff contextual material not substituted for daily confirmed totals."
       }
     },
@@ -6485,21 +6485,19 @@
         ]
       },
       "current_run_review": {
-        "checked_at": "2026-12-07T12:47:11.482514+00:00",
-        "run_id": 47766909827,
-        "conclusion": "success",
-        "new_write_status": "pending"
+        "checked_at": "2026-12-07T12:48:37.600447+00:00",
+        "conclusion": "failure",
+        "new_write_status": "clean-recovery-pending"
       },
       "transient_failure_current_run": {
-        "checked_at": "2026-12-07T00:57:15.998211+00:00",
-        "run_id": 47725676487,
-        "conclusion": "failure",
-        "commit": "4bbde335b660ec7c3b073901f939bc691033bdc3",
-        "job_id": 146323275842,
-        "error": [
-          "2026-12-07T00:56:27.0686043Z ##[error]Deployment failed, try again later."
+        "run_id": 47823730438,
+        "job_id": 146644532248,
+        "errors": [
+          "2026-12-07T12:47:55.1965211Z ##[error]Fetching artifact metadata failed. Is githubstatus.com reporting issues with API requests, Pages, or Actions? Please re-run the deployment at a later time.",
+          "2026-12-07T12:47:55.3277832Z ##[error]Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later.",
+          "2026-12-07T12:47:55.3282005Z ##[error]Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
         ],
-        "recovery": "New metadata receipt commit triggers clean Pages run;canonical unchanged. Current raw and native Sites checks pass;Pages recovery pending."
+        "commit": "6ebae579d354592df8070b672f2b423a50e00729"
       }
     },
     "current_run_review": {
