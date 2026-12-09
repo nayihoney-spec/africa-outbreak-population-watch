@@ -5,7 +5,7 @@ const record=Object.freeze({
  id:'us-cdc-drc-attestation',country:'US',
  source:'https://www.cdc.gov/port-health/legal-authorities/attestation-order.html',
  order:'https://www.cdc.gov/port-health/media/pdfs/2026/10/CDC-Ebola-Attestation-Order-Signed.pdf',
- effective_at:'2026-11-03T23:59:00-05:00',source_updated_at:'2026-11-03',checked_at:'2026-11-04',review_by:'2026-12-18'
+ effective_at:'2026-11-03T23:59:00-05:00',source_updated_at:'2026-12-09',checked_at:'2026-12-10T02:52:30+08:00',review_by:'2026-12-18'
 });
 const copy={
  en:{title:'US entry / transit by air: CDC attestation',separate:'Separate from the US travel advisory for DRC.',scope:'Before boarding a flight from any foreign country to the US, everyone onboard, including US citizens and crew, must attest to no presence in DRC in the preceding 21 days, unless exempt. US connections count even without leaving the aircraft.',wait:'DRC airport transit counts even without disembarking. Departure from DRC is Day 0; Day 1 is the first full day outside DRC. Boarding may begin on Day 22, subject to other requirements.',exceptions:'Exceptions: US-government-authorized Ebola medical transport following CDC guidance, or an individual exemption issued by CDC for humanitarian or other important government considerations. Exemptions are not automatic.',limits:'This order covers air travel, not land or seaport entry; overflights without landing are excluded. Check the CDC and your airline before travel.',effective:'Effective for flights departing from',updated:'CDC page updated',checked:'Site checked',validity:'Order ends on December 18, 2026, or earlier if rescinded or modified. Check for extensions or changes.',source:'CDC instructions and FAQs',order:'Signed amended order (PDF)',review:'This dated summary needs a fresh check. Do not assume the order remains unchanged or in force.'},
@@ -19,7 +19,7 @@ const copy={
  pt:{title:'Entrada / conexão aérea nos EUA: declaração CDC',separate:'Exigência distinta do aviso de viagem dos EUA para a RDC.',scope:'Antes de um voo de qualquer país estrangeiro aos EUA, todos a bordo, incluindo cidadãos americanos e tripulantes, devem declarar que não estiveram na RDC nos 21 dias anteriores, salvo isenção. Inclui conexões nos EUA, mesmo sem desembarque.',wait:'Conexões em aeroportos da RDC contam, mesmo sem desembarque. A saída da RDC é o dia 0; o primeiro dia civil completo fora é o dia 1. O embarque pode ocorrer a partir do dia 22, cumpridos os demais requisitos.',exceptions:'Exceções: transporte médico de pacientes com Ebola autorizado pelo governo dos EUA e conforme as orientações CDC, ou isenção individual emitida pelos CDC por motivos humanitários ou outras considerações governamentais importantes. As isenções não são automáticas.',limits:'Esta ordem abrange viagens aéreas, não entradas terrestres ou marítimas; sobrevoos sem pouso estão excluídos. Consulte os CDC e a companhia aérea antes da viagem.',effective:'Aplica-se a voos com partida a partir de',updated:'Página CDC atualizada',checked:'Verificado pelo site',validity:'A ordem termina em 18 de dezembro de 2026, ou antes se revogada ou alterada. Verifique prorrogações ou alterações.',source:'Orientações e perguntas frequentes CDC',order:'Ordem alterada assinada (PDF)',review:'Este resumo datado precisa de nova verificação. Não presuma que a ordem permanece inalterada ou em vigor.'}
 };
 function needsReview(now=Date.now()){
- const checked=Date.parse(record.checked_at+'T00:00:00Z');
+ const checked=Date.parse(record.checked_at.length===10?record.checked_at+'T00:00:00Z':record.checked_at);
  return now<checked||now-checked>=48*3600000||now>=Date.parse(record.review_by+'T00:00:00Z');
 }
 function row(language,now=Date.now()){
@@ -39,3 +39,4 @@ function row(language,now=Date.now()){
 }
 global.AOPWEntryRequirements={record,copy,needsReview,row};
 })(globalThis);
+
