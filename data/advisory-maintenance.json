@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T00:43:24.199221+00:00",
+  "checked_at": "2026-12-10T06:45:52.332879+00:00",
   "passed": [
     "US",
     "GB",
@@ -10,7 +10,7 @@
     "SG"
   ],
   "blocked": {
-    "AU": "Official response HTTP403 "
+    "AU": "Official response HTTP0 curl: (28) Operation timed out after 25000 milliseconds with 0 bytes received\n"
   },
   "unconfigured": [
     "FR",
@@ -127,13 +127,42 @@
   },
   "outcome": "7destination adapters passed;AU direct403 recovered with fresh official destination body;8verified/8pending. No alert grades or official update dates changed.",
   "manual_review": {
-    "checked_at": "2026-12-10T00:43:24.301154+00:00",
+    "checked_at": "2026-12-10T06:45:52.405348+00:00",
     "AU": {
       "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
       "evidence": "Overall: Do not travel; Updated:05 December2026; Stillcurrent:10 December2026",
-      "retrieval_reference": "turn464059037view0",
-      "content_verified": true
+      "retrieval_reference": "turn289617357view0",
+      "content_verified": true,
+      "direct_attempt": {
+        "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+        "checked_at": "2026-12-10T06:44:46.815027+00:00",
+        "status": 0,
+        "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0,
+        "error": "curl: (28) Operation timed out after 25000 milliseconds with 0 bytes received\n",
+        "attempts": [
+          {
+            "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+            "checked_at": "2026-12-10T06:44:21.802121+00:00",
+            "status": 0,
+            "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size": 0,
+            "error": "curl: (28) Operation timed out after 25000 milliseconds with 0 bytes received\n"
+          },
+          {
+            "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+            "checked_at": "2026-12-10T06:44:46.815027+00:00",
+            "status": 0,
+            "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size": 0,
+            "error": "curl: (28) Operation timed out after 25000 milliseconds with 0 bytes received\n"
+          }
+        ]
+      }
     },
-    "outcome": "Seven adapters passed;AU fresh official body recovered;8verified/8pending. Grades and officialdates unchanged."
+    "outcome": "7destination adapters passed;AU recovered fromfresh officialbody. 8verified/8pending;no grade/date changes."
   }
 }
