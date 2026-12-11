@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-11T12:49:46.705497+00:00",
+  "checked_at": "2026-12-11T18:47:36.493408+00:00",
   "passed": [
     "US",
     "GB",
     "CA",
     "CN",
+    "TW",
     "JP",
     "SG"
   ],
   "blocked": {
-    "AU": "Official retrieval blocked HTTP 403 ",
-    "TW": "Wrong BOCA destination"
+    "AU": "Official retrieval blocked HTTP 0 curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received"
   },
   "unconfigured": [
     "FR",
@@ -50,20 +50,20 @@
     }
   },
   "cloud_current_review": {
-    "checked_at": "2026-12-11T12:49:46.659608+00:00",
+    "checked_at": "2026-12-11T18:47:36.449666+00:00",
     "automated": {
-      "checked_at": "2026-12-11T12:49:46.705497+00:00",
+      "checked_at": "2026-12-11T18:47:36.493408+00:00",
       "passed": [
         "US",
         "GB",
         "CA",
         "CN",
+        "TW",
         "JP",
         "SG"
       ],
       "blocked": {
-        "AU": "Official retrieval blocked HTTP 403 ",
-        "TW": "Wrong BOCA destination"
+        "AU": "Official retrieval blocked HTTP 0 curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received"
       },
       "unconfigured": [
         "FR",
@@ -80,24 +80,29 @@
       "AU"
     ],
     "manual_evidence": {
-      "checked_at": "2026-12-11T12:49:46.659608+00:00",
+      "checked_at": "2026-12-11T18:47:36.449666+00:00",
       "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-      "reference": "turn200566733view0",
-      "evidence": "Overall: Do not travel; Updated:05 December 2026; Still current at:11 December 2026",
+      "reference": "turn922573083view0",
+      "evidence": "Overall: Do not travel; Updated:05 December 2026; Still current at:12 December 2026",
       "content_verified": true,
       "direct_retrieval": {
         "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-        "checked_at": "2026-12-11T12:48:05.371442+00:00",
-        "status": 403,
+        "checked_at": "2026-12-11T18:46:45.354335+00:00",
+        "status": 0,
         "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-        "sha256": "4efd9a68df864a7da5517c91b39c45df327525693f921631512c00f1e6772b96",
-        "bytes": 2787,
-        "error": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "error": "curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received",
         "attempts": [
           {
-            "status": 403,
-            "error": "",
-            "returncode": 0
+            "status": 0,
+            "error": "curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received\n",
+            "returncode": 28
+          },
+          {
+            "status": 0,
+            "error": "curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received\n",
+            "returncode": 28
           }
         ]
       }
@@ -115,7 +120,7 @@
       "MY": "Generic ministry homepage;no DRC-specific alert classification/date verified;pending."
     },
     "substantive_changes": [],
-    "outcome": "All16configuredURLs attempted;7strictdestinationadapters plusfreshAUbody verified. Samegrades/officialdates;8remainpending."
+    "outcome": "All16configuredURLsattempted;strictdestinationadapters plusfreshAUbodyverify levels/dates;unconfigured8pending. Sourceavailabilityalone neververifiescontent."
   },
   "manual_verified": [
     "AU"
