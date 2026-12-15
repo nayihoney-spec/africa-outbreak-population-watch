@@ -4,6 +4,13 @@ Open-source public-interest visualization for African outbreak events, demograph
 
 **Developed by Hanni Cheng.**
 
+## Public access
+
+- **Public browser entrance (GitHub Pages):** [Open Africa Outbreak & Population Watch](https://nayihoney-spec.github.io/africa-outbreak-population-watch/)
+- **ChatGPT Sites entrance:** [Open the same site](https://africa-outbreak-population-watch.nayihoney.chatgpt.site/)
+
+Both entrances load the same validated canonical dataset from this repository and retain a dated last-good snapshot if the live data request fails. If the ChatGPT Sites hostname cannot establish a secure connection, use the GitHub Pages entrance. Do not bypass browser certificate warnings.
+
 ## Principles
 - Source-first: retain source, as-of time, retrieval time, and validation state.
 - Missing is not zero.
