@@ -1,6 +1,7 @@
 {
-  "checked_at": "2026-12-16T05:54:24.306669+00:00",
+  "checked_at": "2026-12-16T06:47:11.611468+00:00",
   "passed": [
+    "US",
     "GB",
     "AU",
     "CA",
@@ -9,9 +10,7 @@
     "JP",
     "SG"
   ],
-  "blocked": {
-    "US": "HTTP Error 403: Forbidden"
-  },
+  "blocked": {},
   "unconfigured": [
     "FR",
     "ES",
@@ -50,7 +49,7 @@
     }
   },
   "cloud_current_review": {
-    "checked_at": "2026-12-16T00:49:46.307479+00:00",
+    "checked_at": "2026-12-16T06:47:11.611468+00:00",
     "passed": [
       "US",
       "GB",
@@ -62,54 +61,276 @@
       "SG"
     ],
     "pending": {
-      "FR": "Official DRC destination body, page updated 29 October, Ebola section updated 16 October; no approved alert-grade mapping.",
-      "ES": "Official DRC destination body current 16 December, updated 18 August 2026; nonessential travel discouraged and avoid specific eastern/northeastern regions. No approved grade mapping.",
-      "PT": "Official registry HTTP503 after retry; no destination grade and date independently verified.",
-      "HK": "Official DRC OTA advises avoid non-essential travel; issued 21 May 2026; no approved mapping of supplementary OTA information.",
-      "MO": "Official DRC registry lists 26 November notice about 25 November security; linked notice HTTP403; no verified grade.",
-      "KR": "Official regional levels and special advisory extension effective 2 December, publication 7 December; no approved mapping of regional and special levels; 7 December health notice uses earlier 4 December data.",
-      "TH": "Generic ministry page, no destination-specific alert classification/date verified.",
-      "MY": "Generic ministry portal, no destination-specific alert classification/date verified."
+      "FR": "DRC destination official body updated 29 October; Ebola section 16 October; no authorized grade mapping.",
+      "ES": "Official DRC body updated 18 August 2026; avoid nonessential travel, especially east and northeast; no authorized grade mapping.",
+      "PT": "Registry HTTP 503 after retry; no destination grade and date independently verified.",
+      "HK": "Supplementary OTA, avoid nonessential travel; issued 21 May 2026; no authorized grade mapping.",
+      "MO": "DRC registry lists 26 November security update; linked notice 403; no verified grade.",
+      "KR": "Official regional levels and special advisory extension effective 2 December, publication 7 December; health notice earlier 4 December data; no authorized mapping.",
+      "TH": "Registry generic. Official consular DRC/Uganda travel guidance published/updated 22 May 2026 advises avoiding unnecessary travel to affected areas; no explicit grade or authorized mapping.",
+      "MY": "Generic ministry page; no destination-specific classification/date verified."
     },
-    "AU": {
-      "checked_at": "2026-12-16T00:49:46.307479+00:00",
-      "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-      "direct": {
-        "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-        "checked_at": "2026-12-16T00:47:24.884253+00:00",
-        "status": 403,
-        "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-        "sha256": "adef0e9435f04b6e6ca6aead2d93d25fd56bb6d9effd76ab0e796f6c8abaddc3",
-        "bytes": 2789,
-        "error": "",
-        "attempts": [
-          {
-            "status": 403,
-            "error": "",
-            "returncode": 0
-          }
-        ]
-      },
-      "web_reference": "turn843043100view1",
-      "evidence": "Overall: Do not travel | Still current at: 16 December 2026 | Updated: 05 December 2026",
-      "sha256": "409d0a04cdcb0b004aaebe985ed965d9b5f97d9b98a8d16195a080e554af68d5",
-      "content_verified": true
-    },
-    "ES_destination": {
-      "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
-      "checked_at": "2026-12-16T00:48:06.704523+00:00",
-      "status": 200,
-      "final_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
-      "sha256": "516c9f937e7239afa86fe8fae66761d9a068fbddcaf0265d79725b6dd14f4222",
-      "bytes": 67783,
-      "error": "",
-      "attempts": [
-        {
+    "evidence": {
+      "US": {
+        "direct": {
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
+          "checked_at": "2026-12-16T06:44:31.758726+00:00",
           "status": 200,
+          "final_url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
+          "sha256": "7dd70afbc8b826f43044f04dc56f5f2cb86b90d3ddb69bfa978b5971c0ee562f",
+          "bytes": 260907,
           "error": "",
-          "returncode": 0
+          "attempts": [
+            {
+              "status": 200,
+              "error": "",
+              "returncode": 0
+            }
+          ]
+        },
+        "content_verified": true,
+        "evidence": "Level 4 - Do not travel",
+        "parsed": {
+          "level": "Level 4 - Do not travel",
+          "normalized": "Very high",
+          "source_published_at": "2026-07-15",
+          "source_updated_at": "2026-09-17",
+          "source_date_kind": "separate",
+          "source_language": "en",
+          "evidence": "Level 4 - Do not travel",
+          "source_content_sha256": "7dd70afbc8b826f43044f04dc56f5f2cb86b90d3ddb69bfa978b5971c0ee562f"
         }
-      ]
+      },
+      "GB": {
+        "direct": {
+          "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
+          "checked_at": "2026-12-16T06:44:31.419577+00:00",
+          "status": 200,
+          "final_url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
+          "sha256": "83422aa170cb9a4f8ed5e9db96f0453ac631ebf03f9eab9f2e46f3c048235a40",
+          "bytes": 93197,
+          "error": "",
+          "attempts": [
+            {
+              "status": 200,
+              "error": "",
+              "returncode": 0
+            }
+          ]
+        },
+        "content_verified": true,
+        "evidence": "FCDO regional warnings apply.",
+        "parsed": {
+          "level": "Against all travel / all but essential travel to parts of DRC",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": "2026-10-08",
+          "source_date_kind": "updated",
+          "source_language": "en",
+          "evidence": "FCDO regional warnings apply.",
+          "source_content_sha256": "83422aa170cb9a4f8ed5e9db96f0453ac631ebf03f9eab9f2e46f3c048235a40"
+        }
+      },
+      "AU": {
+        "direct": {
+          "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+          "checked_at": "2026-12-16T06:44:56.267184+00:00",
+          "status": 403,
+          "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+          "sha256": "046cccc7173b09cd5e7db1e1d8b1fa6046eecc97a7aad98b7821cc89289daf2e",
+          "bytes": 2789,
+          "error": "",
+          "attempts": [
+            {
+              "status": 0,
+              "error": "curl: (28) Operation timed out after 25001 milliseconds with 0 bytes received",
+              "returncode": 28
+            },
+            {
+              "status": 403,
+              "error": "",
+              "returncode": 0
+            }
+          ]
+        },
+        "web_reference": "turn880443772view3",
+        "content_verified": true,
+        "evidence": "Overall: Do not travel | Still current at: 16 December 2026 | Updated: 05 December 2026",
+        "sha256": "409d0a04cdcb0b004aaebe985ed965d9b5f97d9b98a8d16195a080e554af68d5"
+      },
+      "CA": {
+        "direct": {
+          "url": "https://travel.gc.ca/destinations/congo-kinshasa",
+          "checked_at": "2026-12-16T06:44:34.351683+00:00",
+          "status": 200,
+          "final_url": "https://travel.gc.ca/destinations/congo-kinshasa",
+          "sha256": "3be01263cd62a0a6891c9ab462c738117aa5a1888ba0f87c9c69aa2b4108a6fc",
+          "bytes": 103150,
+          "error": "",
+          "attempts": [
+            {
+              "status": 200,
+              "error": "",
+              "returncode": 0
+            }
+          ]
+        },
+        "content_verified": true,
+        "evidence": "AVOID ALL TRAVEL",
+        "parsed": {
+          "level": "AVOID ALL TRAVEL",
+          "normalized": "Very high",
+          "source_published_at": null,
+          "source_updated_at": "2026-11-27",
+          "source_date_kind": "updated",
+          "source_language": "en",
+          "evidence": "AVOID ALL TRAVEL",
+          "source_content_sha256": "3be01263cd62a0a6891c9ab462c738117aa5a1888ba0f87c9c69aa2b4108a6fc"
+        }
+      },
+      "CN": {
+        "direct": {
+          "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+          "checked_at": "2026-12-16T06:44:34.952305+00:00",
+          "status": 200,
+          "final_url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+          "sha256": "ed97452e89a71a5f4d5a83bf4b038eadcb3bda534c28372aba440e918375cd4f",
+          "bytes": 57897,
+          "error": "",
+          "attempts": [
+            {
+              "status": 200,
+              "error": "",
+              "returncode": 0
+            }
+          ]
+        },
+        "content_verified": true,
+        "evidence": "疫情风险等级：极高风险",
+        "parsed": {
+          "level": "极高风险",
+          "normalized": "Very high",
+          "source_published_at": "2026-05-29",
+          "source_published_raw": "2026-05-29 14:17",
+          "source_updated_at": null,
+          "source_date_kind": "published",
+          "source_language": "zh-Hans",
+          "alert_type": "epidemic-risk",
+          "assessment_authority": "WHO, quoted by China Consular Services",
+          "risk_geography": "DRC",
+          "risk_assessed_at": "2026-05-22",
+          "travel_advice": "谨慎前往，非必要不前往",
+          "evidence": "疫情风险等级：极高风险",
+          "registry_url": "https://cs.mfa.gov.cn/",
+          "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+          "source_name": "中国领事服务网",
+          "source_content_sha256": "ed97452e89a71a5f4d5a83bf4b038eadcb3bda534c28372aba440e918375cd4f"
+        }
+      },
+      "TW": {
+        "direct": {
+          "url": "https://www.boca.gov.tw/sp-trwa-print-3100-f3f00-1.html",
+          "checked_at": "2026-12-16T06:44:26.434739+00:00",
+          "status": 200,
+          "final_url": "https://www.boca.gov.tw/sp-trwa-print-3100-f3f00-1.html",
+          "sha256": "954d1967bd9aa4ac2794dc4dd1f19cb7c95ab74f11f029742ded5be05430d0e4",
+          "bytes": 7826,
+          "error": "",
+          "attempts": [
+            {
+              "status": 200,
+              "error": "",
+              "returncode": 0
+            }
+          ]
+        },
+        "content_verified": true,
+        "evidence": "第四級：紅色儘速離境",
+        "parsed": {
+          "level": "第四級：紅色儘速離境",
+          "normalized": "Very high",
+          "source_published_at": null,
+          "source_updated_at": "2026-08-31",
+          "source_date_kind": "published_or_updated",
+          "source_language": "zh-Hant",
+          "source_field_labels": [
+            "發布/更新日期",
+            "警示等級"
+          ],
+          "evidence": "第四級：紅色儘速離境",
+          "source_content_sha256": "954d1967bd9aa4ac2794dc4dd1f19cb7c95ab74f11f029742ded5be05430d0e4"
+        }
+      },
+      "JP": {
+        "direct": {
+          "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
+          "checked_at": "2026-12-16T06:44:36.037453+00:00",
+          "status": 200,
+          "final_url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
+          "sha256": "b5857c9fc43d543a9ec159c8434df59eb91c4b7f63e469b5a0d3d86ffbe5a85d",
+          "bytes": 55434,
+          "error": "",
+          "attempts": [
+            {
+              "status": 200,
+              "error": "",
+              "returncode": 0
+            }
+          ]
+        },
+        "content_verified": true,
+        "evidence": "地域別の危険情報",
+        "parsed": {
+          "level": "レベル４：退避勧告／レベル３：渡航中止勧告／レベル２：不要不急の渡航中止／レベル１：十分注意（地域別）",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": "2026-04-08",
+          "source_date_kind": "updated",
+          "source_language": "ja",
+          "evidence": "地域別の危険情報",
+          "source_content_sha256": "b5857c9fc43d543a9ec159c8434df59eb91c4b7f63e469b5a0d3d86ffbe5a85d"
+        }
+      },
+      "SG": {
+        "direct": {
+          "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
+          "checked_at": "2026-12-16T06:44:37.287751+00:00",
+          "status": 200,
+          "final_url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
+          "sha256": "53f1f5e14fb835cb77ebfb0366593bb6380fa37c3cf64905a9faf5f8aaf4f58d",
+          "bytes": 292888,
+          "error": "",
+          "attempts": [
+            {
+              "status": 200,
+              "error": "",
+              "returncode": 0
+            }
+          ]
+        },
+        "content_verified": true,
+        "evidence": "Defer all non-essential travel to the DRC",
+        "parsed": {
+          "level": "Defer all non-essential travel to the DRC",
+          "normalized": "High",
+          "source_published_at": "2026-05-25",
+          "source_updated_at": null,
+          "source_date_kind": "published",
+          "source_language": "en",
+          "evidence": "Defer all non-essential travel to the DRC",
+          "source_content_sha256": "53f1f5e14fb835cb77ebfb0366593bb6380fa37c3cf64905a9faf5f8aaf4f58d"
+        }
+      }
+    },
+    "TH_official_notice": {
+      "url": "https://consular.mfa.go.th/th/content/22-5-69-001",
+      "reference": "turn201378724view0",
+      "source_published_at": "2026-05-22",
+      "source_updated_at": "2026-05-22",
+      "scope": "DRC and Uganda affected areas",
+      "content_verified": true,
+      "grade_verified": false,
+      "evidence": "Avoid unnecessary travel to affected areas; no explicit alert grade. Thai calendar date 22 May 2569 = 2026."
     }
   },
   "manual_verified": [
@@ -140,16 +361,16 @@
     "content_verified": true
   },
   "pending_current_run": {
-    "FR": "Official DRC destination body, page updated 29 October, Ebola section updated 16 October; no approved alert-grade mapping.",
-    "ES": "Official DRC destination body current 16 December, updated 18 August 2026; nonessential travel discouraged and avoid specific eastern/northeastern regions. No approved grade mapping.",
-    "PT": "Official registry HTTP503 after retry; no destination grade and date independently verified.",
-    "HK": "Official DRC OTA advises avoid non-essential travel; issued 21 May 2026; no approved mapping of supplementary OTA information.",
-    "MO": "Official DRC registry lists 26 November notice about 25 November security; linked notice HTTP403; no verified grade.",
-    "KR": "Official regional levels and special advisory extension effective 2 December, publication 7 December; no approved mapping of regional and special levels; 7 December health notice uses earlier 4 December data.",
-    "TH": "Generic ministry page, no destination-specific alert classification/date verified.",
-    "MY": "Generic ministry portal, no destination-specific alert classification/date verified."
+    "FR": "DRC destination official body updated 29 October; Ebola section 16 October; no authorized grade mapping.",
+    "ES": "Official DRC body updated 18 August 2026; avoid nonessential travel, especially east and northeast; no authorized grade mapping.",
+    "PT": "Registry HTTP 503 after retry; no destination grade and date independently verified.",
+    "HK": "Supplementary OTA, avoid nonessential travel; issued 21 May 2026; no authorized grade mapping.",
+    "MO": "DRC registry lists 26 November security update; linked notice 403; no verified grade.",
+    "KR": "Official regional levels and special advisory extension effective 2 December, publication 7 December; health notice earlier 4 December data; no authorized mapping.",
+    "TH": "Registry generic. Official consular DRC/Uganda travel guidance published/updated 22 May 2026 advises avoiding unnecessary travel to affected areas; no explicit grade or authorized mapping.",
+    "MY": "Generic ministry page; no destination-specific classification/date verified."
   },
-  "outcome": "Eight official destination alerts reverified; eight pending; no grade/date changes.",
+  "outcome": "INSP registry recovered and lists new SitRep 214; original PDF independently verifies 13,346 confirmed cases and 6,678 confirmed deaths through 14 Dec, 3,760 recoveries (audit only). CDC 13 Dec 13,278/6,635; ECDC 8 Dec 12,956/6,445; WHO 12 Dec 13,210/6,598. Ministry registry still 13 Dec; recovery discrepancy persists. Counts remain last-good. US collector HTTP403 recovered through direct original official body; all eight configured grades confirmed unchanged. Eight other authorities pending, including newly located ungraded Thai guidance.",
   "manual_review": {
     "checked_at": "2026-12-10T18:48:01.860621+00:00",
     "AU": {
