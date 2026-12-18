@@ -72,3 +72,8 @@ The official CDC page now explicitly records Published: October 22, 2026 and Upd
 ## Public access incident (2026-12-15)
 
 The owner reported iPhone Safari could not establish a secure connection to the ChatGPT Sites hostname. The Sites project still reported active/public and the published Chrome session rendered the canonical revision. The same iPhone successfully opened the independent GitHub Pages entrance. Keep both URLs available, distinguish hosting/TLS availability from data verification, and treat direct-device access to the Sites hostname as unresolved until verified; use the independently accessible GitHub Pages entrance for public sharing in the meantime. Platform-generated `chatgpt.site` TLS is managed by the hosting provider; do not change the public slug or weaken HTTPS as a speculative repair.
+
+
+## CDC attestation renewal (verified 2026-12-19 Asia/Shanghai)
+
+CDC updated the official page on December 17, 2026 and explicitly links the corrected signed renewal at https://www.cdc.gov/port-health/media/pdfs/2026/12/CDC-Ebola-Attestation-Order_17December2026signed2.pdf. The December 16 PDF had an inconsistent March 18, 2026 expiry; the December 17 signed PDF corrects it to March 18, 2027 (or earlier rescission/modification), with the same December 18, 2026 23:59 EST effective time. Text comparison found only expiry year and signature date/time changed; the original November 3 requirement and 21-day wait, scope and exceptions remain. SHA-256 of corrected signed PDF: 5826bf26e993f82ade4802de23337672807bf1cb23742348d0945fae82dc42c4. The new dated independent asset is published in all nine languages; routine canonical refresh must preserve its source and review timestamp. Federal Register publication not yet verified.
