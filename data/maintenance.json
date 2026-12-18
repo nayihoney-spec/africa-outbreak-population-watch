@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-18T05:13:59.861708+00:00",
-  "status": "failed",
-  "published_changed": false,
-  "advisory_status": "passed",
-  "advisory_checked_at": "2026-12-18T06:51:34+00:00",
+  "checked_at": "2026-12-18T12:37:02.630117+00:00",
+  "status": "passed",
+  "published_changed": true,
+  "advisory_status": "blocked",
+  "advisory_checked_at": "2026-12-18T12:37:03.644331+00:00",
   "cloud_audit": {
     "checked_at": "2026-12-18T06:51:34+00:00",
     "status": "verified",
@@ -6161,9 +6161,9 @@
   },
   "last_successful_validation": {
     "status": "verified",
-    "checked_at": "2026-12-18T06:51:34+00:00",
+    "checked_at": "2026-12-18T12:37:02.630117+00:00",
     "scope": "DRC only; 2026 outbreak; confirmed cases and deaths",
-    "method": "Two official publishers agree on counts; reporting dates retained separately. Shared upstream data is not independent epidemiological confirmation. ECDC dated update linked from official event registry supersedes stale landing page. WHO and national report agree on DRC counts for 15 December; recovery and multinational/weekly totals excluded.",
+    "method": "Two official publishers agree on counts; reporting dates retained separately. Shared upstream data is not independent epidemiological confirmation.",
     "sources": [
       {
         "name": "CDC",
@@ -6172,24 +6172,7 @@
         "cases": 13392,
         "deaths": 6710,
         "evidence": "Democratic Republic of the Congo 13,392 confirmed cases 6,710 confirmed deaths",
-        "sha256": "66a722cdbad5cd6f6aae779684893daaafb30fa97de0922a48c90e8cc3ba440a",
-        "retrieval": {
-          "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
-          "status": 200,
-          "checked_at": "2026-12-18T06:49:35.013468+00:00",
-          "final_url": "https://www.cdc.gov/ebola/situation-summary/index.html",
-          "sha256": "1f81f76251e5f27ee82642ff91579537c615d6aede402e01256026d275733643",
-          "bytes": 72731,
-          "error": "",
-          "attempts": [
-            {
-              "status": 200,
-              "returncode": 0,
-              "error": ""
-            }
-          ]
-        },
-        "data_through": "2026-12-15"
+        "sha256": "1f81f76251e5f27ee82642ff91579537c615d6aede402e01256026d275733643"
       },
       {
         "name": "ECDC",
@@ -6199,29 +6182,17 @@
         "cases": 13392,
         "deaths": 6710,
         "evidence": "As of 16 December 2026, the Democratic Republic of the Congo (DRC), where community transmission is ongoing, has reported a total of 13 392 confirmed cases, including 6 710 related deaths (from data up until 15 December)",
-        "sha256": "ea00170577237848fdd48659be482d2cda4ec11722c434a9f081bc6743556d59",
-        "retrieval": {
-          "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
-          "status": 200,
-          "checked_at": "2026-12-18T06:50:09.173628+00:00",
-          "final_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
-          "sha256": "ea00170577237848fdd48659be482d2cda4ec11722c434a9f081bc6743556d59",
-          "bytes": 108981,
-          "error": "",
-          "attempts": [
-            {
-              "status": 200,
-              "returncode": 0,
-              "error": ""
-            }
-          ]
-        },
-        "evidence_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
-        "registry_url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
-        "source_published_at": "2026-12-17"
+        "sha256": "6d5a5f6c61afee2a45a235ed9cc1f496241db1bbb0de2f479167cde0284d2094"
       }
     ]
   },
-  "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "a4aa476df59afd8d"
+  "revision": "0e31aa8ace833811",
+  "counts": {
+    "cases": 13392,
+    "deaths": 6710
+  },
+  "sources": [
+    "https://www.cdc.gov/ebola/situation-summary/index.html",
+    "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+  ]
 }
