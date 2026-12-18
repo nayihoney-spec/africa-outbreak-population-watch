@@ -2,7 +2,7 @@
   "checked_at": "2026-12-18T18:53:18+00:00",
   "status": "verified_with_newer_national_data_pending_cross_source_and_legal_renewal",
   "base_revision": "18cf66ee22300a61",
-  "revision": "50c5d800b495cb41",
+  "revision": "2e8b3caaa8bf98d8",
   "counts": {
     "cases": 13392,
     "deaths": 6710,
@@ -3322,7 +3322,29 @@
     "latest_observed_scheduled_run": 50296680922,
     "conclusion": "failure (previous run US HTTP 403; direct US parse succeeds now)",
     "latest_pages_run": 50298685214,
-    "pages_conclusion": "success"
+    "pages_conclusion": "success",
+    "post_publish": {
+      "run": 50365423752,
+      "conclusion": "failure",
+      "counts": "passed",
+      "advisory": "US HTTP 403; subsequent direct fresh body parsed successfully",
+      "automated_commit": "aa56a3f7d2f24a30d53134fc0c51acd12614412d",
+      "automated_revision": "f91349593d2ea5f0",
+      "US_recovery": {
+        "record": {
+          "level": "Level 4 - Do not travel",
+          "normalized": "Very high",
+          "source_published_at": "2026-07-15",
+          "source_updated_at": "2026-09-17",
+          "source_date_kind": "separate",
+          "source_language": "en",
+          "evidence": "Level 4 - Do not travel"
+        },
+        "sha256": "7f8342037377e09ac2511d57e769883fae92d1db939b50c75ee6c5772244f66f",
+        "checked_at": "2026-12-18T18:55:15+00:00",
+        "bytes": 260907
+      }
+    }
   },
   "live_path": {
     "checked_at": "2026-12-18T12:49:09+00:00",
@@ -3655,7 +3677,160 @@
     "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/47239825148"
   },
   "publication_readback": {
-    "status": "pending"
+    "status": "initial commit exact; subsequent Actions revision reconciled; final readback pending",
+    "github_files": {
+      "data/published.json": {
+        "sha": "46bfe0114d207b623a314799edb90bdc8a55b74b",
+        "exact": true
+      },
+      "data/latest.json": {
+        "sha": "528b1bd8edb919ebb52a3ed82392f7d25f3ced24",
+        "exact": true
+      },
+      "data/outbreaks.json": {
+        "sha": "4b7cbc23d15b72ce1aec2eb1061ba45e078fa78e",
+        "exact": true
+      },
+      "data/advisories.json": {
+        "sha": "c1d1cb503c3387ac3d493eb603ef31473e87aaf2",
+        "exact": true
+      },
+      "data/maintenance.json": {
+        "sha": "332435e1f0c41ae69ed113998f9223ceb3de5168",
+        "exact": true
+      },
+      "data/advisory-maintenance.json": {
+        "sha": "80491f24d6b15e6444c41177164199bee0b0fdfa",
+        "exact": true
+      },
+      "data/audits/2026-12-18T1845Z.json": {
+        "sha": "27ac58f870eef5846bebcd1d843ee9ffd7b24eb1",
+        "exact": true
+      },
+      "assets/entry-requirements.js": {
+        "sha": "8225fc33921bc23426cde51895e6c7515dd46fda",
+        "exact": true
+      },
+      "tests/test_entry_requirements.cjs": {
+        "sha": "c0a4498ac31da381a2139f67e5656a8b5815f695",
+        "exact": true
+      },
+      "docs/AUTOMATIC_DATA_MAINTENANCE.md": {
+        "sha": "a9737953b3ab9020015d9a15b1010d91941f1f80",
+        "exact": true
+      }
+    },
+    "public_checks": {
+      "raw_main": {
+        "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "error": "",
+        "sha256": "ba4b33d5f15bfafd12112629aae05908b3200067144221e2524a4c899f224eae",
+        "bytes": 28525,
+        "expected_exact": false,
+        "revision": "f91349593d2ea5f0",
+        "semantic_match": false
+      },
+      "raw_pinned": {
+        "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/d93a4a9122f06fddf215f28d7c4780f4b1f0fd37/data/published.json",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/d93a4a9122f06fddf215f28d7c4780f4b1f0fd37/data/published.json",
+        "error": "",
+        "sha256": "fe7594b92ce7c112ef8c989941ffd43090455b428e8a90352a6eb22a0847d765",
+        "bytes": 28175,
+        "expected_exact": true,
+        "revision": "50c5d800b495cb41",
+        "semantic_match": true
+      },
+      "site_home": {
+        "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "error": "",
+        "sha256": "07f8589f6b8b9d1d7e83e6a6307aa5b182cb5add3544fa5ee4abebdc807c0ad0",
+        "bytes": 4945,
+        "loader_present": true,
+        "CSP_allows_raw": true
+      },
+      "site_loader": {
+        "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "error": "",
+        "sha256": "a9b5fdbbfa9dd23f9a8ae2d7af73463b4e0876d196f107d2c81387b4ca6da3f9",
+        "bytes": 9277,
+        "canonical_url_present": true
+      },
+      "site_entry": {
+        "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/entry-requirements.js?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/entry-requirements.js?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "error": "",
+        "sha256": "160686df74f86a63a7ed040ac1341fa00f9854f239c9ae6c023b818712f2482c",
+        "bytes": 17503,
+        "entry_matches": true,
+        "expiry_2027": true
+      },
+      "site_advisories": {
+        "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/advisories.html?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/advisories?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "error": "",
+        "sha256": "2124bd71deb7aafdee03f59bdd25ae63af8572f41c4689fa74bd062a17b2ba59",
+        "bytes": 5433,
+        "entry_present": true
+      },
+      "pages_home": {
+        "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "error": "",
+        "sha256": "aed49bed41807d5ba3e76796da3a86dc3df12bbfe720582382f597a0f45df1fa",
+        "bytes": 3831,
+        "loader_present": true,
+        "CSP_allows_raw": true
+      },
+      "pages_loader": {
+        "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "error": "",
+        "sha256": "a9b5fdbbfa9dd23f9a8ae2d7af73463b4e0876d196f107d2c81387b4ca6da3f9",
+        "bytes": 9277,
+        "canonical_url_present": true
+      },
+      "pages_entry": {
+        "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/entry-requirements.js?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/entry-requirements.js?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "error": "",
+        "sha256": "160686df74f86a63a7ed040ac1341fa00f9854f239c9ae6c023b818712f2482c",
+        "bytes": 17503,
+        "entry_matches": true,
+        "expiry_2027": true
+      },
+      "pages_advisories": {
+        "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/advisories.html?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "status": 200,
+        "tls_verify_result": "0",
+        "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/advisories.html?verify=d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+        "error": "",
+        "sha256": "09324c2d0a2b5138f2962bc70611d6ab0123aeea73ab923cc878802ad13fb0cb",
+        "bytes": 4319,
+        "entry_present": true
+      }
+    },
+    "superseded_revision": "50c5d800b495cb41"
   },
   "current_retrieval_limitations": {
     "PT": "HTTP 403; pending",
@@ -3665,7 +3840,12 @@
     "newer_national_counts": "await CDC/ECDC/WHO same-date reports"
   },
   "source_publication": {
-    "status": "pending"
+    "status": "published",
+    "site_version": 13,
+    "site_deployment": "appgdep_6b25815bfe948191a63bc3a6703a6986",
+    "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site",
+    "github_commit": "d93a4a9122f06fddf215f28d7c4780f4b1f0fd37",
+    "site_source_commit": "214fa0bac43e6b1a1ea2dde5d9897d3ca1cb47f8"
   },
   "previous_publication_readback": {
     "status": "passed",
