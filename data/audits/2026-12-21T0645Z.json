@@ -1,8 +1,8 @@
 {
   "checked_at": "2026-12-21T06:51:30+00:00",
-  "status": "counts blocked; last verified comparison exceeds 48 hours; all configured travel advisories reverified; primary Site source TLS repair blocked; Pages notice correction prepared",
+  "status": "counts blocked; last verified comparison exceeds 48 hours; all configured travel advisories reverified; primary Site source TLS repair blocked; Pages notice correction deployed",
   "base_revision": "04856a162ce37b92",
-  "revision": "0bf8e52133b923c7",
+  "revision": "41d62a4b993af6ea",
   "counts": {
     "cases": 13392,
     "deaths": 6710,
@@ -2005,22 +2005,14 @@
           "evidence": "Level 4 - Do not travel"
         },
         "retrieval": {
-          "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html?verify=20261221T0654",
           "status": 200,
-          "final_url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
           "tls_verify": "0",
-          "bytes": 260907,
-          "sha256": "e1ae21dbbea5ba4b895440c042e3a895b285c17618334d7a918eccac99c802c1",
-          "checked_at": "2026-12-21T06:47:45.411596+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
+          "checked_at": "2026-12-21T06:54:15+00:00",
+          "sha256": "4e9dfaa16af6e9ed0f0cc052f3b1fa24835ba18dde9c1fd536a66ebb3cc3096e",
+          "bytes": 260907
         },
-        "method": "destination-specific official body extraction"
+        "method": "destination-specific official body extraction after later Actions failure"
       },
       "GB": {
         "record": {
@@ -4784,6 +4776,14 @@
           "error": ""
         }
       ]
+    },
+    "US_recheck": {
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html?verify=20261221T0654",
+      "status": 200,
+      "tls_verify": "0",
+      "checked_at": "2026-12-21T06:54:15+00:00",
+      "sha256": "4e9dfaa16af6e9ed0f0cc052f3b1fa24835ba18dde9c1fd536a66ebb3cc3096e",
+      "bytes": 260907
     }
   },
   "actions_review": {
@@ -5273,7 +5273,13 @@
   },
   "publication_readback": {
     "status": "pending",
-    "revision": "0bf8e52133b923c7"
+    "revision": "41d62a4b993af6ea",
+    "first_commit": "f4624661919b9a41389a55d3c5afe393f471bbe8",
+    "first_revision": "0bf8e52133b923c7",
+    "first_pinned_readback_exact": true,
+    "first_main_connector_exact_before_automatic_run": true,
+    "subsequent_collector_revision": "c54e169d363fc8db",
+    "subsequent_collector_raw_main_exact": true
   },
   "current_retrieval_limitations": {
     "direct_failures": {
@@ -5396,7 +5402,7 @@
     ]
   },
   "source_publication": {
-    "status": "pending canonical readback; Site source repair blocked",
+    "status": "Pages code deployed; canonical re-publication and live browser readback pending",
     "site_version": 13,
     "site_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
     "site_access_mode": "public",
@@ -5409,12 +5415,15 @@
       "outcome": "No Sites source change or publish attempted."
     },
     "pages_notice_repair": {
-      "status": "prepared",
+      "status": "deployed; corrected asset byte-exact via public HTTPS",
       "paths": [
         "assets/data-client.js",
         "tests/test_data_health_notice.cjs"
       ],
-      "description": "Separate latest comparison failure, stale data, real bundled fallback and historical caveat; nine languages."
+      "description": "Separate latest comparison failure, stale data, real bundled fallback and historical caveat; nine languages.",
+      "run_id": 50746529111,
+      "run_conclusion": "success",
+      "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/50746529111"
     }
   },
   "previous_publication_readback": {
@@ -5681,5 +5690,34 @@
       "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/50703337900"
     }
   },
-  "base_commit": "2b84bee280fa0501aa107c1a45a4e70434acb8af"
+  "base_commit": "2b84bee280fa0501aa107c1a45a4e70434acb8af",
+  "subsequent_collector": {
+    "run_id": 50746529053,
+    "conclusion": "failure",
+    "commit": "cbbf2e50456c60545a9e8eb5e31b6a28e95c9914",
+    "revision": "c54e169d363fc8db",
+    "reason": "CDC/ECDC mismatch; US direct HTTP 403; seven other sources passed",
+    "raw_main_exact": true,
+    "US_recovery": {
+      "record": {
+        "level": "Level 4 - Do not travel",
+        "normalized": "Very high",
+        "source_published_at": "2026-07-15",
+        "source_updated_at": "2026-09-17",
+        "source_date_kind": "separate",
+        "source_language": "en",
+        "evidence": "Level 4 - Do not travel"
+      },
+      "retrieval": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html?verify=20261221T0654",
+        "status": 200,
+        "tls_verify": "0",
+        "checked_at": "2026-12-21T06:54:15+00:00",
+        "sha256": "4e9dfaa16af6e9ed0f0cc052f3b1fa24835ba18dde9c1fd536a66ebb3cc3096e",
+        "bytes": 260907
+      },
+      "method": "destination-specific official body extraction after later Actions failure"
+    },
+    "note": "Preserved newer seven advisory checks and latest failed outbreak check. Reverified US body again after later collector failure."
+  }
 }
