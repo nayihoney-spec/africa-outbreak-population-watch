@@ -19,6 +19,8 @@ async function read(url){const r=await fetch(url+'?t='+Date.now(),{cache:'no-sto
 function lang(){return document.documentElement.lang||'en'}
 const labels={en:['Data verified','Bundled fallback','Data through','Source checked','Data snapshot is over 48 hours old; check official sources','History uses reported event totals; current outbreak uses confirmed counts.'], 'zh-Hant':['資料已核對','備援快照','數據截至','來源檢查時間','資料快照已超過 48 小時，請查看官方來源','歷史事件採報告總數；目前疫情採確診數，統計口徑不同。'],'zh-Hans':['数据已核对','备用快照','数据截至','来源检查时间','数据快照已超过48小时，请查看官方来源','历史事件采用报告总数；当前疫情采用确诊数，统计口径不同。'],ja:['データ照合済み','保存済みデータ','データ基準日','確認日時','48時間以上経過：公式情報をご確認ください','過去は報告総数、現在の流行は確定例です。'],ko:['자료 대조 완료','저장된 자료','자료 기준일','확인 시간','48시간 경과: 공식 출처를 확인하세요','과거는 보고 총계, 현재 유행은 확진 건수입니다.'],th:['ตรวจสอบข้อมูลแล้ว','ข้อมูลสำรอง','ข้อมูลถึงวันที่','ตรวจสอบเมื่อ','ข้อมูลเกิน 48 ชั่วโมง โปรดตรวจสอบแหล่งทางการ','ข้อมูลในอดีตเป็นยอดรายงาน ส่วนการระบาดปัจจุบันเป็นผู้ป่วยยืนยัน'],fr:['Données comparées','Copie de secours','Données au','Vérifié le','Plus de 48 heures : consulter les sources officielles','Historique : totaux signalés ; épidémie actuelle : cas confirmés.'],es:['Datos cotejados','Copia de respaldo','Datos hasta','Verificado','Más de 48 horas: consulte fuentes oficiales','Histórico: totales notificados; brote actual: casos confirmados.'],pt:['Dados comparados','Cópia de segurança','Dados até','Verificado','Mais de 48 horas: consulte fontes oficiais','Histórico: totais notificados; surto atual: casos confirmados.']};
 
+const failureLabels={en:'Latest outbreak source comparison failed; retaining last verified figures','zh-Hant':'最新疫情來源核對未通過；保留最後已核對數據','zh-Hans':'最新疫情来源核对未通过；保留最后已核对数据',ja:'最新の流行データ照合に失敗；前回の照合済み数値を保持',ko:'최근 유행 자료 대조 실패; 마지막 검증 수치 유지',th:'การตรวจสอบข้อมูลการระบาดล่าสุดไม่ผ่าน; เก็บตัวเลขที่ตรวจสอบครั้งก่อน',fr:'Dernière comparaison des sources échouée ; derniers chiffres vérifiés conservés',es:'Última comparación de fuentes fallida; se conservan las últimas cifras verificadas',pt:'Última comparação de fontes falhou; mantêm-se os últimos números verificados'};
+
 const advisoryLabels={
  en:['Travel advisory checks','Blocked','last verified records retained','Not configured','Configured checks passed'],
  'zh-Hant':['旅遊警示檢查','受阻','保留上次核實資料','未配置','已配置來源檢查通過'],
@@ -52,8 +54,8 @@ function notice(d,fallback){
   const advisory=document.createElement('p');advisory.className='data-health-row';
   advisory.textContent=at[0]+': '+(a.blocked.length?'⚠ '+at[1]+' ('+a.blocked.join(', ')+') — '+at[2]:at[4])+(a.unconfigured.length?' · '+at[3]+': '+a.unconfigured.join(', '):'');
   advisory.title=advisory.textContent;el.append(advisory);
-  const noteText=healthFailure?'⚠ '+t[1]+' · '+healthFailure:stale?t[4]:location.pathname.includes('outbreak')?t[5]:'';
-  if(noteText){const note=document.createElement('p');note.className='data-health-row';note.textContent=noteText;note.title=[noteText,location.pathname.includes('outbreak')?t[5]:''].filter(Boolean).join(' ');note.tabIndex=0;el.append(note)}
+  const notes=[healthFailure?'⚠ '+(failureLabels[lang()]||failureLabels.en)+' · '+healthFailure:'',stale?t[4]:'',location.pathname.includes('outbreak')?t[5]:''].filter(Boolean);
+  for(const noteText of notes){const note=document.createElement('p');note.className='data-health-row';note.textContent=noteText;note.title=noteText;note.tabIndex=0;el.append(note)}
  };
  refreshNotice=render;render();window.addEventListener('aopw-language',render);
 }
