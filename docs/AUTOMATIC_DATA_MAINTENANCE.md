@@ -77,3 +77,8 @@ The owner reported iPhone Safari could not establish a secure connection to the 
 ## CDC attestation renewal (verified 2026-12-19 Asia/Shanghai)
 
 CDC updated the official page on December 17, 2026 and explicitly links the corrected signed renewal at https://www.cdc.gov/port-health/media/pdfs/2026/12/CDC-Ebola-Attestation-Order_17December2026signed2.pdf. The December 16 PDF had an inconsistent March 18, 2026 expiry; the December 17 signed PDF corrects it to March 18, 2027 (or earlier rescission/modification), with the same December 18, 2026 23:59 EST effective time. Text comparison found only expiry year and signature date/time changed; the original November 3 requirement and 21-day wait, scope and exceptions remain. SHA-256 of corrected signed PDF: 5826bf26e993f82ade4802de23337672807bf1cb23742348d0945fae82dc42c4. The new dated independent asset is published in all nine languages; routine canonical refresh must preserve its source and review timestamp. Federal Register publication not yet verified.
+
+
+## Federal Register corroboration (verified 2026-12-22 Asia/Shanghai)
+
+The final notice published on December 22, 2026 (document 2026-26019, https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26019.pdf ) confirms the December 17 signed CDC renewal, the December 18, 2026 23:59 EST effective time, March 18, 2027 23:59 EST expiry, and the 21-day attestation subject to exemptions and earlier amendment or rescission. No legal change to the independently dated entry-requirements asset was found. See data/audits/2026-12-22T1246Z.json for source evidence.
