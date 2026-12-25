@@ -2,21 +2,21 @@
   "checked_at": "2026-12-24T22:48:59.893316+00:00",
   "status": "failed",
   "published_changed": false,
-  "advisory_status": "blocked",
-  "advisory_checked_at": "2026-12-24T22:49:01.531577+00:00",
+  "advisory_status": "passed",
+  "advisory_checked_at": "2026-12-25T00:47:49.533982+00:00",
   "cloud_audit": {
-    "checked_at": "2026-12-24T18:45:00.559160+00:00",
-    "status": "Count comparison blocked; N222 remains latest. Eight configured alerts verified, eight pending. New France Dec 24 regional security notice recorded without promoting grade.",
-    "base_revision": "30d6cf55165e0044",
-    "base_commit": "b9d99a9615bfca7c4983945bfc5144b57fc5296e",
-    "previous_audit": "data/audits/2026-12-24T1245Z.json",
+    "checked_at": "2026-12-25T00:47:49.533982+00:00",
+    "status": "Count comparison blocked; new INSP N223 report not promoted. Eight configured alerts verified, eight pending.",
+    "base_revision": "389ff0d8ab20d69a",
+    "base_commit": "f5a444c89aef20d2b5898989145910d594eac06b",
+    "previous_audit": "data/audits/2026-12-24T1845Z.json",
     "counts": {
       "status": "blocked",
       "reason": "CDC/ECDC counts differ; retain published bundle for review",
       "cases": 13392,
       "deaths": 6710,
       "as_of": "2026-12-15",
-      "verification_age_hours": 143.85,
+      "verification_age_hours": 149.9,
       "stale": true
     },
     "current_run_review": {
@@ -47,7 +47,7 @@
         "cases": 13759,
         "deaths": 6917,
         "evidence": "As of 22 December 2026, the Democratic Republic of the Congo (DRC), where community transmission is ongoing, has reported a total of 13 759 confirmed cases, including 6 917 related deaths (from data up until 21 December)",
-        "sha256": "d6c52c0930504a3538dfb7a1105349be40196da043f4403db9bbe0c0c6b4dd40",
+        "sha256": "0f47ed3fb8b85499408f9b4b7822d733f1b967eadadbe671cca485cbdfa51355",
         "page_published_at": "2026-12-23"
       },
       "CDC_page_updated": "2026-12-21",
@@ -56,102 +56,164 @@
       "reason": "CDC/ECDC counts differ; retain published bundle for review"
     },
     "drc_review": {
-      "current_check": {
-        "report": 222,
-        "published": "2026-12-23",
+      "N223": {
+        "report": 223,
+        "published": "2026-12-24",
+        "data_through": "2026-12-23",
+        "cases": 13875,
+        "deaths": 6974,
+        "new_cases": 47,
+        "new_deaths": 19,
+        "cfr_percent": 50.3,
+        "recoveries": 3921,
+        "health_zones": 69,
+        "provinces": 8,
+        "scope": "DRC confirmed cases and deaths; original national SitRep pp1–2",
+        "retrievals": [
+          {
+            "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N223_23-12-2026_VF.pdf",
+            "status": 200,
+            "final_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N223_23-12-2026_VF.pdf",
+            "tls_verify": "0",
+            "bytes": 970891,
+            "sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68",
+            "checked_at": "2026-12-25T00:45:09.956451+00:00",
+            "attempts": [
+              {
+                "status": 200,
+                "exit_code": 0,
+                "error": ""
+              }
+            ]
+          },
+          {
+            "url": "https://insp.cd/sitrep-n223-mve-bdbv-23-12-2026/",
+            "status": 200,
+            "final_url": "https://insp.cd/sitrep-n223-mve-bdbv-23-12-2026/",
+            "tls_verify": "0",
+            "bytes": 133274,
+            "sha256": "432b6b121c4bbb386f960e97b7e8cb0035bea5b7309e3f6b2f4e3aeda5f1e6bc",
+            "checked_at": "2026-12-25T00:45:14.903935+00:00",
+            "attempts": [
+              {
+                "status": 200,
+                "exit_code": 0,
+                "error": ""
+              }
+            ]
+          },
+          {
+            "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N223&verify=20261225T0043",
+            "status": 200,
+            "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N223&verify=20261225T0043",
+            "tls_verify": "0",
+            "bytes": 2295,
+            "sha256": "09c187cb53bc1cd7ab771583f2747b918eb9019a32cc6a34bd62e230e624ee2e",
+            "checked_at": "2026-12-25T00:44:21.155735+00:00",
+            "attempts": [
+              {
+                "status": 200,
+                "exit_code": 0,
+                "error": ""
+              }
+            ]
+          },
+          {
+            "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0223&verify=20261225T0043",
+            "status": 200,
+            "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0223&verify=20261225T0043",
+            "tls_verify": "0",
+            "bytes": 2780,
+            "sha256": "68de1740fb4e6ace6c9387af38f8565a4986683c2ca7581b67fbe96fc1050f2d",
+            "checked_at": "2026-12-25T00:44:23.615725+00:00",
+            "attempts": [
+              {
+                "status": 200,
+                "exit_code": 0,
+                "error": ""
+              }
+            ]
+          }
+        ]
+      },
+      "N222": {
         "data_through": "2026-12-22",
         "cases": 13828,
         "deaths": 6955,
-        "new_cases": 69,
-        "new_deaths": 38,
-        "cfr_percent": 50.3,
-        "health_zones": 69,
-        "provinces": 8,
-        "retrieval": {
-          "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N222_22-12-2026_VF.pdf",
-          "status": 200,
-          "final_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N222_22-12-2026_VF.pdf",
-          "tls_verify": "0",
-          "bytes": 971546,
-          "sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198",
-          "checked_at": "2026-12-24T18:43:10.728718+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        "ministry_pdf": {
-          "url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_222_22_12_2026.pdf",
-          "status": 200,
-          "final_url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_222_22_12_2026.pdf",
-          "tls_verify": "0",
-          "bytes": 722048,
-          "sha256": "5e9a7454a056b97cefe4210e9c6886906842357c1f9504093b3fe9d832b9267d",
-          "checked_at": "2026-12-24T18:43:12.690433+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        "ministry_dashboard": {
-          "url": "https://sante.gouv.cd/epidemie/ebola-bundibugyo?rapport=tous",
-          "status": 200,
-          "final_url": "https://sante.gouv.cd/epidemie/ebola-bundibugyo?rapport=tous",
-          "tls_verify": "0",
-          "bytes": 1380415,
-          "sha256": "c225efad5630318696f1fdcace0331cc2cac5fcc2e4e273dd21a382a8b5bae0e",
-          "checked_at": "2026-12-24T18:43:16.211526+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        "registry": {
-          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0222&verify=20261224T1842",
-          "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0222&verify=20261224T1842",
-          "tls_verify": "0",
-          "bytes": 3287,
-          "sha256": "bd920e59adfd5ce325a4aacf2fbc8f5be86e4e3b6e992b1037bc53e3afc3e6bc",
-          "checked_at": "2026-12-24T18:42:54.299420+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        "media_registry": {
-          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N222&verify=20261224T1842",
-          "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N222&verify=20261224T1842",
-          "tls_verify": "0",
-          "bytes": 2295,
-          "sha256": "371a37c77b0759b3a4bdd22c773bd3c12d553b0bd9ffd35451e8667f5f4c8122",
-          "checked_at": "2026-12-24T18:42:56.837194+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        "scope": "DRC only; confirmed cases and confirmed deaths; two official copies of same report"
+        "retrievals": [
+          {
+            "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N222_22-12-2026_VF.pdf",
+            "status": 200,
+            "final_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N222_22-12-2026_VF.pdf",
+            "tls_verify": "0",
+            "bytes": 971546,
+            "sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198",
+            "checked_at": "2026-12-25T00:44:33.026713+00:00",
+            "attempts": [
+              {
+                "status": 200,
+                "exit_code": 0,
+                "error": ""
+              }
+            ]
+          },
+          {
+            "url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_222_22_12_2026.pdf",
+            "status": 200,
+            "final_url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_222_22_12_2026.pdf",
+            "tls_verify": "0",
+            "bytes": 722048,
+            "sha256": "5e9a7454a056b97cefe4210e9c6886906842357c1f9504093b3fe9d832b9267d",
+            "checked_at": "2026-12-25T00:44:35.835878+00:00",
+            "attempts": [
+              {
+                "status": 200,
+                "exit_code": 0,
+                "error": ""
+              }
+            ]
+          },
+          {
+            "url": "https://sante.gouv.cd/documents/sitreps?verify=20261225T0045",
+            "status": 200,
+            "final_url": "https://sante.gouv.cd/documents/sitreps?verify=20261225T0045",
+            "tls_verify": "0",
+            "bytes": 108783,
+            "sha256": "8029c28e4926807221c418aa266a1a8e1c28092b894441438835499259676949",
+            "checked_at": "2026-12-25T00:45:11.297784+00:00",
+            "attempts": [
+              {
+                "status": 200,
+                "exit_code": 0,
+                "error": ""
+              }
+            ]
+          },
+          {
+            "url": "https://sante.gouv.cd/epidemie/ebola-bundibugyo?rapport=tous&verify=20261225T0045",
+            "status": 200,
+            "final_url": "https://sante.gouv.cd/epidemie/ebola-bundibugyo?rapport=tous&verify=20261225T0045",
+            "tls_verify": "0",
+            "bytes": 1380504,
+            "sha256": "637520775d6c683aef73a987bc2f6063c55634044da7778f6b3e2c818244bccc",
+            "checked_at": "2026-12-25T00:45:16.114631+00:00",
+            "attempts": [
+              {
+                "status": 200,
+                "exit_code": 0,
+                "error": ""
+              }
+            ]
+          }
+        ],
+        "discrepancy": {
+          "field": "recoveries",
+          "insp": 3908,
+          "ministry": 3916,
+          "outcome": "retain both versions; no recovery promotion"
+        }
       },
       "N221": {
-        "report": 221,
-        "published": "2026-12-22",
         "data_through": "2026-12-21",
         "cases": 13759,
         "deaths": 6917,
@@ -162,7 +224,7 @@
           "tls_verify": "0",
           "bytes": 963386,
           "sha256": "dee93da77c8d21586247d128d31dd2de3e5ce4006b78de6d9ed9e119f3134e43",
-          "checked_at": "2026-12-24T18:43:05.228161+00:00",
+          "checked_at": "2026-12-25T00:44:28.133137+00:00",
           "attempts": [
             {
               "status": 200,
@@ -173,8 +235,6 @@
         }
       },
       "N220": {
-        "report": 220,
-        "published": "2026-12-21",
         "data_through": "2026-12-20",
         "cases": 13709,
         "deaths": 6879,
@@ -185,7 +245,7 @@
           "tls_verify": "0",
           "bytes": 953510,
           "sha256": "4dbd224abbee7fd78e88d45e2ea35dac4700f7b9c06fde87d66a7fde70b05482",
-          "checked_at": "2026-12-24T18:43:05.239160+00:00",
+          "checked_at": "2026-12-25T00:44:28.154170+00:00",
           "attempts": [
             {
               "status": 200,
@@ -196,13 +256,13 @@
         }
       },
       "registry_current": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 22901,
-        "sha256": "9ee9908a2c8fa12129e5b838e5efbf52bef16fd080e2515a6a20a9b172328278",
-        "checked_at": "2026-12-24T18:42:51.022805+00:00",
+        "sha256": "b3d9d678f0462f1745dadd929c63270a2088af5c9c0e65b41186f0dd6c713050",
+        "checked_at": "2026-12-25T00:44:17.873283+00:00",
         "attempts": [
           {
             "status": 200,
@@ -212,46 +272,14 @@
         ]
       },
       "later_searches": {
-        "INSP223_media": {
-          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N223&verify=20261224T1842",
-          "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N223&verify=20261224T1842",
-          "tls_verify": "0",
-          "bytes": 2,
-          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:42:59.828022+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        "INSP223_post": {
-          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0223&verify=20261224T1842",
-          "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0223&verify=20261224T1842",
-          "tls_verify": "0",
-          "bytes": 2,
-          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:43:01.737446+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
         "INSP224_media": {
-          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N224&verify=20261224T1842",
+          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N224&verify=20261225T0043",
           "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N224&verify=20261224T1842",
+          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N224&verify=20261225T0043",
           "tls_verify": "0",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:42:59.934112+00:00",
+          "checked_at": "2026-12-25T00:44:25.993591+00:00",
           "attempts": [
             {
               "status": 200,
@@ -261,13 +289,13 @@
           ]
         },
         "INSP224_post": {
-          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0224&verify=20261224T1842",
+          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0224&verify=20261225T0043",
           "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0224&verify=20261224T1842",
+          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0224&verify=20261225T0043",
           "tls_verify": "0",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:43:01.475350+00:00",
+          "checked_at": "2026-12-25T00:44:28.622136+00:00",
           "attempts": [
             {
               "status": 200,
@@ -277,13 +305,13 @@
           ]
         },
         "INSP225_media": {
-          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N225&verify=20261224T1842",
+          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N225&verify=20261225T0043",
           "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N225&verify=20261224T1842",
+          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N225&verify=20261225T0043",
           "tls_verify": "0",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:42:59.396242+00:00",
+          "checked_at": "2026-12-25T00:44:29.805832+00:00",
           "attempts": [
             {
               "status": 200,
@@ -293,13 +321,13 @@
           ]
         },
         "INSP225_post": {
-          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0225&verify=20261224T1842",
+          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0225&verify=20261225T0043",
           "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0225&verify=20261224T1842",
+          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0225&verify=20261225T0043",
           "tls_verify": "0",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:43:04.020090+00:00",
+          "checked_at": "2026-12-25T00:44:31.678252+00:00",
           "attempts": [
             {
               "status": 200,
@@ -309,13 +337,13 @@
           ]
         },
         "INSP226_media": {
-          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N226&verify=20261224T1842",
+          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N226&verify=20261225T0043",
           "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N226&verify=20261224T1842",
+          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N226&verify=20261225T0043",
           "tls_verify": "0",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:43:09.701364+00:00",
+          "checked_at": "2026-12-25T00:44:32.652596+00:00",
           "attempts": [
             {
               "status": 200,
@@ -325,13 +353,13 @@
           ]
         },
         "INSP226_post": {
-          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0226&verify=20261224T1842",
+          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0226&verify=20261225T0043",
           "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0226&verify=20261224T1842",
+          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0226&verify=20261225T0043",
           "tls_verify": "0",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:43:10.003473+00:00",
+          "checked_at": "2026-12-25T00:44:39.627578+00:00",
           "attempts": [
             {
               "status": 200,
@@ -341,13 +369,13 @@
           ]
         },
         "INSP227_media": {
-          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N227&verify=20261224T1842",
+          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N227&verify=20261225T0043",
           "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N227&verify=20261224T1842",
+          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N227&verify=20261225T0043",
           "tls_verify": "0",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:43:09.725025+00:00",
+          "checked_at": "2026-12-25T00:44:42.013162+00:00",
           "attempts": [
             {
               "status": 200,
@@ -357,13 +385,45 @@
           ]
         },
         "INSP227_post": {
-          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0227&verify=20261224T1842",
+          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0227&verify=20261225T0043",
           "status": 200,
-          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0227&verify=20261224T1842",
+          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0227&verify=20261225T0043",
           "tls_verify": "0",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-          "checked_at": "2026-12-24T18:43:12.211704+00:00",
+          "checked_at": "2026-12-25T00:44:39.405768+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit_code": 0,
+              "error": ""
+            }
+          ]
+        },
+        "INSP228_media": {
+          "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N228&verify=20261225T0043",
+          "status": 200,
+          "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N228&verify=20261225T0043",
+          "tls_verify": "0",
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "checked_at": "2026-12-25T00:44:40.529247+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit_code": 0,
+              "error": ""
+            }
+          ]
+        },
+        "INSP228_post": {
+          "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0228&verify=20261225T0043",
+          "status": 200,
+          "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0228&verify=20261225T0043",
+          "tls_verify": "0",
+          "bytes": 2,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "checked_at": "2026-12-25T00:44:42.118194+00:00",
           "attempts": [
             {
               "status": 200,
@@ -373,13 +433,12 @@
           ]
         }
       },
-      "discrepancy": {
-        "field": "recoveries",
-        "insp": 3908,
-        "ministry": 3916,
-        "reason": "Same numbered report has divergent recoveries; count/death totals and dates agree. No recovery total promoted; no inference about which version is definitive."
-      },
-      "outcome": "N222 remains latest official source: both original copies agree on 13,828 confirmed cases and 6,955 deaths through Dec 22, and differ on recoveries. Registry searches N223–227 empty. N221 matches ECDC, N220 matches WHO daily table. CDC/ECDC gate remains blocked."
+      "outcome": "N223 newer national report; ministry dashboard still N222. Different dates from CDC/ECDC/WHO; no promotion.",
+      "secondary_signal": {
+        "status": "unverified primary evidence",
+        "source": "Reuters Dec 24; alleged rebel-held-area local counts 44/24 vs govt 11/7; original reports unavailable; no canonical update",
+        "web_ref": "turn596803322news149"
+      }
     },
     "who_review": {
       "DON636": {
@@ -393,8 +452,8 @@
           "final_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
           "tls_verify": "0",
           "bytes": 224932,
-          "sha256": "36971a5a98052b888ce24e7a1c8ecb665ab835427f5cd06a135ec3212bec607b",
-          "checked_at": "2026-12-24T18:42:38.526090+00:00",
+          "sha256": "4c4e345b4f0cea68983d25917c070ac36e9cf18f2ec12f6c87b3e85081945d76",
+          "checked_at": "2026-12-25T00:44:05.648154+00:00",
           "attempts": [
             {
               "status": 200,
@@ -415,8 +474,8 @@
           "final_url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
           "tls_verify": "0",
           "bytes": 211555,
-          "sha256": "555a703d6b398f94752924efb77131d4de8411f10c1855c7860ccb8a415a7bfa",
-          "checked_at": "2026-12-24T18:42:38.478534+00:00",
+          "sha256": "da7485073f2b7933c6f7d9145ec4651103d4b21f0f9a512a8f85d874b8295f28",
+          "checked_at": "2026-12-25T00:44:05.676555+00:00",
           "attempts": [
             {
               "status": 200,
@@ -431,16 +490,15 @@
         "drc_data_through": "2026-12-20",
         "cases": 13709,
         "deaths": 6879,
-        "suspected_cases": 249,
-        "recoveries": 3858,
+        "scope": "DRC row only; four DRC-confirmed cases treated in Europe included; same upstream as INSP, not independent",
         "retrieval": {
           "url": "https://www.who.int/emergencies/alert-and-response",
           "status": 200,
           "final_url": "https://www.who.int/emergencies/alert-and-response",
           "tls_verify": "0",
           "bytes": 397189,
-          "sha256": "77afd6043e07317c23c9d9cc607046def42d8a4db7cf663f31c34b76547d7cbc",
-          "checked_at": "2026-12-24T18:43:10.002709+00:00",
+          "sha256": "430c4450ca7317d677aacb7e8370fc563010000f3b6d4e22c530477f1ef967d3",
+          "checked_at": "2026-12-25T00:44:33.182669+00:00",
           "attempts": [
             {
               "status": 200,
@@ -448,8 +506,7 @@
               "error": ""
             }
           ]
-        },
-        "scope": "DRC line only, includes four initially DRC-confirmed cases treated in Europe; upstream COUSP-DRC and ministry; not independent of INSP. Matches N220 for same date; different date from CDC/ECDC."
+        }
       },
       "weekly_registry": {
         "retrieval": {
@@ -457,9 +514,9 @@
           "status": 200,
           "final_url": "https://www.afro.who.int/health-topics/disease-outbreaks/ebola-who-african-region",
           "tls_verify": "0",
-          "bytes": 49535,
-          "sha256": "11c189d2757886bf06ed747830abf537ff9c01de3224165dcd26f07a3c3e5ba6",
-          "checked_at": "2026-12-24T18:42:40.528122+00:00",
+          "bytes": 49601,
+          "sha256": "e49ccd7f05201292fa369ef25259b7fe6c3ac1d91c5bd7141dd948d512270266",
+          "checked_at": "2026-12-25T00:44:06.400602+00:00",
           "attempts": [
             {
               "status": 200,
@@ -468,21 +525,17 @@
             }
           ]
         },
-        "evidence": "Weekly External Situation Report 30, data as of 6 December 2026"
+        "evidence": "External SitRep 30, data through December 6"
       },
       "australia_cdc_sitrep20": {
-        "published": "2026-12-23",
-        "data_through": "2026-12-18 (WHO source)",
-        "cases": 13566,
-        "deaths": 6800,
         "retrieval": {
           "url": "https://www.cdc.gov.au/resources/publications/ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-situation-report-20",
           "status": 403,
           "final_url": "https://www.cdc.gov.au/resources/publications/ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-situation-report-20",
           "tls_verify": "0",
           "bytes": 2789,
-          "sha256": "9ff3329b5d4372e96fa43912752084fd0c8aa4f3902ea6bec87c99ad50e23b53",
-          "checked_at": "2026-12-24T18:43:16.896077+00:00",
+          "sha256": "73b58d220096e174f8d9e6cc6639196ab4aac5a2031cf8f8579f791b9218de6a",
+          "checked_at": "2026-12-25T00:44:37.966114+00:00",
           "attempts": [
             {
               "status": 403,
@@ -496,30 +549,23 @@
             }
           ]
         },
-        "method": "Official web page body inspected; direct transport 403; references WHO figures",
-        "web_ref": "turn557168949view2",
-        "evidence": "DRC 13,566 confirmed cases, including 6,800 deaths; WHO-linked figures, not independent."
+        "outcome": "Direct 403; prior verified report Dec 23 used WHO Dec 18 data, no new independently verified body."
       }
     },
     "reliefweb_review": {
-      "outcome": "ReliefWeb 202 empty; IOM31 PDF 403; no validated new population/displacement dataset.",
+      "outcome": "ReliefWeb bodies and IOM31 official PDF retrieved; previous 202/403 resolved. IOM31 DRC 13,278/6,635 through Dec 13; 3,751,908 regional health screening events Dec 7–13, 75 cumulative cases detected by IOM surveillance, 3,245,441 transport crossings Nov 2–29. Not population/displacement totals; no promotion.",
       "retrievals": [
         {
           "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-ebola-bundibugyo-outbreak-update-ndeg23",
-          "status": 202,
-          "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-ebola-bundibugyo-outbreak-update-ndeg23",
+          "status": 200,
+          "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-23-12-18-october-2026",
           "tls_verify": "0",
-          "bytes": 0,
-          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "checked_at": "2026-12-24T18:42:48.503531+00:00",
+          "bytes": 127043,
+          "sha256": "a5633d993f68e2524dae043256b582d5c0066d4cb0a0930eb90b5ed25a7ce996",
+          "checked_at": "2026-12-25T00:44:12.825852+00:00",
           "attempts": [
             {
-              "status": 202,
-              "exit_code": 0,
-              "error": ""
-            },
-            {
-              "status": 202,
+              "status": 200,
               "exit_code": 0,
               "error": ""
             }
@@ -527,20 +573,15 @@
         },
         {
           "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-30-30-november-6-december-2026",
-          "status": 202,
+          "status": 200,
           "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-30-30-november-6-december-2026",
           "tls_verify": "0",
-          "bytes": 0,
-          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "checked_at": "2026-12-24T18:42:48.549762+00:00",
+          "bytes": 126183,
+          "sha256": "5a26f9e350ee69581125d9b004c78149a5137cde5dc6f26b9b96ff6e5077af94",
+          "checked_at": "2026-12-25T00:44:12.906565+00:00",
           "attempts": [
             {
-              "status": 202,
-              "exit_code": 0,
-              "error": ""
-            },
-            {
-              "status": 202,
+              "status": 200,
               "exit_code": 0,
               "error": ""
             }
@@ -548,20 +589,15 @@
         },
         {
           "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-december-13-december-2026",
-          "status": 202,
+          "status": 200,
           "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-december-13-december-2026",
           "tls_verify": "0",
-          "bytes": 0,
-          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "checked_at": "2026-12-24T18:43:02.735961+00:00",
+          "bytes": 125527,
+          "sha256": "80e8a5e80d33799ce895e18a5690af7dde282b279c7978cf9764f1895f94c342",
+          "checked_at": "2026-12-25T00:44:22.876985+00:00",
           "attempts": [
             {
-              "status": 202,
-              "exit_code": 0,
-              "error": ""
-            },
-            {
-              "status": 202,
+              "status": 200,
               "exit_code": 0,
               "error": ""
             }
@@ -569,20 +605,15 @@
         },
         {
           "url": "https://response.reliefweb.int/democratic-republic-congo/reports",
-          "status": 202,
+          "status": 200,
           "final_url": "https://response.reliefweb.int/democratic-republic-congo/reports",
           "tls_verify": "0",
-          "bytes": 0,
-          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-          "checked_at": "2026-12-24T18:43:07.396589+00:00",
+          "bytes": 105789,
+          "sha256": "80d97b885ef870b1927c761be5b8f1ebef5fe1e736aa848bb7a0e1d43e708812",
+          "checked_at": "2026-12-25T00:44:28.002317+00:00",
           "attempts": [
             {
-              "status": 0,
-              "exit_code": 28,
-              "error": "curl: (28) Connection timed out after 7002 milliseconds"
-            },
-            {
-              "status": 202,
+              "status": 200,
               "exit_code": 0,
               "error": ""
             }
@@ -590,20 +621,15 @@
         },
         {
           "url": "https://crisisresponse.iom.int/sites/g/files/tmzbdl1481/files/uploaded-files/IOM_Multi-Country_BVD_SitRep_31_07-13Dec_2026.pdf",
-          "status": 403,
+          "status": 200,
           "final_url": "https://crisisresponse.iom.int/sites/g/files/tmzbdl1481/files/uploaded-files/IOM_Multi-Country_BVD_SitRep_31_07-13Dec_2026.pdf",
           "tls_verify": "0",
-          "bytes": 535,
-          "sha256": "c0c0b328f537098c813c0a72db36bfc62362239574c1a6b8a97480278caab82d",
-          "checked_at": "2026-12-24T18:43:03.917148+00:00",
+          "bytes": 4074695,
+          "sha256": "6d3c64dca9963fbffbe19b198c1cff41cb930f631c274067723b19df524d890c",
+          "checked_at": "2026-12-25T00:44:24.653606+00:00",
           "attempts": [
             {
-              "status": 403,
-              "exit_code": 0,
-              "error": ""
-            },
-            {
-              "status": 403,
+              "status": 200,
               "exit_code": 0,
               "error": ""
             }
@@ -612,16 +638,16 @@
       ]
     },
     "research_history_review": {
-      "outcome": "WHO research and Australia CDC report confirm no licensed Bundibugyo-specific vaccine or approved specific treatment; CDC history byte-identical. No verified change to treatment, research or history fields.",
+      "outcome": "No verified change to Bundibugyo vaccine/treatment status or CDC history. CDC history byte-identical.",
       "retrievals": [
         {
-          "url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+          "url": "https://insp.cd/ebola-17eme-epidemie/",
           "status": 200,
-          "final_url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+          "final_url": "https://insp.cd/ebola-17eme-epidemie/",
           "tls_verify": "0",
-          "bytes": 129294,
-          "sha256": "f9428d6b4cb33fdc368ba7b8140746e9927bb2db8ef9366fcdb6979b059e6288",
-          "checked_at": "2026-12-24T18:42:40.664434+00:00",
+          "bytes": 152317,
+          "sha256": "6f5d2405456621f257fb66336e4f4657d87b188d2ac8d1f942ce0c6d8913d0fb",
+          "checked_at": "2026-12-25T00:44:18.758365+00:00",
           "attempts": [
             {
               "status": 200,
@@ -637,7 +663,23 @@
           "tls_verify": "0",
           "bytes": 422397,
           "sha256": "eba3f4fe84177798eff5edfaed3414afe38835bbe12a15e8a0111b67a425c7d0",
-          "checked_at": "2026-12-24T18:42:38.548723+00:00",
+          "checked_at": "2026-12-25T00:44:05.838880+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit_code": 0,
+              "error": ""
+            }
+          ]
+        },
+        {
+          "url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+          "status": 200,
+          "final_url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+          "tls_verify": "0",
+          "bytes": 129342,
+          "sha256": "4a9bd2e94727b10d01a1623e1dacf807eb5697a7acbbb9a8300453b5f43e4256",
+          "checked_at": "2026-12-25T00:44:06.604085+00:00",
           "attempts": [
             {
               "status": 200,
@@ -653,7 +695,7 @@
           "tls_verify": "0",
           "bytes": 199411,
           "sha256": "315632718b6f4d077a714ad3d5795d731a4e483ee33316679c7dc85d3961c7c5",
-          "checked_at": "2026-12-24T18:43:07.676991+00:00",
+          "checked_at": "2026-12-25T00:44:33.072681+00:00",
           "attempts": [
             {
               "status": 200,
@@ -668,8 +710,24 @@
           "final_url": "https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances",
           "tls_verify": "0",
           "bytes": 211851,
-          "sha256": "7d25001b58c1a67816c05bbc5fba2cb5d0bda582781d562c2c9aee88a6f7cd4b",
-          "checked_at": "2026-12-24T18:42:38.454729+00:00",
+          "sha256": "71b777b643ecdec686f9bbff484c50944b4a715b037cba11d68d9aacbfc757c5",
+          "checked_at": "2026-12-25T00:44:05.905075+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit_code": 0,
+              "error": ""
+            }
+          ]
+        },
+        {
+          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50",
+          "status": 200,
+          "final_url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50",
+          "tls_verify": "0",
+          "bytes": 323141,
+          "sha256": "c526ef6c643724409d5a39065c91fe309fded151dc8a7a48c129b3191d590160",
+          "checked_at": "2026-12-25T00:44:05.698783+00:00",
           "attempts": [
             {
               "status": 200,
@@ -684,8 +742,40 @@
           "final_url": "https://www.who.int/publications/m/item/who-s-contribution-to-the-updated-bundibugyo-virus-continental-preparedness-and-response-plan",
           "tls_verify": "0",
           "bytes": 198745,
-          "sha256": "9e56740bbc8b2dd409ce825651afc44a979d4c8008b833dbb96556bcba4f6729",
-          "checked_at": "2026-12-24T18:42:40.696184+00:00",
+          "sha256": "aaf8ad702521586251b022b9a9f6f0c7078911fb3920c8fa97c855614d7431f2",
+          "checked_at": "2026-12-25T00:44:05.784965+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit_code": 0,
+              "error": ""
+            }
+          ]
+        },
+        {
+          "url": "https://cepi.net/bundibugyo-ebolavirus-vaccine-trial-drc-expands-include-modernas-investigational-candidate",
+          "status": 200,
+          "final_url": "https://cepi.net/bundibugyo-ebolavirus-vaccine-trial-drc-expands-include-modernas-investigational-candidate",
+          "tls_verify": "0",
+          "bytes": 98182,
+          "sha256": "d8a5d1ef045b179be310d34e8ef39094add55a53bfe0d399402dc337c31fad6d",
+          "checked_at": "2026-12-25T00:44:06.571144+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit_code": 0,
+              "error": ""
+            }
+          ]
+        },
+        {
+          "url": "https://www.unicef.org/press-releases/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola",
+          "status": 200,
+          "final_url": "https://www.unicef.org/press-releases/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola",
+          "tls_verify": "0",
+          "bytes": 220186,
+          "sha256": "7663213f667d27458fc0bc54fc8174abb15fab61c4321559de03cea63f2728a2",
+          "checked_at": "2026-12-25T00:44:09.588252+00:00",
           "attempts": [
             {
               "status": 200,
@@ -701,71 +791,7 @@
           "tls_verify": "0",
           "bytes": 126212,
           "sha256": "6e4b6c4aea4777369519db725ef090f916d26d92081a5f98943effaf570babba",
-          "checked_at": "2026-12-24T18:42:39.896848+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        {
-          "url": "https://cepi.net/bundibugyo-ebolavirus-vaccine-trial-drc-expands-include-modernas-investigational-candidate",
-          "status": 200,
-          "final_url": "https://cepi.net/bundibugyo-ebolavirus-vaccine-trial-drc-expands-include-modernas-investigational-candidate",
-          "tls_verify": "0",
-          "bytes": 98182,
-          "sha256": "2cd87ec0bcf4c616980744d19a0ac4ffe2966925c3c3422f1813137f20706a0d",
-          "checked_at": "2026-12-24T18:42:43.339834+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        {
-          "url": "https://www.unicef.org/press-releases/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola",
-          "status": 200,
-          "final_url": "https://www.unicef.org/press-releases/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola",
-          "tls_verify": "0",
-          "bytes": 220186,
-          "sha256": "04b0302b1d8a622b1a2631d39e50f62edbc05c0ebc9bd4af681ca4d3ebaddd3c",
-          "checked_at": "2026-12-24T18:42:41.090144+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        {
-          "url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50",
-          "status": 200,
-          "final_url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50",
-          "tls_verify": "0",
-          "bytes": 323141,
-          "sha256": "8b34beea15b6150c6585538f70af59c96836e48ac38fe586c9b88a0e62f9b158",
-          "checked_at": "2026-12-24T18:42:40.395001+00:00",
-          "attempts": [
-            {
-              "status": 200,
-              "exit_code": 0,
-              "error": ""
-            }
-          ]
-        },
-        {
-          "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
-          "status": 200,
-          "final_url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
-          "tls_verify": "0",
-          "bytes": 48957,
-          "sha256": "a397e4e8885138b98e348de2287fe7f2f2a208c24bc666f21bf8bedff508f975",
-          "checked_at": "2026-12-24T18:43:07.303658+00:00",
+          "checked_at": "2026-12-25T00:44:06.616806+00:00",
           "attempts": [
             {
               "status": 200,
@@ -777,7 +803,7 @@
       ]
     },
     "entry_requirement_review": {
-      "outcome": "Updated Dec 17, corrected signed renewal and Federal Register PDF byte-identical; no verified amendment. Preserve independent entry record.",
+      "outcome": "Corrected signed renewal and Federal Register PDF unchanged; expiry March 18 2027, no verified amendment/rescission; preserve independent record.",
       "retrievals": [
         {
           "url": "https://www.cdc.gov/port-health/legal-authorities/attestation-order.html",
@@ -786,7 +812,7 @@
           "tls_verify": "0",
           "bytes": 75782,
           "sha256": "49f4a63e9030e9cf31117e0038bab59c785dbbab248b17bb8c1fff5fdb888816",
-          "checked_at": "2026-12-24T18:42:43.452557+00:00",
+          "checked_at": "2026-12-25T00:44:11.851753+00:00",
           "attempts": [
             {
               "status": 200,
@@ -802,7 +828,7 @@
           "tls_verify": "0",
           "bytes": 329374,
           "sha256": "5826bf26e993f82ade4802de23337672807bf1cb23742348d0945fae82dc42c4",
-          "checked_at": "2026-12-24T18:42:43.510568+00:00",
+          "checked_at": "2026-12-25T00:44:11.833280+00:00",
           "attempts": [
             {
               "status": 200,
@@ -818,7 +844,7 @@
           "tls_verify": "0",
           "bytes": 3274,
           "sha256": "929f1dc226598e534ad346d4cc68dfa0ff31ac5a315eb7bb9f82ccd77ecb07f8",
-          "checked_at": "2026-12-24T18:42:43.612258+00:00",
+          "checked_at": "2026-12-25T00:44:10.505396+00:00",
           "attempts": [
             {
               "status": 200,
@@ -834,7 +860,7 @@
           "tls_verify": "0",
           "bytes": 251239,
           "sha256": "690483a2ac927fb2a4d8c8d6901b7b23eb7c46a535aeae708f894c4962f5bbcd",
-          "checked_at": "2026-12-24T18:43:05.006914+00:00",
+          "checked_at": "2026-12-25T00:44:30.198906+00:00",
           "attempts": [
             {
               "status": 200,
@@ -885,8 +911,8 @@
             "final_url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
             "tls_verify": "0",
             "bytes": 260907,
-            "sha256": "b74126acf99d167859a11f99a109e2480e024d31d41b3084a7bc59b266813268",
-            "checked_at": "2026-12-24T18:42:32.879647+00:00",
+            "sha256": "9af3d87d6eb8d66508cd979ad2e39594a4b7d6dc3ae4aa56bd866f0aa33e16d5",
+            "checked_at": "2026-12-25T00:43:59.975371+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -896,7 +922,7 @@
             ]
           },
           "method": "destination-specific official body extraction",
-          "source_content_sha256": "b74126acf99d167859a11f99a109e2480e024d31d41b3084a7bc59b266813268",
+          "source_content_sha256": "9af3d87d6eb8d66508cd979ad2e39594a4b7d6dc3ae4aa56bd866f0aa33e16d5",
           "source_content_hash_scope": "entire retrieved body",
           "evidence_sha256": "36776536c2d3bcdaf6b0b48ad323231a10628a4d12a6f6d2f3d12a6ad8a5516c"
         },
@@ -916,8 +942,8 @@
             "final_url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
             "tls_verify": "0",
             "bytes": 93197,
-            "sha256": "c556ccbf455699f33fe49214f77fef971317d7e7ce419c8d1d5cf1e93a8c36b5",
-            "checked_at": "2026-12-24T18:42:35.047084+00:00",
+            "sha256": "de3abf2e0296435c1c7523e3f26ae46a8f09e55cd9ca4a2b5307c15a8d379078",
+            "checked_at": "2026-12-25T00:43:59.245751+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -927,7 +953,7 @@
             ]
           },
           "method": "destination-specific official body extraction",
-          "source_content_sha256": "c556ccbf455699f33fe49214f77fef971317d7e7ce419c8d1d5cf1e93a8c36b5",
+          "source_content_sha256": "de3abf2e0296435c1c7523e3f26ae46a8f09e55cd9ca4a2b5307c15a8d379078",
           "source_content_hash_scope": "entire retrieved body",
           "evidence_sha256": "da840e4988aeefc7edc483c3e91fd7d9ba63f99726248e0e278eb21b2b3b908b"
         },
@@ -943,12 +969,12 @@
           },
           "retrieval": {
             "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-            "status": 0,
+            "status": 403,
             "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
             "tls_verify": "0",
             "bytes": 2789,
-            "sha256": "210ed34e8e889e36fbf32a9584de711f86920441c3ee8fff115e5187ec6df174",
-            "checked_at": "2026-12-24T18:42:51.524901+00:00",
+            "sha256": "d52a28a3fb74e6e84d4e007cf14b9784724e143332056ed39c4c65be0dc6ae67",
+            "checked_at": "2026-12-25T00:44:05.340501+00:00",
             "attempts": [
               {
                 "status": 403,
@@ -956,18 +982,18 @@
                 "error": ""
               },
               {
-                "status": 0,
-                "exit_code": 28,
-                "error": "curl: (28) Operation timed out after 18002 milliseconds with 0 bytes received"
+                "status": 403,
+                "exit_code": 0,
+                "error": ""
               }
             ]
           },
           "method": "official destination page body retrieved by web search",
-          "source_content_sha256": "58710713364afa2633c59672e22656ec426e425e3800683d877d453e30986815",
+          "source_content_sha256": "72f8312b2c5c70fdca9912d5e493fec3f6f47fe80a88d2c088a27a828f7ff043",
           "source_content_hash_scope": "official web retrieval excerpt; direct transport failed",
           "evidence_sha256": "e6a97447ada0b2b49ebc42900fe4ee0c4bd16420fd8164852546e038239decec",
-          "web_ref": "turn557168949view0",
-          "retrieval_reference": "Overall: Do not travel; Still current at:25 December 2026; Updated:05 December 2026; DRC-wide advice due to volatile security, conflict, violent protests, terrorism and kidnapping."
+          "web_ref": "turn661917671view0",
+          "excerpt": "Overall: Do not travel; Still current at: 25 December 2026; Updated: 05 December 2026; DRC-wide advice due to volatile security, conflict, violent protests, terrorism and kidnapping."
         },
         "CA": {
           "record": {
@@ -986,7 +1012,7 @@
             "tls_verify": "0",
             "bytes": 103155,
             "sha256": "80ad1df0290666e3bfde117a263fe54577e932e761b11701720c01d9a31f9d52",
-            "checked_at": "2026-12-24T18:42:35.925189+00:00",
+            "checked_at": "2026-12-25T00:44:00.447310+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1026,7 +1052,7 @@
             "tls_verify": "0",
             "bytes": 57897,
             "sha256": "ed97452e89a71a5f4d5a83bf4b038eadcb3bda534c28372aba440e918375cd4f",
-            "checked_at": "2026-12-24T18:42:33.500135+00:00",
+            "checked_at": "2026-12-25T00:44:00.593106+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1060,8 +1086,8 @@
             "final_url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
             "tls_verify": "0",
             "bytes": 37499,
-            "sha256": "aeeea79b81bc4dd86d7a75e85f300901c938d8a147f5032f31bc2fb5858eec0c",
-            "checked_at": "2026-12-24T18:42:33.976217+00:00",
+            "sha256": "4ff7c4450b4d77a4ce6f54b6e55fd2aec03b1d3d5afb0f6de007dfb49e778883",
+            "checked_at": "2026-12-25T00:44:00.120520+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1071,7 +1097,7 @@
             ]
           },
           "method": "destination-specific official body extraction",
-          "source_content_sha256": "aeeea79b81bc4dd86d7a75e85f300901c938d8a147f5032f31bc2fb5858eec0c",
+          "source_content_sha256": "4ff7c4450b4d77a4ce6f54b6e55fd2aec03b1d3d5afb0f6de007dfb49e778883",
           "source_content_hash_scope": "entire retrieved body",
           "evidence_sha256": "fa4bfacea7bb7fa49b68dd85bd469765f3bda2e2833c110c85289c451a373142"
         },
@@ -1092,7 +1118,7 @@
             "tls_verify": "0",
             "bytes": 55434,
             "sha256": "b5857c9fc43d543a9ec159c8434df59eb91c4b7f63e469b5a0d3d86ffbe5a85d",
-            "checked_at": "2026-12-24T18:42:34.499177+00:00",
+            "checked_at": "2026-12-25T00:43:59.262839+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1123,7 +1149,7 @@
             "tls_verify": "0",
             "bytes": 294746,
             "sha256": "539e074cb6d1dbf2808951a9fa475cec5d3ca1f03356329a38f35ce249615f2e",
-            "checked_at": "2026-12-24T18:42:36.810775+00:00",
+            "checked_at": "2026-12-25T00:43:59.689091+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1140,16 +1166,16 @@
       },
       "pending_evidence": {
         "FR": {
-          "reason": "New Dec 24 destination-specific security notice for South Kivu N5 Bukavu–Uvira corridor and fighting just north of Uvira. Existing regional grade mapping remains unapproved; pending. El Niño card is Oct 29 and separate.",
+          "reason": "December 24 South Kivu N5 Bukavu–Uvira security notice, fighting north of Uvira; regional advice. No approved grade mapping.",
           "retrievals": [
             {
               "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/",
               "status": 200,
               "final_url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs",
               "tls_verify": "0",
-              "bytes": 138384,
-              "sha256": "086a4a8137410b2446f9ce724ab1efafa8c61346fd5e5ebde3961ecd8c718d3c",
-              "checked_at": "2026-12-24T18:42:34.045536+00:00",
+              "bytes": 138390,
+              "sha256": "3b405d0ea034562058568540a71e23b40b5aa1b7e1fa0dce482c7aac9918aeba",
+              "checked_at": "2026-12-25T00:44:01.238909+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1165,13 +1191,8 @@
               "tls_verify": "0",
               "bytes": 76362,
               "sha256": "1a926eb37b4ffe1751a30381919f5434995d9b015a2995757e64cf765096b105",
-              "checked_at": "2026-12-24T18:42:55.531012+00:00",
+              "checked_at": "2026-12-25T00:44:12.787144+00:00",
               "attempts": [
-                {
-                  "status": 503,
-                  "exit_code": 0,
-                  "error": ""
-                },
                 {
                   "status": 200,
                   "exit_code": 0,
@@ -1184,9 +1205,9 @@
               "status": 200,
               "final_url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
               "tls_verify": "0",
-              "bytes": 83807,
-              "sha256": "10295ef02e7bbf614ce02f0796bb27264b689f6cdd9ffb0bbe43bb4c50d1cc05",
-              "checked_at": "2026-12-24T18:43:51.064728+00:00",
+              "bytes": 83805,
+              "sha256": "b11ed137125da12265119476bfe08091ab492f4c37fcb3160326957f7b1073b8",
+              "checked_at": "2026-12-25T00:44:35.071944+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1202,7 +1223,7 @@
               "tls_verify": "0",
               "bytes": 53494,
               "sha256": "13304e13c968647c304ea9fe37ecedaf6a367d48fd3e4788d500df5db3749994",
-              "checked_at": "2026-12-24T18:43:50.942768+00:00",
+              "checked_at": "2026-12-25T00:44:34.553689+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1212,31 +1233,27 @@
               ]
             }
           ],
-          "evidence": [
-            "Dernière mise à jour le : 24 décembre 2026",
-            "La situation sécuritaire dans le Sud-Kivu, notamment sur l’axe N 5 qui relie Bukavu à Uvira, est fortement dégradée.",
-            "Des combats ont lieu en ce moment un peu plus au nord de la ville d’Uvira.",
-            "Pour rappel, il est formellement déconseillé de se rendre dans cette zone.",
-            "Date de mise en ligne le : 24 décembre 2026"
-          ],
-          "published_at": "2026-12-24",
-          "scope": "South Kivu, N5 between Bukavu and Uvira; fighting north of Uvira; regional security advisory; not a nationwide or Ebola-grade change",
-          "source_url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/dernieres-minutes-et-alertes"
+          "previous_evidence_path": "data/audits/2026-12-24T1845Z.json"
         },
         "ES": {
-          "reason": "Destination advice current 24 Dec, updated 18 Aug; avoid nonessential travel and high-risk regions; no approved mapping.",
+          "reason": "Registry and destination returned HTTP 503; search excerpt confirms current December 24 and updated August 18, but full body could not be reverified. Previous evidence retained; no approved mapping.",
           "retrievals": [
             {
               "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
-              "status": 200,
+              "status": 503,
               "final_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
               "tls_verify": "0",
-              "bytes": 1165932,
-              "sha256": "e6a7fc80e3973bd650ce16522333eb2ebd52f88b9f1e24b59d403e94be252be5",
-              "checked_at": "2026-12-24T18:42:35.221946+00:00",
+              "bytes": 31212,
+              "sha256": "1185a2be2437d60be37ddbc7c55e994d12cf752b9748c3e24367273f665d784a",
+              "checked_at": "2026-12-25T00:44:06.232063+00:00",
               "attempts": [
                 {
-                  "status": 200,
+                  "status": 503,
+                  "exit_code": 0,
+                  "error": ""
+                },
+                {
+                  "status": 503,
                   "exit_code": 0,
                   "error": ""
                 }
@@ -1244,38 +1261,12 @@
             },
             {
               "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
-              "status": 200,
+              "status": 503,
               "final_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
               "tls_verify": "0",
-              "bytes": 67933,
-              "sha256": "c991d40226635860722b8fede4aefc6b4e812404f2932f8f218f12e931dd1569",
-              "checked_at": "2026-12-24T18:42:45.823787+00:00",
-              "attempts": [
-                {
-                  "status": 200,
-                  "exit_code": 0,
-                  "error": ""
-                }
-              ]
-            }
-          ],
-          "evidence": [
-            "Recomendaciones vigentes a 24 de diciembre de 2026",
-            "Última actualización el 18 de agosto de 2026",
-            "SE DESACONSEJA TODO VIAJE NO ESENCIAL A LA RDC"
-          ]
-        },
-        "PT": {
-          "reason": "HTTP 503; no verified destination classification.",
-          "retrievals": [
-            {
-              "url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
-              "status": 503,
-              "final_url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
-              "tls_verify": "0",
-              "bytes": 98,
-              "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
-              "checked_at": "2026-12-24T18:42:40.318433+00:00",
+              "bytes": 31212,
+              "sha256": "bd4049d94cbc045741429b04259ce7df627758de1ea187fe7959bff883bc6e2c",
+              "checked_at": "2026-12-25T00:44:16.765963+00:00",
               "attempts": [
                 {
                   "status": 503,
@@ -1290,10 +1281,37 @@
               ]
             }
           ],
-          "evidence": []
+          "previous_evidence_path": "data/audits/2026-12-24T1845Z.json"
+        },
+        "PT": {
+          "reason": "Registry HTTP 403; no verified destination classification.",
+          "retrievals": [
+            {
+              "url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
+              "status": 403,
+              "final_url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
+              "tls_verify": "0",
+              "bytes": 28540,
+              "sha256": "895098759b2c2f3f0ff1237ea0d5ab9ab118eaa247cab0e53d0cf9ee36cffbb8",
+              "checked_at": "2026-12-25T00:44:09.256206+00:00",
+              "attempts": [
+                {
+                  "status": 503,
+                  "exit_code": 0,
+                  "error": ""
+                },
+                {
+                  "status": 403,
+                  "exit_code": 0,
+                  "error": ""
+                }
+              ]
+            }
+          ],
+          "previous_evidence_path": "data/audits/2026-12-24T1845Z.json"
         },
         "HK": {
-          "reason": "Nonessential travel health advice; no approved grade mapping.",
+          "reason": "Official DRC health advice against nonessential travel; no approved grade mapping.",
           "retrievals": [
             {
               "url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
@@ -1301,8 +1319,8 @@
               "final_url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
               "tls_verify": "0",
               "bytes": 76208,
-              "sha256": "02fe5d4fdb2dc9641940cc5726873d56ae120975d79a745fe4bb6343addae51d",
-              "checked_at": "2026-12-24T18:42:34.355398+00:00",
+              "sha256": "7fcfa94098e8045a856d7f600dedd8a5d8e2e1a2bf98e7f11ccbb9a60436d0b6",
+              "checked_at": "2026-12-25T00:44:01.356307+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1317,8 +1335,8 @@
               "final_url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
               "tls_verify": "0",
               "bytes": 76208,
-              "sha256": "02fe5d4fdb2dc9641940cc5726873d56ae120975d79a745fe4bb6343addae51d",
-              "checked_at": "2026-12-24T18:42:34.355398+00:00",
+              "sha256": "7fcfa94098e8045a856d7f600dedd8a5d8e2e1a2bf98e7f11ccbb9a60436d0b6",
+              "checked_at": "2026-12-25T00:44:13.567994+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1328,12 +1346,10 @@
               ]
             }
           ],
-          "evidence": [
-            "Hong Kong residents should avoid non-essential travel to the Democratic Republic of the Congo"
-          ]
+          "previous_evidence_path": "data/audits/2026-12-24T1845Z.json"
         },
         "MO": {
-          "reason": "Registry shows Nov 26 notice; linked body HTTP 403; no verified grade.",
+          "reason": "Registry lists November 26 notice; linked body HTTP 403; no verified grade.",
           "retrievals": [
             {
               "url": "https://ep.macaotourism.gov.mo/travelAlert/travelalert.php?country_code=CD&lang=en",
@@ -1342,7 +1358,7 @@
               "tls_verify": "0",
               "bytes": 8452,
               "sha256": "4c332b45d4e1d13ec79243cd29c15f9f57e51efa92db3168f6d4eca9a9e7965f",
-              "checked_at": "2026-12-24T18:42:34.018854+00:00",
+              "checked_at": "2026-12-25T00:44:00.701737+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1358,7 +1374,7 @@
               "tls_verify": "0",
               "bytes": 195,
               "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
-              "checked_at": "2026-12-24T18:42:53.593315+00:00",
+              "checked_at": "2026-12-25T00:44:15.870290+00:00",
               "attempts": [
                 {
                   "status": 403,
@@ -1373,12 +1389,10 @@
               ]
             }
           ],
-          "evidence": [
-            "26/11/2026 - Security Situation Update in the Democratic Republic of Congo (November 25, 2026)"
-          ]
+          "previous_evidence_path": "data/audits/2026-12-24T1845Z.json"
         },
         "KR": {
-          "reason": "Dec 23 notice confirms travel-ban extension in all North Kivu, South Kivu and Ituri through 31 July 2027; no approved mapping.",
+          "reason": "December 24 official notices confirm Q-CODE/health questionnaire obligation for DRC stays or transit entering Korea in Q1 2027 (Ebola designation since May 19), and recommend obtaining a suitable visa before travel to DRC; December 23 notice confirms regional travel ban through July 31 2027. No approved grade mapping.",
           "retrievals": [
             {
               "url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
@@ -1386,24 +1400,8 @@
               "final_url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
               "tls_verify": "0",
               "bytes": 202377,
-              "sha256": "cd6ac774acc356e3ef5827dc50fdbae7f716a8fea239d1a28f32f33269a9a53c",
-              "checked_at": "2026-12-24T18:42:38.209917+00:00",
-              "attempts": [
-                {
-                  "status": 200,
-                  "exit_code": 0,
-                  "error": ""
-                }
-              ]
-            },
-            {
-              "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048708/detail",
-              "status": 200,
-              "final_url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048708/detail",
-              "tls_verify": "0",
-              "bytes": 183954,
-              "sha256": "20291b519035c04d652d0a16dbe54892ef48d9aa68bc6c1e3a698e1f553b2895",
-              "checked_at": "2026-12-24T18:43:09.332843+00:00",
+              "sha256": "2464339e5d5491a6588c1419a5005bac298945d0d26fe2931c49c3157d6fe013",
+              "checked_at": "2026-12-25T00:44:01.171368+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1418,8 +1416,29 @@
               "final_url": "https://0404.go.kr/bbs/safetyNtc/1297253/detail2?ntnCd=215",
               "tls_verify": "0",
               "bytes": 166054,
-              "sha256": "1254f0912ee15185ea092e3252809ad97badfc7b3301244eaa9151fd309d2b09",
-              "checked_at": "2026-12-24T18:43:09.852371+00:00",
+              "sha256": "fb02f8edc248fd16ece6c9374e7d3b80b6a8f14a8420093fb71f73c0360cab7a",
+              "checked_at": "2026-12-25T00:44:38.531998+00:00",
+              "attempts": [
+                {
+                  "status": 503,
+                  "exit_code": 0,
+                  "error": ""
+                },
+                {
+                  "status": 200,
+                  "exit_code": 0,
+                  "error": ""
+                }
+              ]
+            },
+            {
+              "url": "https://0404.go.kr/bbs/safetyNtc/1297255/detail2?ntnCd=215",
+              "status": 200,
+              "final_url": "https://0404.go.kr/bbs/safetyNtc/1297255/detail2?ntnCd=215",
+              "tls_verify": "0",
+              "bytes": 170717,
+              "sha256": "7477bd1d7233df987919f4a49cba9c15edc7747ba226532de92af62ae4634f7f",
+              "checked_at": "2026-12-25T00:45:39.385000+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1429,45 +1448,13 @@
               ]
             },
             {
-              "url": "https://0404.go.kr/bbs/safetyNtc/1297250/detail2?ntnCd=215",
+              "url": "https://0404.go.kr/bbs/safetyNtc/1297254/detail2?ntnCd=215",
               "status": 200,
-              "final_url": "https://0404.go.kr/bbs/safetyNtc/1297250/detail2?ntnCd=215",
+              "final_url": "https://0404.go.kr/bbs/safetyNtc/1297254/detail2?ntnCd=215",
               "tls_verify": "0",
-              "bytes": 165548,
-              "sha256": "ff9518f4d898a46b054d9ff9ccb0d5e1c98e30a0f4ca0c00fad72596d4849e45",
-              "checked_at": "2026-12-24T18:42:59.375719+00:00",
-              "attempts": [
-                {
-                  "status": 200,
-                  "exit_code": 0,
-                  "error": ""
-                }
-              ]
-            },
-            {
-              "url": "https://0404.go.kr/bbs/safetyNtc/1297252/detail2?ntnCd=215",
-              "status": 200,
-              "final_url": "https://0404.go.kr/bbs/safetyNtc/1297252/detail2?ntnCd=215",
-              "tls_verify": "0",
-              "bytes": 165942,
-              "sha256": "fc48813846a1ca3fdadd3b2146a316a793409a15f6981391377e61136f3e3126",
-              "checked_at": "2026-12-24T18:43:04.292030+00:00",
-              "attempts": [
-                {
-                  "status": 200,
-                  "exit_code": 0,
-                  "error": ""
-                }
-              ]
-            },
-            {
-              "url": "https://0404.go.kr/bbs/safetyNtc/1297251/detail2?ntnCd=215",
-              "status": 200,
-              "final_url": "https://0404.go.kr/bbs/safetyNtc/1297251/detail2?ntnCd=215",
-              "tls_verify": "0",
-              "bytes": 180849,
-              "sha256": "923d5e35a9c9123045e21fe5b5968509f7db816a345c4d835ac0eabe152e0771",
-              "checked_at": "2026-12-24T18:43:04.645336+00:00",
+              "bytes": 164829,
+              "sha256": "8651517215c28dc44cdcf17339131d97def36b524cdcc9129849d1cfca872302",
+              "checked_at": "2026-12-25T00:45:38.879674+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1477,14 +1464,26 @@
               ]
             }
           ],
-          "evidence": [
-            "등록일 2026-12-23",
-            "북키부주(Nord-Kivu), 남키부주(Sud-Kivu), 이투리주(Ituri) 전역",
-            "지정 기간: 2027.7.31.까지"
+          "previous_evidence_path": "data/audits/2026-12-24T1845Z.json",
+          "new_notices": [
+            {
+              "published_at": "2026-12-24",
+              "type": "quarantine",
+              "scope": "DRC stay/transit; Korea entry; Q1 2027 designation, Ebola since 2026-05-19",
+              "evidence": "Q-CODE or health questionnaire required regardless of symptoms",
+              "source_url": "https://0404.go.kr/bbs/safetyNtc/1297255/detail2?ntnCd=215"
+            },
+            {
+              "published_at": "2026-12-24",
+              "type": "visa",
+              "scope": "Korean nationals visiting DRC",
+              "evidence": "Electronic visa is advance approval and does not guarantee admission; embassy advises obtaining entry-purpose visa before departure and bringing supporting documents.",
+              "source_url": "https://0404.go.kr/bbs/safetyNtc/1297254/detail2?ntnCd=215"
+            }
           ]
         },
         "TH": {
-          "reason": "May 22 consular notice advises avoiding nonessential travel in DRC/Uganda risk areas; no approved grade.",
+          "reason": "May 22 consular notice advises avoiding nonessential travel to DRC/Uganda risk areas; original official body retrieved via web tool, direct HTTP 429; no approved grade mapping.",
           "retrievals": [
             {
               "url": "https://www.mfa.go.th/",
@@ -1492,8 +1491,8 @@
               "final_url": "https://www.mfa.go.th/",
               "tls_verify": "0",
               "bytes": 312555,
-              "sha256": "0968b110d955610629d08d1068ae2ad11c8feecfdfc124b31180c1fe2441ebd8",
-              "checked_at": "2026-12-24T18:42:37.179100+00:00",
+              "sha256": "696b300a48ff8b7c2f636d0dc83191eef2649f13759d34b4cdfbf54d744c8645",
+              "checked_at": "2026-12-25T00:43:59.876599+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1504,28 +1503,31 @@
             },
             {
               "url": "https://consular.mfa.go.th/th/content/22-5-69-001",
-              "status": 200,
+              "status": 429,
               "final_url": "https://consular.mfa.go.th/th/content/22-5-69-001",
               "tls_verify": "0",
-              "bytes": 120539,
-              "sha256": "dcaadd1f50021a56b9323910f213d192e58622a376179d0ca993ecd74229a824",
-              "checked_at": "2026-12-24T18:42:49.378268+00:00",
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "checked_at": "2026-12-25T00:44:16.429368+00:00",
               "attempts": [
                 {
-                  "status": 200,
+                  "status": 429,
+                  "exit_code": 0,
+                  "error": ""
+                },
+                {
+                  "status": 429,
                   "exit_code": 0,
                   "error": ""
                 }
               ]
             }
           ],
-          "evidence": [
-            "22 พ.ค. 2569",
-            "หลีกเลี่ยงการเดินทางไปในพื้นที่เสี่ยงข้างต้น หากไม่มีความจำเป็น"
-          ]
+          "previous_evidence_path": "data/audits/2026-12-24T1845Z.json",
+          "web_ref": "turn748561338view1"
         },
         "MY": {
-          "reason": "Generic registry only; no destination-specific classification verified.",
+          "reason": "Generic ministry registry only; no destination-specific classification verified.",
           "retrievals": [
             {
               "url": "https://www.kln.gov.my/",
@@ -1533,8 +1535,8 @@
               "final_url": "https://www.kln.gov.my/",
               "tls_verify": "0",
               "bytes": 183899,
-              "sha256": "fb2a01f9d3ff83d58a5a9d8ffeb23aab6c2ec732c51c60f08471f07189c9aa35",
-              "checked_at": "2026-12-24T18:42:39.684540+00:00",
+              "sha256": "d10190a43fab96e921efa3cf3af7d935fee6f1a98f1ccb3c1e51ed893991c09e",
+              "checked_at": "2026-12-25T00:44:01.808808+00:00",
               "attempts": [
                 {
                   "status": 200,
@@ -1544,44 +1546,34 @@
               ]
             }
           ],
-          "evidence": []
+          "previous_evidence_path": "data/audits/2026-12-24T1845Z.json"
         }
       },
       "recovered": [
-        "US"
+        "US: prior scheduled HTTP 403; current direct source body verified."
       ],
       "pending_source_updates": [
-        {
-          "code": "FR",
-          "published_at": "2026-12-24",
-          "summary": "South Kivu, N5 between Bukavu and Uvira; fighting north of Uvira; regional security advisory; not a nationwide or Ebola-grade change",
-          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/dernieres-minutes-et-alertes",
-          "status": "verified source text; pending classification; no grade promotion"
-        }
+        "KR: two December 24 official notices parsed; not an approved grade."
       ]
     },
     "actions_review": {
       "collector": {
-        "id": 51597554794,
+        "id": 51681129597,
+        "job_id": 159756569223,
         "conclusion": "failure",
-        "head_sha": "1d1779b063560b5572c99fd676b7a84eaa2e927f",
+        "head_sha": "adfbd24bba99fecd9c39896622d5b8b054f34aea",
         "reason": "CDC/ECDC counts differ; retain published bundle for review",
         "advisory_blocked": {
           "US": "HTTP Error 403: Forbidden"
-        },
-        "job_id": 159477956500
+        }
       },
       "latest_pages": {
-        "id": 51589132162,
+        "id": 51646664084,
         "conclusion": "success",
-        "head_sha": "57cf268453441fbfb8cc27fded1f338b27af4bd5"
+        "head_sha": "5d5a5e8d0284420be2c874353660bb56dc9bf70c"
       },
       "post_pages": {
-        "id": 51646664084,
-        "status": "completed",
-        "conclusion": "success",
-        "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/51646664084",
-        "head_sha": "5d5a5e8d0284420be2c874353660bb56dc9bf70c"
+        "status": "pending observation"
       }
     },
     "official_source_reads": {
@@ -1591,8 +1583,8 @@
         "final_url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
         "tls_verify": "0",
         "bytes": 260907,
-        "sha256": "b74126acf99d167859a11f99a109e2480e024d31d41b3084a7bc59b266813268",
-        "checked_at": "2026-12-24T18:42:32.879647+00:00",
+        "sha256": "9af3d87d6eb8d66508cd979ad2e39594a4b7d6dc3ae4aa56bd866f0aa33e16d5",
+        "checked_at": "2026-12-25T00:43:59.975371+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1607,8 +1599,8 @@
         "final_url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
         "tls_verify": "0",
         "bytes": 93197,
-        "sha256": "c556ccbf455699f33fe49214f77fef971317d7e7ce419c8d1d5cf1e93a8c36b5",
-        "checked_at": "2026-12-24T18:42:35.047084+00:00",
+        "sha256": "de3abf2e0296435c1c7523e3f26ae46a8f09e55cd9ca4a2b5307c15a8d379078",
+        "checked_at": "2026-12-25T00:43:59.245751+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1619,12 +1611,12 @@
       },
       "AU": {
         "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-        "status": 0,
+        "status": 403,
         "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
         "tls_verify": "0",
         "bytes": 2789,
-        "sha256": "210ed34e8e889e36fbf32a9584de711f86920441c3ee8fff115e5187ec6df174",
-        "checked_at": "2026-12-24T18:42:51.524901+00:00",
+        "sha256": "d52a28a3fb74e6e84d4e007cf14b9784724e143332056ed39c4c65be0dc6ae67",
+        "checked_at": "2026-12-25T00:44:05.340501+00:00",
         "attempts": [
           {
             "status": 403,
@@ -1632,9 +1624,9 @@
             "error": ""
           },
           {
-            "status": 0,
-            "exit_code": 28,
-            "error": "curl: (28) Operation timed out after 18002 milliseconds with 0 bytes received"
+            "status": 403,
+            "exit_code": 0,
+            "error": ""
           }
         ]
       },
@@ -1645,7 +1637,7 @@
         "tls_verify": "0",
         "bytes": 103155,
         "sha256": "80ad1df0290666e3bfde117a263fe54577e932e761b11701720c01d9a31f9d52",
-        "checked_at": "2026-12-24T18:42:35.925189+00:00",
+        "checked_at": "2026-12-25T00:44:00.447310+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1659,9 +1651,9 @@
         "status": 200,
         "final_url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs",
         "tls_verify": "0",
-        "bytes": 138384,
-        "sha256": "086a4a8137410b2446f9ce724ab1efafa8c61346fd5e5ebde3961ecd8c718d3c",
-        "checked_at": "2026-12-24T18:42:34.045536+00:00",
+        "bytes": 138390,
+        "sha256": "3b405d0ea034562058568540a71e23b40b5aa1b7e1fa0dce482c7aac9918aeba",
+        "checked_at": "2026-12-25T00:44:01.238909+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1672,28 +1664,12 @@
       },
       "ES": {
         "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
-        "status": 200,
+        "status": 503,
         "final_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
         "tls_verify": "0",
-        "bytes": 1165932,
-        "sha256": "e6a7fc80e3973bd650ce16522333eb2ebd52f88b9f1e24b59d403e94be252be5",
-        "checked_at": "2026-12-24T18:42:35.221946+00:00",
-        "attempts": [
-          {
-            "status": 200,
-            "exit_code": 0,
-            "error": ""
-          }
-        ]
-      },
-      "PT": {
-        "url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
-        "status": 503,
-        "final_url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
-        "tls_verify": "0",
-        "bytes": 98,
-        "sha256": "33fbc61ad080ef68dd7a6479f8c53f1bf864dba2930567dbbc4ceb47490a1909",
-        "checked_at": "2026-12-24T18:42:40.318433+00:00",
+        "bytes": 31212,
+        "sha256": "1185a2be2437d60be37ddbc7c55e994d12cf752b9748c3e24367273f665d784a",
+        "checked_at": "2026-12-25T00:44:06.232063+00:00",
         "attempts": [
           {
             "status": 503,
@@ -1707,6 +1683,27 @@
           }
         ]
       },
+      "PT": {
+        "url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
+        "status": 403,
+        "final_url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
+        "tls_verify": "0",
+        "bytes": 28540,
+        "sha256": "895098759b2c2f3f0ff1237ea0d5ab9ab118eaa247cab0e53d0cf9ee36cffbb8",
+        "checked_at": "2026-12-25T00:44:09.256206+00:00",
+        "attempts": [
+          {
+            "status": 503,
+            "exit_code": 0,
+            "error": ""
+          },
+          {
+            "status": 403,
+            "exit_code": 0,
+            "error": ""
+          }
+        ]
+      },
       "CN": {
         "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
         "status": 200,
@@ -1714,7 +1711,7 @@
         "tls_verify": "0",
         "bytes": 57897,
         "sha256": "ed97452e89a71a5f4d5a83bf4b038eadcb3bda534c28372aba440e918375cd4f",
-        "checked_at": "2026-12-24T18:42:33.500135+00:00",
+        "checked_at": "2026-12-25T00:44:00.593106+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1729,8 +1726,8 @@
         "final_url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
         "tls_verify": "0",
         "bytes": 76208,
-        "sha256": "02fe5d4fdb2dc9641940cc5726873d56ae120975d79a745fe4bb6343addae51d",
-        "checked_at": "2026-12-24T18:42:34.355398+00:00",
+        "sha256": "7fcfa94098e8045a856d7f600dedd8a5d8e2e1a2bf98e7f11ccbb9a60436d0b6",
+        "checked_at": "2026-12-25T00:44:01.356307+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1746,7 +1743,7 @@
         "tls_verify": "0",
         "bytes": 8452,
         "sha256": "4c332b45d4e1d13ec79243cd29c15f9f57e51efa92db3168f6d4eca9a9e7965f",
-        "checked_at": "2026-12-24T18:42:34.018854+00:00",
+        "checked_at": "2026-12-25T00:44:00.701737+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1761,8 +1758,8 @@
         "final_url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
         "tls_verify": "0",
         "bytes": 37499,
-        "sha256": "aeeea79b81bc4dd86d7a75e85f300901c938d8a147f5032f31bc2fb5858eec0c",
-        "checked_at": "2026-12-24T18:42:33.976217+00:00",
+        "sha256": "4ff7c4450b4d77a4ce6f54b6e55fd2aec03b1d3d5afb0f6de007dfb49e778883",
+        "checked_at": "2026-12-25T00:44:00.120520+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1778,7 +1775,7 @@
         "tls_verify": "0",
         "bytes": 55434,
         "sha256": "b5857c9fc43d543a9ec159c8434df59eb91c4b7f63e469b5a0d3d86ffbe5a85d",
-        "checked_at": "2026-12-24T18:42:34.499177+00:00",
+        "checked_at": "2026-12-25T00:43:59.262839+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1793,8 +1790,8 @@
         "final_url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
         "tls_verify": "0",
         "bytes": 202377,
-        "sha256": "cd6ac774acc356e3ef5827dc50fdbae7f716a8fea239d1a28f32f33269a9a53c",
-        "checked_at": "2026-12-24T18:42:38.209917+00:00",
+        "sha256": "2464339e5d5491a6588c1419a5005bac298945d0d26fe2931c49c3157d6fe013",
+        "checked_at": "2026-12-25T00:44:01.171368+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1809,8 +1806,8 @@
         "final_url": "https://www.mfa.go.th/",
         "tls_verify": "0",
         "bytes": 312555,
-        "sha256": "0968b110d955610629d08d1068ae2ad11c8feecfdfc124b31180c1fe2441ebd8",
-        "checked_at": "2026-12-24T18:42:37.179100+00:00",
+        "sha256": "696b300a48ff8b7c2f636d0dc83191eef2649f13759d34b4cdfbf54d744c8645",
+        "checked_at": "2026-12-25T00:43:59.876599+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1825,8 +1822,8 @@
         "final_url": "https://www.kln.gov.my/",
         "tls_verify": "0",
         "bytes": 183899,
-        "sha256": "fb2a01f9d3ff83d58a5a9d8ffeb23aab6c2ec732c51c60f08471f07189c9aa35",
-        "checked_at": "2026-12-24T18:42:39.684540+00:00",
+        "sha256": "d10190a43fab96e921efa3cf3af7d935fee6f1a98f1ccb3c1e51ed893991c09e",
+        "checked_at": "2026-12-25T00:44:01.808808+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1842,7 +1839,7 @@
         "tls_verify": "0",
         "bytes": 294746,
         "sha256": "539e074cb6d1dbf2808951a9fa475cec5d3ca1f03356329a38f35ce249615f2e",
-        "checked_at": "2026-12-24T18:42:36.810775+00:00",
+        "checked_at": "2026-12-25T00:43:59.689091+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1858,7 +1855,7 @@
         "tls_verify": "0",
         "bytes": 72797,
         "sha256": "b03b5526fd70dcddc6dc4202b64f866606e480512ad80febe9e4fecdfa810830",
-        "checked_at": "2026-12-24T18:42:36.601101+00:00",
+        "checked_at": "2026-12-25T00:44:06.336016+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1874,7 +1871,7 @@
         "tls_verify": "0",
         "bytes": 118182,
         "sha256": "e7eabffa28b6d61513f273cf88b834883efca09a085ca8407f0e0995080ba49a",
-        "checked_at": "2026-12-24T18:42:37.801836+00:00",
+        "checked_at": "2026-12-25T00:44:06.451931+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1889,8 +1886,8 @@
         "final_url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
         "tls_verify": "0",
         "bytes": 211555,
-        "sha256": "555a703d6b398f94752924efb77131d4de8411f10c1855c7860ccb8a415a7bfa",
-        "checked_at": "2026-12-24T18:42:38.478534+00:00",
+        "sha256": "da7485073f2b7933c6f7d9145ec4651103d4b21f0f9a512a8f85d874b8295f28",
+        "checked_at": "2026-12-25T00:44:05.676555+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1905,8 +1902,8 @@
         "final_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
         "tls_verify": "0",
         "bytes": 224932,
-        "sha256": "36971a5a98052b888ce24e7a1c8ecb665ab835427f5cd06a135ec3212bec607b",
-        "checked_at": "2026-12-24T18:42:38.526090+00:00",
+        "sha256": "4c4e345b4f0cea68983d25917c070ac36e9cf18f2ec12f6c87b3e85081945d76",
+        "checked_at": "2026-12-25T00:44:05.648154+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1922,7 +1919,7 @@
         "tls_verify": "0",
         "bytes": 441676,
         "sha256": "81a32c7c6541f802c250c8dbe2ec916bae7377de5e6fe30d51eed089d22b5911",
-        "checked_at": "2026-12-24T18:42:38.580674+00:00",
+        "checked_at": "2026-12-25T00:44:05.884581+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1936,9 +1933,9 @@
         "status": 200,
         "final_url": "https://www.afro.who.int/health-topics/disease-outbreaks/ebola-who-african-region",
         "tls_verify": "0",
-        "bytes": 49535,
-        "sha256": "11c189d2757886bf06ed747830abf537ff9c01de3224165dcd26f07a3c3e5ba6",
-        "checked_at": "2026-12-24T18:42:40.528122+00:00",
+        "bytes": 49601,
+        "sha256": "e49ccd7f05201292fa369ef25259b7fe6c3ac1d91c5bd7141dd948d512270266",
+        "checked_at": "2026-12-25T00:44:06.400602+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1952,9 +1949,9 @@
         "status": 200,
         "final_url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
         "tls_verify": "0",
-        "bytes": 129294,
-        "sha256": "f9428d6b4cb33fdc368ba7b8140746e9927bb2db8ef9366fcdb6979b059e6288",
-        "checked_at": "2026-12-24T18:42:40.664434+00:00",
+        "bytes": 129342,
+        "sha256": "4a9bd2e94727b10d01a1623e1dacf807eb5697a7acbbb9a8300453b5f43e4256",
+        "checked_at": "2026-12-25T00:44:06.604085+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1969,8 +1966,8 @@
         "final_url": "https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances",
         "tls_verify": "0",
         "bytes": 211851,
-        "sha256": "7d25001b58c1a67816c05bbc5fba2cb5d0bda582781d562c2c9aee88a6f7cd4b",
-        "checked_at": "2026-12-24T18:42:38.454729+00:00",
+        "sha256": "71b777b643ecdec686f9bbff484c50944b4a715b037cba11d68d9aacbfc757c5",
+        "checked_at": "2026-12-25T00:44:05.905075+00:00",
         "attempts": [
           {
             "status": 200,
@@ -1986,7 +1983,7 @@
         "tls_verify": "0",
         "bytes": 126212,
         "sha256": "6e4b6c4aea4777369519db725ef090f916d26d92081a5f98943effaf570babba",
-        "checked_at": "2026-12-24T18:42:39.896848+00:00",
+        "checked_at": "2026-12-25T00:44:06.616806+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2002,7 +1999,7 @@
         "tls_verify": "0",
         "bytes": 422397,
         "sha256": "eba3f4fe84177798eff5edfaed3414afe38835bbe12a15e8a0111b67a425c7d0",
-        "checked_at": "2026-12-24T18:42:38.548723+00:00",
+        "checked_at": "2026-12-25T00:44:05.838880+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2017,8 +2014,8 @@
         "final_url": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-50",
         "tls_verify": "0",
         "bytes": 323141,
-        "sha256": "8b34beea15b6150c6585538f70af59c96836e48ac38fe586c9b88a0e62f9b158",
-        "checked_at": "2026-12-24T18:42:40.395001+00:00",
+        "sha256": "c526ef6c643724409d5a39065c91fe309fded151dc8a7a48c129b3191d590160",
+        "checked_at": "2026-12-25T00:44:05.698783+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2033,8 +2030,8 @@
         "final_url": "https://www.who.int/publications/m/item/who-s-contribution-to-the-updated-bundibugyo-virus-continental-preparedness-and-response-plan",
         "tls_verify": "0",
         "bytes": 198745,
-        "sha256": "9e56740bbc8b2dd409ce825651afc44a979d4c8008b833dbb96556bcba4f6729",
-        "checked_at": "2026-12-24T18:42:40.696184+00:00",
+        "sha256": "aaf8ad702521586251b022b9a9f6f0c7078911fb3920c8fa97c855614d7431f2",
+        "checked_at": "2026-12-25T00:44:05.784965+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2049,8 +2046,8 @@
         "final_url": "https://cepi.net/bundibugyo-ebolavirus-vaccine-trial-drc-expands-include-modernas-investigational-candidate",
         "tls_verify": "0",
         "bytes": 98182,
-        "sha256": "2cd87ec0bcf4c616980744d19a0ac4ffe2966925c3c3422f1813137f20706a0d",
-        "checked_at": "2026-12-24T18:42:43.339834+00:00",
+        "sha256": "d8a5d1ef045b179be310d34e8ef39094add55a53bfe0d399402dc337c31fad6d",
+        "checked_at": "2026-12-25T00:44:06.571144+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2065,8 +2062,8 @@
         "final_url": "https://www.unicef.org/press-releases/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola",
         "tls_verify": "0",
         "bytes": 220186,
-        "sha256": "04b0302b1d8a622b1a2631d39e50f62edbc05c0ebc9bd4af681ca4d3ebaddd3c",
-        "checked_at": "2026-12-24T18:42:41.090144+00:00",
+        "sha256": "7663213f667d27458fc0bc54fc8174abb15fab61c4321559de03cea63f2728a2",
+        "checked_at": "2026-12-25T00:44:09.588252+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2081,8 +2078,8 @@
         "final_url": "https://insp.cd/ebola-17eme-epidemie/",
         "tls_verify": "0",
         "bytes": 152317,
-        "sha256": "06737797e81432c1c457dd4d399f14248644adbd41e94428040a41dd4f170d93",
-        "checked_at": "2026-12-24T18:42:47.065766+00:00",
+        "sha256": "6f5d2405456621f257fb66336e4f4657d87b188d2ac8d1f942ce0c6d8913d0fb",
+        "checked_at": "2026-12-25T00:44:18.758365+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2098,7 +2095,7 @@
         "tls_verify": "0",
         "bytes": 108702,
         "sha256": "e11d57a1fb8359eb4030f416a2c419a0c683160759f06d383a37996c6cfe663c",
-        "checked_at": "2026-12-24T18:42:43.007816+00:00",
+        "checked_at": "2026-12-25T00:44:12.917365+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2109,20 +2106,15 @@
       },
       "ReliefWeb": {
         "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-ebola-bundibugyo-outbreak-update-ndeg23",
-        "status": 202,
-        "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-ebola-bundibugyo-outbreak-update-ndeg23",
+        "status": 200,
+        "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-23-12-18-october-2026",
         "tls_verify": "0",
-        "bytes": 0,
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "checked_at": "2026-12-24T18:42:48.503531+00:00",
+        "bytes": 127043,
+        "sha256": "a5633d993f68e2524dae043256b582d5c0066d4cb0a0930eb90b5ed25a7ce996",
+        "checked_at": "2026-12-25T00:44:12.825852+00:00",
         "attempts": [
           {
-            "status": 202,
-            "exit_code": 0,
-            "error": ""
-          },
-          {
-            "status": 202,
+            "status": 200,
             "exit_code": 0,
             "error": ""
           }
@@ -2130,20 +2122,15 @@
       },
       "ReliefWeb30": {
         "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-30-30-november-6-december-2026",
-        "status": 202,
+        "status": 200,
         "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-30-30-november-6-december-2026",
         "tls_verify": "0",
-        "bytes": 0,
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "checked_at": "2026-12-24T18:42:48.549762+00:00",
+        "bytes": 126183,
+        "sha256": "5a26f9e350ee69581125d9b004c78149a5137cde5dc6f26b9b96ff6e5077af94",
+        "checked_at": "2026-12-25T00:44:12.906565+00:00",
         "attempts": [
           {
-            "status": 202,
-            "exit_code": 0,
-            "error": ""
-          },
-          {
-            "status": 202,
+            "status": 200,
             "exit_code": 0,
             "error": ""
           }
@@ -2156,7 +2143,7 @@
         "tls_verify": "0",
         "bytes": 75782,
         "sha256": "49f4a63e9030e9cf31117e0038bab59c785dbbab248b17bb8c1fff5fdb888816",
-        "checked_at": "2026-12-24T18:42:43.452557+00:00",
+        "checked_at": "2026-12-25T00:44:11.851753+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2172,7 +2159,7 @@
         "tls_verify": "0",
         "bytes": 329374,
         "sha256": "5826bf26e993f82ade4802de23337672807bf1cb23742348d0945fae82dc42c4",
-        "checked_at": "2026-12-24T18:42:43.510568+00:00",
+        "checked_at": "2026-12-25T00:44:11.833280+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2188,7 +2175,7 @@
         "tls_verify": "0",
         "bytes": 3274,
         "sha256": "929f1dc226598e534ad346d4cc68dfa0ff31ac5a315eb7bb9f82ccd77ecb07f8",
-        "checked_at": "2026-12-24T18:42:43.612258+00:00",
+        "checked_at": "2026-12-25T00:44:10.505396+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2204,13 +2191,8 @@
         "tls_verify": "0",
         "bytes": 76362,
         "sha256": "1a926eb37b4ffe1751a30381919f5434995d9b015a2995757e64cf765096b105",
-        "checked_at": "2026-12-24T18:42:55.531012+00:00",
+        "checked_at": "2026-12-25T00:44:12.787144+00:00",
         "attempts": [
-          {
-            "status": 503,
-            "exit_code": 0,
-            "error": ""
-          },
           {
             "status": 200,
             "exit_code": 0,
@@ -2220,15 +2202,20 @@
       },
       "ES_destination": {
         "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
-        "status": 200,
+        "status": 503,
         "final_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
         "tls_verify": "0",
-        "bytes": 67933,
-        "sha256": "c991d40226635860722b8fede4aefc6b4e812404f2932f8f218f12e931dd1569",
-        "checked_at": "2026-12-24T18:42:45.823787+00:00",
+        "bytes": 31212,
+        "sha256": "bd4049d94cbc045741429b04259ce7df627758de1ea187fe7959bff883bc6e2c",
+        "checked_at": "2026-12-25T00:44:16.765963+00:00",
         "attempts": [
           {
-            "status": 200,
+            "status": 503,
+            "exit_code": 0,
+            "error": ""
+          },
+          {
+            "status": 503,
             "exit_code": 0,
             "error": ""
           }
@@ -2240,8 +2227,8 @@
         "final_url": "https://www.0404.go.kr/bbs/safetyNtc/1297248/detail2?ntnCd=215",
         "tls_verify": "0",
         "bytes": 185727,
-        "sha256": "b2c686575c40374c28e34cbf890b65f8248eac6917405fc0d20c4d19d5a4c3ff",
-        "checked_at": "2026-12-24T18:42:47.897641+00:00",
+        "sha256": "8690f6620b27fc5f2f47ee92d960664c3ce6c97e133cbe037f85821efad89d6a",
+        "checked_at": "2026-12-25T00:44:13.767445+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2252,15 +2239,20 @@
       },
       "TH_official_notice": {
         "url": "https://consular.mfa.go.th/th/content/22-5-69-001",
-        "status": 200,
+        "status": 429,
         "final_url": "https://consular.mfa.go.th/th/content/22-5-69-001",
         "tls_verify": "0",
-        "bytes": 120539,
-        "sha256": "dcaadd1f50021a56b9323910f213d192e58622a376179d0ca993ecd74229a824",
-        "checked_at": "2026-12-24T18:42:49.378268+00:00",
+        "bytes": 162,
+        "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+        "checked_at": "2026-12-25T00:44:16.429368+00:00",
         "attempts": [
           {
-            "status": 200,
+            "status": 429,
+            "exit_code": 0,
+            "error": ""
+          },
+          {
+            "status": 429,
             "exit_code": 0,
             "error": ""
           }
@@ -2273,7 +2265,7 @@
         "tls_verify": "0",
         "bytes": 195,
         "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
-        "checked_at": "2026-12-24T18:42:53.593315+00:00",
+        "checked_at": "2026-12-25T00:44:15.870290+00:00",
         "attempts": [
           {
             "status": 403,
@@ -2293,8 +2285,8 @@
         "final_url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
         "tls_verify": "0",
         "bytes": 76208,
-        "sha256": "02fe5d4fdb2dc9641940cc5726873d56ae120975d79a745fe4bb6343addae51d",
-        "checked_at": "2026-12-24T18:42:48.509888+00:00",
+        "sha256": "7fcfa94098e8045a856d7f600dedd8a5d8e2e1a2bf98e7f11ccbb9a60436d0b6",
+        "checked_at": "2026-12-25T00:44:13.567994+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2304,13 +2296,13 @@
         ]
       },
       "registry_latest": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 22901,
-        "sha256": "9ee9908a2c8fa12129e5b838e5efbf52bef16fd080e2515a6a20a9b172328278",
-        "checked_at": "2026-12-24T18:42:51.022805+00:00",
+        "sha256": "b3d9d678f0462f1745dadd929c63270a2088af5c9c0e65b41186f0dd6c713050",
+        "checked_at": "2026-12-25T00:44:17.873283+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2320,13 +2312,13 @@
         ]
       },
       "INSP219_media": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N219&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N219&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N219&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N219&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2295,
         "sha256": "929c151cf2d4667a9788893c6ca395728b832968c5dee7aa7dc0f1fbe8661728",
-        "checked_at": "2026-12-24T18:42:50.984293+00:00",
+        "checked_at": "2026-12-25T00:44:18.127175+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2336,13 +2328,13 @@
         ]
       },
       "INSP219_post": {
-        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0219&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0219&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0219&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0219&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 3460,
-        "sha256": "29b57eb42e0dae3e9543fbd1c63919027ae1d76474d1b15880a6bf501cb43eb9",
-        "checked_at": "2026-12-24T18:42:52.747423+00:00",
+        "sha256": "cc25650fdcff1d86ec3fa9f91f1176503736ded54553cf9528b73ea6ad6235ca",
+        "checked_at": "2026-12-25T00:44:20.595256+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2352,13 +2344,13 @@
         ]
       },
       "INSP220_media": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N220&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N220&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N220&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N220&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2295,
         "sha256": "29080963b08dd95aeb6df410729d97785558134176358edaa821ad568c87fb88",
-        "checked_at": "2026-12-24T18:42:50.765010+00:00",
+        "checked_at": "2026-12-25T00:44:17.787713+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2368,13 +2360,13 @@
         ]
       },
       "INSP220_post": {
-        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0220&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0220&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0220&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0220&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 3488,
-        "sha256": "a1bd50de396e324b6475ee4ffdef223c2d19e566c92f7b79eea6dee1cee902f2",
-        "checked_at": "2026-12-24T18:42:54.402981+00:00",
+        "sha256": "42e80a0226b40a38c78dc453d543110b74c72f7ba3d6ee1c8004809ec87dc96f",
+        "checked_at": "2026-12-25T00:44:25.179998+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2384,13 +2376,13 @@
         ]
       },
       "INSP221_media": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N221&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N221&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N221&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N221&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2295,
         "sha256": "c7cf778ddab3f9da4675f4bb2361d6f829faa063537565553879bc353a46556e",
-        "checked_at": "2026-12-24T18:42:55.163406+00:00",
+        "checked_at": "2026-12-25T00:44:20.893680+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2400,13 +2392,13 @@
         ]
       },
       "INSP221_post": {
-        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0221&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0221&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0221&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0221&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 3460,
-        "sha256": "031341005e8e4c97f3e3653a81e913b90bc7c526b74c77f4f082ad740119a28d",
-        "checked_at": "2026-12-24T18:42:54.507412+00:00",
+        "sha256": "977fc343c62ef6e2497ade4941e65ce5ec3fa006ca67b13a9af4c59219d5238e",
+        "checked_at": "2026-12-25T00:44:26.460675+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2416,13 +2408,13 @@
         ]
       },
       "INSP222_media": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N222&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N222&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N222&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N222&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2295,
         "sha256": "371a37c77b0759b3a4bdd22c773bd3c12d553b0bd9ffd35451e8667f5f4c8122",
-        "checked_at": "2026-12-24T18:42:56.837194+00:00",
+        "checked_at": "2026-12-25T00:44:23.156006+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2432,13 +2424,13 @@
         ]
       },
       "INSP222_post": {
-        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0222&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0222&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0222&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0222&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 3287,
-        "sha256": "bd920e59adfd5ce325a4aacf2fbc8f5be86e4e3b6e992b1037bc53e3afc3e6bc",
-        "checked_at": "2026-12-24T18:42:54.299420+00:00",
+        "sha256": "64239c8ac4dec16ba8afd7d40a529724970ade37d4f233cc55d2af1dbda5bb1c",
+        "checked_at": "2026-12-25T00:44:23.667066+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2448,13 +2440,13 @@
         ]
       },
       "INSP223_media": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N223&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N223&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N223&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N223&verify=20261225T0043",
         "tls_verify": "0",
-        "bytes": 2,
-        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:42:59.828022+00:00",
+        "bytes": 2295,
+        "sha256": "09c187cb53bc1cd7ab771583f2747b918eb9019a32cc6a34bd62e230e624ee2e",
+        "checked_at": "2026-12-25T00:44:21.155735+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2464,13 +2456,13 @@
         ]
       },
       "INSP223_post": {
-        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0223&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0223&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0223&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0223&verify=20261225T0043",
         "tls_verify": "0",
-        "bytes": 2,
-        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:43:01.737446+00:00",
+        "bytes": 2780,
+        "sha256": "68de1740fb4e6ace6c9387af38f8565a4986683c2ca7581b67fbe96fc1050f2d",
+        "checked_at": "2026-12-25T00:44:23.615725+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2480,13 +2472,13 @@
         ]
       },
       "INSP224_media": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N224&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N224&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N224&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N224&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2,
         "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:42:59.934112+00:00",
+        "checked_at": "2026-12-25T00:44:25.993591+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2496,13 +2488,13 @@
         ]
       },
       "INSP224_post": {
-        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0224&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0224&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0224&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0224&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2,
         "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:43:01.475350+00:00",
+        "checked_at": "2026-12-25T00:44:28.622136+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2512,13 +2504,13 @@
         ]
       },
       "INSP225_media": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N225&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N225&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N225&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N225&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2,
         "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:42:59.396242+00:00",
+        "checked_at": "2026-12-25T00:44:29.805832+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2528,13 +2520,13 @@
         ]
       },
       "INSP225_post": {
-        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0225&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0225&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0225&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0225&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2,
         "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:43:04.020090+00:00",
+        "checked_at": "2026-12-25T00:44:31.678252+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2550,7 +2542,7 @@
         "tls_verify": "0",
         "bytes": 967043,
         "sha256": "eba1e6c5489ef7fe8707c1b4b5223d96d8e06703f3c7a805d7330f1086bb654f",
-        "checked_at": "2026-12-24T18:42:59.398335+00:00",
+        "checked_at": "2026-12-25T00:44:20.095985+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2565,8 +2557,8 @@
         "final_url": "https://insp.cd/sitrep-n219-mve-bdbv-19-12-2026/",
         "tls_verify": "0",
         "bytes": 133531,
-        "sha256": "9dcfcedbfef6bda532db8c2a4bc1b589556e6b3317c1047167a4f9da7b11963d",
-        "checked_at": "2026-12-24T18:43:05.882987+00:00",
+        "sha256": "e56fc124e9b2bc7078d9ce0eb47bea8b65404a67db0f83255a82afcee05c8cad",
+        "checked_at": "2026-12-25T00:44:31.958740+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2581,8 +2573,8 @@
         "final_url": "https://0404.go.kr/bbs/safetyNtc/1297250/detail2?ntnCd=215",
         "tls_verify": "0",
         "bytes": 165548,
-        "sha256": "ff9518f4d898a46b054d9ff9ccb0d5e1c98e30a0f4ca0c00fad72596d4849e45",
-        "checked_at": "2026-12-24T18:42:59.375719+00:00",
+        "sha256": "eaaa3c3f6609ed39b1e1666961c068b504ab39395e1c0e0fefd41344648e0062",
+        "checked_at": "2026-12-25T00:44:23.740114+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2593,20 +2585,15 @@
       },
       "ReliefWeb31": {
         "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-december-13-december-2026",
-        "status": 202,
+        "status": 200,
         "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-december-13-december-2026",
         "tls_verify": "0",
-        "bytes": 0,
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "checked_at": "2026-12-24T18:43:02.735961+00:00",
+        "bytes": 125527,
+        "sha256": "80e8a5e80d33799ce895e18a5690af7dde282b279c7978cf9764f1895f94c342",
+        "checked_at": "2026-12-25T00:44:22.876985+00:00",
         "attempts": [
           {
-            "status": 202,
-            "exit_code": 0,
-            "error": ""
-          },
-          {
-            "status": 202,
+            "status": 200,
             "exit_code": 0,
             "error": ""
           }
@@ -2614,20 +2601,15 @@
       },
       "IOM31_pdf": {
         "url": "https://crisisresponse.iom.int/sites/g/files/tmzbdl1481/files/uploaded-files/IOM_Multi-Country_BVD_SitRep_31_07-13Dec_2026.pdf",
-        "status": 403,
+        "status": 200,
         "final_url": "https://crisisresponse.iom.int/sites/g/files/tmzbdl1481/files/uploaded-files/IOM_Multi-Country_BVD_SitRep_31_07-13Dec_2026.pdf",
         "tls_verify": "0",
-        "bytes": 535,
-        "sha256": "c0c0b328f537098c813c0a72db36bfc62362239574c1a6b8a97480278caab82d",
-        "checked_at": "2026-12-24T18:43:03.917148+00:00",
+        "bytes": 4074695,
+        "sha256": "6d3c64dca9963fbffbe19b198c1cff41cb930f631c274067723b19df524d890c",
+        "checked_at": "2026-12-25T00:44:24.653606+00:00",
         "attempts": [
           {
-            "status": 403,
-            "exit_code": 0,
-            "error": ""
-          },
-          {
-            "status": 403,
+            "status": 200,
             "exit_code": 0,
             "error": ""
           }
@@ -2640,7 +2622,7 @@
         "tls_verify": "0",
         "bytes": 85777,
         "sha256": "4c36242c2281866bbab791de9ff5834a928432fae2b852734907f47e4e821c47",
-        "checked_at": "2026-12-24T18:43:02.222210+00:00",
+        "checked_at": "2026-12-25T00:44:24.024383+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2655,8 +2637,8 @@
         "final_url": "https://0404.go.kr/bbs/safetyNtc/1297252/detail2?ntnCd=215",
         "tls_verify": "0",
         "bytes": 165942,
-        "sha256": "fc48813846a1ca3fdadd3b2146a316a793409a15f6981391377e61136f3e3126",
-        "checked_at": "2026-12-24T18:43:04.292030+00:00",
+        "sha256": "11a99481a3c2d8e4ad870f98e2e457a4ed48f8310601e690d10ae94674ad4969",
+        "checked_at": "2026-12-25T00:44:23.784260+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2671,8 +2653,8 @@
         "final_url": "https://0404.go.kr/bbs/safetyNtc/1297251/detail2?ntnCd=215",
         "tls_verify": "0",
         "bytes": 180849,
-        "sha256": "923d5e35a9c9123045e21fe5b5968509f7db816a345c4d835ac0eabe152e0771",
-        "checked_at": "2026-12-24T18:43:04.645336+00:00",
+        "sha256": "964033f658ce12461329072dcb9a717c2d11d865e1db1e09693fd21d0914928c",
+        "checked_at": "2026-12-25T00:44:24.334696+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2688,7 +2670,7 @@
         "tls_verify": "0",
         "bytes": 251239,
         "sha256": "690483a2ac927fb2a4d8c8d6901b7b23eb7c46a535aeae708f894c4962f5bbcd",
-        "checked_at": "2026-12-24T18:43:05.006914+00:00",
+        "checked_at": "2026-12-25T00:44:30.198906+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2699,20 +2681,15 @@
       },
       "ReliefWeb_index": {
         "url": "https://response.reliefweb.int/democratic-republic-congo/reports",
-        "status": 202,
+        "status": 200,
         "final_url": "https://response.reliefweb.int/democratic-republic-congo/reports",
         "tls_verify": "0",
-        "bytes": 0,
-        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "checked_at": "2026-12-24T18:43:07.396589+00:00",
+        "bytes": 105789,
+        "sha256": "80d97b885ef870b1927c761be5b8f1ebef5fe1e736aa848bb7a0e1d43e708812",
+        "checked_at": "2026-12-25T00:44:28.002317+00:00",
         "attempts": [
           {
-            "status": 0,
-            "exit_code": 28,
-            "error": "curl: (28) Connection timed out after 7002 milliseconds"
-          },
-          {
-            "status": 202,
+            "status": 200,
             "exit_code": 0,
             "error": ""
           }
@@ -2724,8 +2701,8 @@
         "final_url": "https://www.msf.org/ebola-drc-butembo-health-promotion-efforts-are-hampered-shortcomings-international-response",
         "tls_verify": "0",
         "bytes": 248752,
-        "sha256": "085959cb1dc8e235453f33347471f83715d768d7ccb0db4eba98f80ce403b042",
-        "checked_at": "2026-12-24T18:43:05.238810+00:00",
+        "sha256": "5977e21e74d2c3bec37474e2cca88153a88b97945e6509730310d24a07dbf5fa",
+        "checked_at": "2026-12-25T00:44:28.578886+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2741,7 +2718,7 @@
         "tls_verify": "0",
         "bytes": 953510,
         "sha256": "4dbd224abbee7fd78e88d45e2ea35dac4700f7b9c06fde87d66a7fde70b05482",
-        "checked_at": "2026-12-24T18:43:05.239160+00:00",
+        "checked_at": "2026-12-25T00:44:28.154170+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2755,9 +2732,9 @@
         "status": 200,
         "final_url": "https://insp.cd/sitrep-n220-mve-bdbv-20-12-2026/",
         "tls_verify": "0",
-        "bytes": 133531,
-        "sha256": "31b3a5b1b4ac7631e62d817c680563789225c48bad0659adb9ad265e639eeb3e",
-        "checked_at": "2026-12-24T18:43:08.692298+00:00",
+        "bytes": 133530,
+        "sha256": "c7154452d2d6f0b14bf014f43a5e6a47bfac7f0bc017f717c30bea493ceab599",
+        "checked_at": "2026-12-25T00:44:36.865886+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2773,7 +2750,7 @@
         "tls_verify": "0",
         "bytes": 963386,
         "sha256": "dee93da77c8d21586247d128d31dd2de3e5ce4006b78de6d9ed9e119f3134e43",
-        "checked_at": "2026-12-24T18:43:05.228161+00:00",
+        "checked_at": "2026-12-25T00:44:28.133137+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2788,8 +2765,8 @@
         "final_url": "https://insp.cd/sitrep-n221-mve-bdbv-21-12-2026/",
         "tls_verify": "0",
         "bytes": 133531,
-        "sha256": "fd34ccf927990b52a0d03f869d0b87550095230adb46c13dee312196c21efc13",
-        "checked_at": "2026-12-24T18:43:08.712113+00:00",
+        "sha256": "0970a6729d77ba2b89cab23a5accd23bd61f0c20a1f696d09d0f3c359edbd741",
+        "checked_at": "2026-12-25T00:44:36.937284+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2804,8 +2781,8 @@
         "final_url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048708/detail",
         "tls_verify": "0",
         "bytes": 183954,
-        "sha256": "20291b519035c04d652d0a16dbe54892ef48d9aa68bc6c1e3a698e1f553b2895",
-        "checked_at": "2026-12-24T18:43:09.332843+00:00",
+        "sha256": "eddda3cdd607434eb26761c4693aa1f7170ac4e5b2ddb89d6fcaa406383ff07b",
+        "checked_at": "2026-12-25T00:44:28.502811+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2820,8 +2797,8 @@
         "final_url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048694/detail",
         "tls_verify": "0",
         "bytes": 171072,
-        "sha256": "0ec9dbd1bc62471e029816d77c1435f5f9af02c8588e53216b98aa3b3f8c498c",
-        "checked_at": "2026-12-24T18:43:09.418246+00:00",
+        "sha256": "78e01c72b606490d5a336707dedd2cac15ef1830638f6f473c717e654668b9c9",
+        "checked_at": "2026-12-25T00:44:28.596659+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2835,9 +2812,9 @@
         "status": 200,
         "final_url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
         "tls_verify": "0",
-        "bytes": 48957,
-        "sha256": "a397e4e8885138b98e348de2287fe7f2f2a208c24bc666f21bf8bedff508f975",
-        "checked_at": "2026-12-24T18:43:07.303658+00:00",
+        "bytes": 49005,
+        "sha256": "c10fee432bf967b06d01a3f10c9757f3e439059984a92d60f3c916c0e97be494",
+        "checked_at": "2026-12-25T00:44:28.769869+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2851,9 +2828,9 @@
         "status": 200,
         "final_url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
         "tls_verify": "0",
-        "bytes": 109447,
-        "sha256": "d6c52c0930504a3538dfb7a1105349be40196da043f4403db9bbe0c0c6b4dd40",
-        "checked_at": "2026-12-24T18:43:07.618968+00:00",
+        "bytes": 109452,
+        "sha256": "0f47ed3fb8b85499408f9b4b7822d733f1b967eadadbe671cca485cbdfa51355",
+        "checked_at": "2026-12-25T00:44:29.492951+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2863,13 +2840,13 @@
         ]
       },
       "INSP226_media": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N226&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N226&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N226&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N226&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2,
         "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:43:09.701364+00:00",
+        "checked_at": "2026-12-25T00:44:32.652596+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2879,13 +2856,13 @@
         ]
       },
       "INSP226_post": {
-        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0226&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0226&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0226&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0226&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2,
         "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:43:10.003473+00:00",
+        "checked_at": "2026-12-25T00:44:39.627578+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2895,13 +2872,13 @@
         ]
       },
       "INSP227_media": {
-        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N227&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N227&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N227&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N227&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2,
         "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:43:09.725025+00:00",
+        "checked_at": "2026-12-25T00:44:42.013162+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2917,7 +2894,7 @@
         "tls_verify": "0",
         "bytes": 199411,
         "sha256": "315632718b6f4d077a714ad3d5795d731a4e483ee33316679c7dc85d3961c7c5",
-        "checked_at": "2026-12-24T18:43:07.676991+00:00",
+        "checked_at": "2026-12-25T00:44:33.072681+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2932,9 +2909,14 @@
         "final_url": "https://0404.go.kr/bbs/safetyNtc/1297253/detail2?ntnCd=215",
         "tls_verify": "0",
         "bytes": 166054,
-        "sha256": "1254f0912ee15185ea092e3252809ad97badfc7b3301244eaa9151fd309d2b09",
-        "checked_at": "2026-12-24T18:43:09.852371+00:00",
+        "sha256": "fb02f8edc248fd16ece6c9374e7d3b80b6a8f14a8420093fb71f73c0360cab7a",
+        "checked_at": "2026-12-25T00:44:38.531998+00:00",
         "attempts": [
+          {
+            "status": 503,
+            "exit_code": 0,
+            "error": ""
+          },
           {
             "status": 200,
             "exit_code": 0,
@@ -2943,13 +2925,13 @@
         ]
       },
       "INSP227_post": {
-        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0227&verify=20261224T1842",
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0227&verify=20261225T0043",
         "status": 200,
-        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0227&verify=20261224T1842",
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0227&verify=20261225T0043",
         "tls_verify": "0",
         "bytes": 2,
         "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checked_at": "2026-12-24T18:43:12.211704+00:00",
+        "checked_at": "2026-12-25T00:44:39.405768+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2964,8 +2946,8 @@
         "final_url": "https://www.who.int/emergencies/alert-and-response",
         "tls_verify": "0",
         "bytes": 397189,
-        "sha256": "77afd6043e07317c23c9d9cc607046def42d8a4db7cf663f31c34b76547d7cbc",
-        "checked_at": "2026-12-24T18:43:10.002709+00:00",
+        "sha256": "430c4450ca7317d677aacb7e8370fc563010000f3b6d4e22c530477f1ef967d3",
+        "checked_at": "2026-12-25T00:44:33.182669+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2981,7 +2963,7 @@
         "tls_verify": "0",
         "bytes": 1380415,
         "sha256": "c225efad5630318696f1fdcace0331cc2cac5fcc2e4e273dd21a382a8b5bae0e",
-        "checked_at": "2026-12-24T18:43:16.211526+00:00",
+        "checked_at": "2026-12-25T00:44:39.188529+00:00",
         "attempts": [
           {
             "status": 200,
@@ -2997,7 +2979,7 @@
         "tls_verify": "0",
         "bytes": 722048,
         "sha256": "5e9a7454a056b97cefe4210e9c6886906842357c1f9504093b3fe9d832b9267d",
-        "checked_at": "2026-12-24T18:43:12.690433+00:00",
+        "checked_at": "2026-12-25T00:44:35.835878+00:00",
         "attempts": [
           {
             "status": 200,
@@ -3013,7 +2995,7 @@
         "tls_verify": "0",
         "bytes": 971546,
         "sha256": "35b663b89a34f7eda8f48d9d180ff673b61d77d90ca19268e62382731d9d3198",
-        "checked_at": "2026-12-24T18:43:10.728718+00:00",
+        "checked_at": "2026-12-25T00:44:33.026713+00:00",
         "attempts": [
           {
             "status": 200,
@@ -3028,8 +3010,8 @@
         "final_url": "https://www.cdc.gov.au/resources/publications/ebola-disease-caused-bundibugyo-virus-democratic-republic-congo-situation-report-20",
         "tls_verify": "0",
         "bytes": 2789,
-        "sha256": "9ff3329b5d4372e96fa43912752084fd0c8aa4f3902ea6bec87c99ad50e23b53",
-        "checked_at": "2026-12-24T18:43:16.896077+00:00",
+        "sha256": "73b58d220096e174f8d9e6cc6639196ab4aac5a2031cf8f8579f791b9218de6a",
+        "checked_at": "2026-12-25T00:44:37.966114+00:00",
         "attempts": [
           {
             "status": 403,
@@ -3050,7 +3032,7 @@
         "tls_verify": "0",
         "bytes": 53494,
         "sha256": "13304e13c968647c304ea9fe37ecedaf6a367d48fd3e4788d500df5db3749994",
-        "checked_at": "2026-12-24T18:43:50.942768+00:00",
+        "checked_at": "2026-12-25T00:44:34.553689+00:00",
         "attempts": [
           {
             "status": 200,
@@ -3064,9 +3046,137 @@
         "status": 200,
         "final_url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
         "tls_verify": "0",
-        "bytes": 83807,
-        "sha256": "10295ef02e7bbf614ce02f0796bb27264b689f6cdd9ffb0bbe43bb4c50d1cc05",
-        "checked_at": "2026-12-24T18:43:51.064728+00:00",
+        "bytes": 83805,
+        "sha256": "b11ed137125da12265119476bfe08091ab492f4c37fcb3160326957f7b1073b8",
+        "checked_at": "2026-12-25T00:44:35.071944+00:00",
+        "attempts": [
+          {
+            "status": 200,
+            "exit_code": 0,
+            "error": ""
+          }
+        ]
+      },
+      "INSP228_media": {
+        "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N228&verify=20261225T0043",
+        "status": 200,
+        "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep_N228&verify=20261225T0043",
+        "tls_verify": "0",
+        "bytes": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "checked_at": "2026-12-25T00:44:40.529247+00:00",
+        "attempts": [
+          {
+            "status": 200,
+            "exit_code": 0,
+            "error": ""
+          }
+        ]
+      },
+      "INSP228_post": {
+        "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0228&verify=20261225T0043",
+        "status": 200,
+        "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep%20N%C2%B0228&verify=20261225T0043",
+        "tls_verify": "0",
+        "bytes": 2,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "checked_at": "2026-12-25T00:44:42.118194+00:00",
+        "attempts": [
+          {
+            "status": 200,
+            "exit_code": 0,
+            "error": ""
+          }
+        ]
+      },
+      "INSP223_pdf": {
+        "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N223_23-12-2026_VF.pdf",
+        "status": 200,
+        "final_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N223_23-12-2026_VF.pdf",
+        "tls_verify": "0",
+        "bytes": 970891,
+        "sha256": "de4f812dd2bed408cf2c9b72d66bd50d07ec2894981b2b5d8eff4bb29b350a68",
+        "checked_at": "2026-12-25T00:45:09.956451+00:00",
+        "attempts": [
+          {
+            "status": 200,
+            "exit_code": 0,
+            "error": ""
+          }
+        ]
+      },
+      "INSP223_article": {
+        "url": "https://insp.cd/sitrep-n223-mve-bdbv-23-12-2026/",
+        "status": 200,
+        "final_url": "https://insp.cd/sitrep-n223-mve-bdbv-23-12-2026/",
+        "tls_verify": "0",
+        "bytes": 133274,
+        "sha256": "432b6b121c4bbb386f960e97b7e8cb0035bea5b7309e3f6b2f4e3aeda5f1e6bc",
+        "checked_at": "2026-12-25T00:45:14.903935+00:00",
+        "attempts": [
+          {
+            "status": 200,
+            "exit_code": 0,
+            "error": ""
+          }
+        ]
+      },
+      "DRC_ministry_fresh": {
+        "url": "https://sante.gouv.cd/documents/sitreps?verify=20261225T0045",
+        "status": 200,
+        "final_url": "https://sante.gouv.cd/documents/sitreps?verify=20261225T0045",
+        "tls_verify": "0",
+        "bytes": 108783,
+        "sha256": "8029c28e4926807221c418aa266a1a8e1c28092b894441438835499259676949",
+        "checked_at": "2026-12-25T00:45:11.297784+00:00",
+        "attempts": [
+          {
+            "status": 200,
+            "exit_code": 0,
+            "error": ""
+          }
+        ]
+      },
+      "DRC_dashboard_fresh": {
+        "url": "https://sante.gouv.cd/epidemie/ebola-bundibugyo?rapport=tous&verify=20261225T0045",
+        "status": 200,
+        "final_url": "https://sante.gouv.cd/epidemie/ebola-bundibugyo?rapport=tous&verify=20261225T0045",
+        "tls_verify": "0",
+        "bytes": 1380504,
+        "sha256": "637520775d6c683aef73a987bc2f6063c55634044da7778f6b3e2c818244bccc",
+        "checked_at": "2026-12-25T00:45:16.114631+00:00",
+        "attempts": [
+          {
+            "status": 200,
+            "exit_code": 0,
+            "error": ""
+          }
+        ]
+      },
+      "KR_20261224_quarantine": {
+        "url": "https://0404.go.kr/bbs/safetyNtc/1297255/detail2?ntnCd=215",
+        "status": 200,
+        "final_url": "https://0404.go.kr/bbs/safetyNtc/1297255/detail2?ntnCd=215",
+        "tls_verify": "0",
+        "bytes": 170717,
+        "sha256": "7477bd1d7233df987919f4a49cba9c15edc7747ba226532de92af62ae4634f7f",
+        "checked_at": "2026-12-25T00:45:39.385000+00:00",
+        "attempts": [
+          {
+            "status": 200,
+            "exit_code": 0,
+            "error": ""
+          }
+        ]
+      },
+      "KR_20261224_visa": {
+        "url": "https://0404.go.kr/bbs/safetyNtc/1297254/detail2?ntnCd=215",
+        "status": 200,
+        "final_url": "https://0404.go.kr/bbs/safetyNtc/1297254/detail2?ntnCd=215",
+        "tls_verify": "0",
+        "bytes": 164829,
+        "sha256": "8651517215c28dc44cdcf17339131d97def36b524cdcc9129849d1cfca872302",
+        "checked_at": "2026-12-25T00:45:38.879674+00:00",
         "attempts": [
           {
             "status": 200,
@@ -3076,277 +3186,28 @@
         ]
       }
     },
-    "revision": "d95335a747fc6a2f",
+    "revision": "600761491ed4576d",
     "validation": {
       "schema": true,
       "no_markup": true,
       "unrelated_fields_preserved": true,
       "collector_reproduced_block": true,
       "python_tests": 24,
-      "node_tests": "passed",
+      "node_tests": "passed (6 scripts)",
       "js_syntax": "passed",
       "build": "passed"
     },
     "publication_readback": {
-      "status": "passed",
-      "checked_at": "2026-12-24 18:47:30 UTC",
-      "commit": "5d5a5e8d0284420be2c874353660bb56dc9bf70c",
-      "revision": "d95335a747fc6a2f",
-      "github": [
-        {
-          "path": "data/published.json",
-          "ref": "main",
-          "sha": "320102d5e4cb2140f61a1b55d650725cf7afea6e",
-          "exact": true,
-          "semantic": true
-        },
-        {
-          "path": "data/published.json",
-          "ref": "5d5a5e8d0284420be2c874353660bb56dc9bf70c",
-          "sha": "320102d5e4cb2140f61a1b55d650725cf7afea6e",
-          "exact": true,
-          "semantic": true
-        },
-        {
-          "path": "data/advisories.json",
-          "ref": "main",
-          "sha": "579b27daf1033922f2679fe04185f2c08c482c72",
-          "exact": true,
-          "semantic": true
-        },
-        {
-          "path": "data/advisories.json",
-          "ref": "5d5a5e8d0284420be2c874353660bb56dc9bf70c",
-          "sha": "579b27daf1033922f2679fe04185f2c08c482c72",
-          "exact": true,
-          "semantic": true
-        },
-        {
-          "path": "data/maintenance.json",
-          "ref": "main",
-          "sha": "1a5e76363465c2d27eb0203c0afd27ee94a186d0",
-          "exact": true,
-          "semantic": true
-        },
-        {
-          "path": "data/maintenance.json",
-          "ref": "5d5a5e8d0284420be2c874353660bb56dc9bf70c",
-          "sha": "1a5e76363465c2d27eb0203c0afd27ee94a186d0",
-          "exact": true,
-          "semantic": true
-        },
-        {
-          "path": "data/advisory-maintenance.json",
-          "ref": "main",
-          "sha": "be25661fdf0843a687c24e8baf044d075ea72759",
-          "exact": true,
-          "semantic": true
-        },
-        {
-          "path": "data/advisory-maintenance.json",
-          "ref": "5d5a5e8d0284420be2c874353660bb56dc9bf70c",
-          "sha": "be25661fdf0843a687c24e8baf044d075ea72759",
-          "exact": true,
-          "semantic": true
-        },
-        {
-          "path": "data/audits/2026-12-24T1845Z.json",
-          "ref": "main",
-          "sha": "252c95dd0d9e92f4616e59088373a336e4fa9183",
-          "exact": true,
-          "semantic": true
-        },
-        {
-          "path": "data/audits/2026-12-24T1845Z.json",
-          "ref": "5d5a5e8d0284420be2c874353660bb56dc9bf70c",
-          "sha": "252c95dd0d9e92f4616e59088373a336e4fa9183",
-          "exact": true,
-          "semantic": true
-        }
-      ],
-      "public_raw": {
-        "raw_commit": {
-          "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/5d5a5e8d0284420be2c874353660bb56dc9bf70c/data/published.json",
-          "result": "200|0|https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/5d5a5e8d0284420be2c874353660bb56dc9bf70c/data/published.json",
-          "exit": 0,
-          "error": "",
-          "bytes": 30251,
-          "sha256": "ccd6e30a0e70c18acd26db6c69cf43c5cfcc575f303467d6449a00c1e70b6d54",
-          "exact": true,
-          "semantic": true
-        },
-        "raw_main": {
-          "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json",
-          "result": "200|0|https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json",
-          "exit": 0,
-          "error": "",
-          "bytes": 30251,
-          "sha256": "ccd6e30a0e70c18acd26db6c69cf43c5cfcc575f303467d6449a00c1e70b6d54",
-          "exact": true,
-          "semantic": true
-        },
-        "raw_cache_bust": {
-          "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?revision=d95335a747fc6a2f",
-          "result": "200|0|https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?revision=d95335a747fc6a2f",
-          "exit": 0,
-          "error": "",
-          "bytes": 30251,
-          "sha256": "ccd6e30a0e70c18acd26db6c69cf43c5cfcc575f303467d6449a00c1e70b6d54",
-          "exact": true,
-          "semantic": true
-        },
-        "raw_refs": {
-          "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/refs/heads/main/data/published.json",
-          "result": "200|0|https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/refs/heads/main/data/published.json",
-          "exit": 0,
-          "error": "",
-          "bytes": 30251,
-          "sha256": "ccd6e30a0e70c18acd26db6c69cf43c5cfcc575f303467d6449a00c1e70b6d54",
-          "exact": true,
-          "semantic": true
-        }
-      }
+      "status": "pending post-commit verification"
     },
     "live_path": {
-      "status": "Both public entrances HTTP/TLS and canonical loader verified; rendered current revision and prior verified counts. Existing Sites English fallback notice discrepancy and old short hostname 404 remain; iPhone direct access unresolved.",
-      "checks": {
-        "short_site": {
-          "url": "https://watch.nayihoney.chatgpt.site/",
-          "result": "404|0|https://watch.nayihoney.chatgpt.site/",
-          "exit": 0,
-          "error": "",
-          "bytes": 6604,
-          "sha256": "b01d7f46d06325101ce44c62b39f99b721eaf295cc69466267993342c7524496"
-        },
-        "site": {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
-          "result": "200|0|https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
-          "exit": 0,
-          "error": "",
-          "bytes": 4945,
-          "sha256": "f6b9e0e025a94f8d1fd2a1fc9ae405ba8acc671aa395c2e4b3dd22d23ba32680",
-          "loader": true,
-          "csp_allows_raw": true
-        },
-        "site_loader": {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js",
-          "result": "200|0|https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js",
-          "exit": 0,
-          "error": "",
-          "bytes": 9277,
-          "sha256": "a9b5fdbbfa9dd23f9a8ae2d7af73463b4e0876d196f107d2c81387b4ca6da3f9",
-          "canonical_raw": true,
-          "cache_bust_and_no_store": true
-        },
-        "site_app": {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/app.js",
-          "result": "200|0|https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/app.js",
-          "exit": 0,
-          "error": "",
-          "bytes": 1132,
-          "sha256": "e15b209505db7122fcedf8f0584398a6922ae69d99e690c215a66e74dcd9a3b1"
-        },
-        "site_i18n": {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/i18n.js",
-          "result": "200|0|https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/i18n.js",
-          "exit": 0,
-          "error": "",
-          "bytes": 87091,
-          "sha256": "459211e5c0fb3f073bdb7a529d2bfe43c7f0176ae784842fb555f82fa6f1030b"
-        },
-        "site_travel": {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/advisories.html",
-          "result": "200|0|https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/advisories",
-          "exit": 0,
-          "error": "",
-          "bytes": 5433,
-          "sha256": "af7b85424d40635ebd888f7e0333c6e255bcb22650b8e469e0e7f64180e92090"
-        },
-        "site_outbreak": {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/outbreak.html",
-          "result": "200|0|https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/outbreak",
-          "exit": 0,
-          "error": "",
-          "bytes": 4802,
-          "sha256": "674a6373898ebd7758c6ee7f6db4d61f45c3064ea33fbb6e68f04f30a2cac5d2"
-        },
-        "pages": {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/",
-          "result": "200|0|https://nayihoney-spec.github.io/africa-outbreak-population-watch/",
-          "exit": 0,
-          "error": "",
-          "bytes": 3831,
-          "sha256": "aed49bed41807d5ba3e76796da3a86dc3df12bbfe720582382f597a0f45df1fa",
-          "loader": true,
-          "csp_allows_raw": true
-        },
-        "pages_loader": {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js",
-          "result": "200|0|https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js",
-          "exit": 0,
-          "error": "",
-          "bytes": 10163,
-          "sha256": "9e6013f4efb7c65490a0a1dc33f1a48d42f85eceeadc55b0017580bbae3fe9f0",
-          "canonical_raw": true,
-          "cache_bust_and_no_store": true
-        },
-        "pages_app": {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/app.js",
-          "result": "200|0|https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/app.js",
-          "exit": 0,
-          "error": "",
-          "bytes": 1132,
-          "sha256": "e15b209505db7122fcedf8f0584398a6922ae69d99e690c215a66e74dcd9a3b1"
-        },
-        "pages_i18n": {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/i18n.js",
-          "result": "200|0|https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/i18n.js",
-          "exit": 0,
-          "error": "",
-          "bytes": 87091,
-          "sha256": "459211e5c0fb3f073bdb7a529d2bfe43c7f0176ae784842fb555f82fa6f1030b"
-        },
-        "pages_travel": {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/advisories.html",
-          "result": "200|0|https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/advisories.html",
-          "exit": 0,
-          "error": "",
-          "bytes": 4319,
-          "sha256": "09324c2d0a2b5138f2962bc70611d6ab0123aeea73ab923cc878802ad13fb0cb"
-        },
-        "pages_outbreak": {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/outbreak.html",
-          "result": "200|0|https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/outbreak.html",
-          "exit": 0,
-          "error": "",
-          "bytes": 3688,
-          "sha256": "96dbefc951a6fcb77b6a590b287cc948feb7766951c7f99f6d6fc0845bec2034"
-        }
-      },
-      "rendered": {
-        "site": {
-          "revision": "d95335a7",
-          "cases": 13392,
-          "deaths": 6710,
-          "as_of": "2026-12-15",
-          "note": "Cloud Chrome English homepage rendered new revision, but banner says Bundled fallback; existing display issue."
-        },
-        "pages": {
-          "revision": "d95335a7",
-          "cases": 13392,
-          "deaths": 6710,
-          "as_of": "2026-12-15",
-          "note": "Cloud Chrome Traditional Chinese homepage rendered new revision, stale/failed comparison warnings."
-        }
-      },
-      "iphone_safari": "Not retested on user device; previous owner confirmed GitHub Pages available; direct Sites access remains unresolved."
+      "status": "pending post-commit verification"
     },
-    "owner_notification": "New France Dec 24 South Kivu security notice; no grade promotion, ongoing counts mismatch unchanged.",
+    "owner_notification": "New N223 count, Korea two notices; US source and ReliefWeb/IOM retrieval recovered; count gate remains blocked.",
     "source_publication": {
-      "commit": "5d5a5e8d0284420be2c874353660bb56dc9bf70c",
       "canonical_kept_counts": true,
       "advisory_levels_changed": false,
-      "audit_path": "data/audits/2026-12-24T1845Z.json"
+      "audit_path": "data/audits/2026-12-25T0047Z.json"
     }
   },
   "last_successful_validation": {
@@ -3377,5 +3238,5 @@
     ]
   },
   "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "389ff0d8ab20d69a"
+  "revision": "600761491ed4576d"
 }
