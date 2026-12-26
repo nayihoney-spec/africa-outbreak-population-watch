@@ -1,6 +1,7 @@
 {
-  "checked_at": "2026-12-26T05:46:30.658152+00:00",
+  "checked_at": "2026-12-26T06:53:45.225495+00:00",
   "passed": [
+    "US",
     "GB",
     "AU",
     "CA",
@@ -9,9 +10,7 @@
     "JP",
     "SG"
   ],
-  "blocked": {
-    "US": "HTTP Error 403: Forbidden"
-  },
+  "blocked": {},
   "unconfigured": [
     "FR",
     "ES",
@@ -801,8 +800,8 @@
     }
   },
   "cloud_current_review": {
-    "checked_at": "2026-12-26T00:48:53.910298+00:00",
-    "audit_path": "data/audits/2026-12-26T0048Z.json",
+    "checked_at": "2026-12-26T06:53:45.225495+00:00",
+    "audit_path": "data/audits/2026-12-26T0653Z.json",
     "verified": [
       "US",
       "GB",
@@ -1115,7 +1114,7 @@
     "TH",
     "MY"
   ],
-  "outcome": "Eight verified; eight pending. No grade/date change.",
+  "outcome": "Eight verified; eight pending. No grade/date change; TH official body recovered.",
   "manual_review": {
     "checked_at": "2026-12-23T18:49:16.204451+00:00",
     "AU": {
@@ -1159,8 +1158,8 @@
     "outcome": "AU verified from current official destination body; direct transport failed"
   },
   "cloud_audit": {
-    "checked_at": "2026-12-26T00:48:53.910298+00:00",
-    "audit_path": "data/audits/2026-12-26T0048Z.json",
+    "checked_at": "2026-12-26T06:53:45.225495+00:00",
+    "audit_path": "data/audits/2026-12-26T0653Z.json",
     "verified": [
       "US",
       "GB",
@@ -1199,8 +1198,8 @@
           "final_url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
           "tls_verify": "0",
           "bytes": 260907,
-          "sha256": "83fa8a596050c6d0dc7edbdcc63e4d41b1bab6da9f9350d76b0d914768466020",
-          "checked_at": "2026-12-26T00:45:52.444648+00:00",
+          "sha256": "de8868253264d8db91a1529b4cf6a60d51cb9047cdd0ddf2d8c59bb471cac874",
+          "checked_at": "2026-12-26T06:51:17.901646+00:00",
           "attempts": [
             {
               "status": 200,
@@ -1210,7 +1209,7 @@
           ]
         },
         "method": "destination-specific official body extraction",
-        "source_content_sha256": "83fa8a596050c6d0dc7edbdcc63e4d41b1bab6da9f9350d76b0d914768466020",
+        "source_content_sha256": "de8868253264d8db91a1529b4cf6a60d51cb9047cdd0ddf2d8c59bb471cac874",
         "source_content_hash_scope": "entire retrieved body",
         "evidence_sha256": "36776536c2d3bcdaf6b0b48ad323231a10628a4d12a6f6d2f3d12a6ad8a5516c"
       },
@@ -1230,8 +1229,8 @@
           "final_url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
           "tls_verify": "0",
           "bytes": 93197,
-          "sha256": "38edcc4ba306ac499b280d77397432145c40553c734154b60ac7bcbb38e1d0df",
-          "checked_at": "2026-12-26T00:45:52.610024+00:00",
+          "sha256": "24de511d7e80da092a42a0387efe22ca285eec090dbe872cbe377f132fe5b20a",
+          "checked_at": "2026-12-26T06:51:17.864085+00:00",
           "attempts": [
             {
               "status": 200,
@@ -1241,7 +1240,7 @@
           ]
         },
         "method": "destination-specific official body extraction",
-        "source_content_sha256": "38edcc4ba306ac499b280d77397432145c40553c734154b60ac7bcbb38e1d0df",
+        "source_content_sha256": "24de511d7e80da092a42a0387efe22ca285eec090dbe872cbe377f132fe5b20a",
         "source_content_hash_scope": "entire retrieved body",
         "evidence_sha256": "da840e4988aeefc7edc483c3e91fd7d9ba63f99726248e0e278eb21b2b3b908b"
       },
@@ -1257,30 +1256,30 @@
         },
         "retrieval": {
           "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-          "status": 403,
+          "status": 0,
           "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
           "tls_verify": "0",
-          "bytes": 2789,
-          "sha256": "2f13da6f55b28b9d745136c5d93dcb6b08d39e82b06855a6d2115695ad0a1fc7",
-          "checked_at": "2026-12-26T00:45:57.465054+00:00",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "checked_at": "2026-12-26T06:51:50.688617+00:00",
           "attempts": [
             {
-              "status": 403,
-              "exit_code": 0,
-              "error": ""
+              "status": 0,
+              "exit_code": 28,
+              "error": "curl: (28) Operation timed out after 18003 milliseconds with 0 bytes received"
             },
             {
-              "status": 403,
-              "exit_code": 0,
-              "error": ""
+              "status": 0,
+              "exit_code": 28,
+              "error": "curl: (28) Operation timed out after 18002 milliseconds with 0 bytes received"
             }
           ]
         },
         "method": "official destination page body retrieved by web search",
         "source_content_sha256": "373e74803adb619f486484c8b53336b35f7db50dfd9da9b8c2eb332d3cb24202",
-        "source_content_hash_scope": "official web retrieval excerpt; direct HTTP 403",
+        "source_content_hash_scope": "official web retrieval excerpt; direct transport failed",
         "evidence_sha256": "e6a97447ada0b2b49ebc42900fe4ee0c4bd16420fd8164852546e038239decec",
-        "web_ref": "turn516477185view0",
+        "web_ref": "turn296313020view0",
         "excerpt": "Overall: Do not travel. Still current at: 26 December 2026. Updated: 05 December 2026."
       },
       "CA": {
@@ -1300,7 +1299,7 @@
           "tls_verify": "0",
           "bytes": 103155,
           "sha256": "80ad1df0290666e3bfde117a263fe54577e932e761b11701720c01d9a31f9d52",
-          "checked_at": "2026-12-26T00:45:52.825480+00:00",
+          "checked_at": "2026-12-26T06:51:21.764742+00:00",
           "attempts": [
             {
               "status": 200,
@@ -1340,7 +1339,7 @@
           "tls_verify": "0",
           "bytes": 57897,
           "sha256": "ed97452e89a71a5f4d5a83bf4b038eadcb3bda534c28372aba440e918375cd4f",
-          "checked_at": "2026-12-26T00:45:53.684530+00:00",
+          "checked_at": "2026-12-26T06:51:19.619497+00:00",
           "attempts": [
             {
               "status": 200,
@@ -1374,8 +1373,8 @@
           "final_url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
           "tls_verify": "0",
           "bytes": 37499,
-          "sha256": "00edec22da9aea2c91bd852999d331dc658b4516b86d3a9f4878890f708ed05d",
-          "checked_at": "2026-12-26T00:45:53.118566+00:00",
+          "sha256": "2eaaec5d007c7dc2f08edc33a2e737eb8c0e9b264bc1ecabd3002f0b41736b8a",
+          "checked_at": "2026-12-26T06:51:18.771527+00:00",
           "attempts": [
             {
               "status": 200,
@@ -1385,7 +1384,7 @@
           ]
         },
         "method": "destination-specific official body extraction",
-        "source_content_sha256": "00edec22da9aea2c91bd852999d331dc658b4516b86d3a9f4878890f708ed05d",
+        "source_content_sha256": "2eaaec5d007c7dc2f08edc33a2e737eb8c0e9b264bc1ecabd3002f0b41736b8a",
         "source_content_hash_scope": "entire retrieved body",
         "evidence_sha256": "fa4bfacea7bb7fa49b68dd85bd469765f3bda2e2833c110c85289c451a373142"
       },
@@ -1406,7 +1405,7 @@
           "tls_verify": "0",
           "bytes": 55927,
           "sha256": "2a9ee6d1fa822373a1ba7eb20a86a89f2650b205e2eedd2a168e3a1c15980d2f",
-          "checked_at": "2026-12-26T00:45:54.328452+00:00",
+          "checked_at": "2026-12-26T06:51:18.451655+00:00",
           "attempts": [
             {
               "status": 200,
@@ -1437,7 +1436,7 @@
           "tls_verify": "0",
           "bytes": 294746,
           "sha256": "539e074cb6d1dbf2808951a9fa475cec5d3ca1f03356329a38f35ce249615f2e",
-          "checked_at": "2026-12-26T00:45:58.976173+00:00",
+          "checked_at": "2026-12-26T06:51:22.735675+00:00",
           "attempts": [
             {
               "status": 200,
@@ -1461,9 +1460,9 @@
             "status": 200,
             "final_url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs",
             "tls_verify": "0",
-            "bytes": 138384,
-            "sha256": "086a4a8137410b2446f9ce724ab1efafa8c61346fd5e5ebde3961ecd8c718d3c",
-            "checked_at": "2026-12-26T00:45:59.975542+00:00",
+            "bytes": 138390,
+            "sha256": "3b405d0ea034562058568540a71e23b40b5aa1b7e1fa0dce482c7aac9918aeba",
+            "checked_at": "2026-12-26T06:51:18.853695+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1479,13 +1478,29 @@
             "tls_verify": "0",
             "bytes": 76362,
             "sha256": "1a926eb37b4ffe1751a30381919f5434995d9b015a2995757e64cf765096b105",
-            "checked_at": "2026-12-26T00:46:11.802120+00:00",
+            "checked_at": "2026-12-26T06:51:32.344775+00:00",
             "attempts": [
               {
                 "status": 503,
                 "exit_code": 0,
                 "error": ""
               },
+              {
+                "status": 200,
+                "exit_code": 0,
+                "error": ""
+              }
+            ]
+          },
+          {
+            "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+            "status": 200,
+            "final_url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+            "tls_verify": "0",
+            "bytes": 83807,
+            "sha256": "10295ef02e7bbf614ce02f0796bb27264b689f6cdd9ffb0bbe43bb4c50d1cc05",
+            "checked_at": "2026-12-26T06:51:41.722463+00:00",
+            "attempts": [
               {
                 "status": 200,
                 "exit_code": 0,
@@ -1503,9 +1518,9 @@
             "status": 200,
             "final_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
             "tls_verify": "0",
-            "bytes": 1165932,
-            "sha256": "6c24e1d3d8d88104f565044c2277889c7c65d37d133f82bd4cb260a626ce8c10",
-            "checked_at": "2026-12-26T00:45:54.222382+00:00",
+            "bytes": 1165947,
+            "sha256": "d25d0e57b1dafc624a0813f1a20f2ed8f6ba11073b8d5c7c1a018e8ff1d88daf",
+            "checked_at": "2026-12-26T06:51:20.035563+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1520,8 +1535,8 @@
             "final_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
             "tls_verify": "0",
             "bytes": 67933,
-            "sha256": "9b75b39ecb30154fe99a75c80872348efc032c701d0534783d7adeee80287eb3",
-            "checked_at": "2026-12-26T00:46:07.477528+00:00",
+            "sha256": "18c22e90906628fdd173130ed06f31f30194d8e5fccecdd57cdf1c2c14add07c",
+            "checked_at": "2026-12-26T06:51:29.203808+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1541,8 +1556,8 @@
             "final_url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
             "tls_verify": "0",
             "bytes": 28540,
-            "sha256": "b71613bce80ac4bababcef0904560acfaa71507166d9e6cb6e225fe489514e30",
-            "checked_at": "2026-12-26T00:46:02.208704+00:00",
+            "sha256": "530cd1de5bdaad4eb840de92852baddf39e6f0e1fb0cd2b45850725b888e671a",
+            "checked_at": "2026-12-26T06:51:26.057932+00:00",
             "attempts": [
               {
                 "status": 503,
@@ -1567,8 +1582,8 @@
             "final_url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
             "tls_verify": "0",
             "bytes": 76208,
-            "sha256": "d1ecaea6253759d14f9c7087e1479836403c679d0f66b8903ab1ad14f6f32b9a",
-            "checked_at": "2026-12-26T00:45:53.224227+00:00",
+            "sha256": "54da850caadf31180d0b495fa23eadab5236475e4111cad6c32914a444c8b751",
+            "checked_at": "2026-12-26T06:51:19.067180+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1583,8 +1598,8 @@
             "final_url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
             "tls_verify": "0",
             "bytes": 76208,
-            "sha256": "d1ecaea6253759d14f9c7087e1479836403c679d0f66b8903ab1ad14f6f32b9a",
-            "checked_at": "2026-12-26T00:46:10.202924+00:00",
+            "sha256": "54da850caadf31180d0b495fa23eadab5236475e4111cad6c32914a444c8b751",
+            "checked_at": "2026-12-26T06:51:30.673179+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1605,7 +1620,7 @@
             "tls_verify": "0",
             "bytes": 8452,
             "sha256": "4c332b45d4e1d13ec79243cd29c15f9f57e51efa92db3168f6d4eca9a9e7965f",
-            "checked_at": "2026-12-26T00:45:52.826076+00:00",
+            "checked_at": "2026-12-26T06:51:18.828182+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1621,7 +1636,7 @@
             "tls_verify": "0",
             "bytes": 195,
             "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7",
-            "checked_at": "2026-12-26T00:46:11.613029+00:00",
+            "checked_at": "2026-12-26T06:51:31.351683+00:00",
             "attempts": [
               {
                 "status": 403,
@@ -1646,8 +1661,8 @@
             "final_url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
             "tls_verify": "0",
             "bytes": 202377,
-            "sha256": "7046e659e06eb4f01d8321629c66aad5aeaf4cb3fb8c5b1218342514fe19669f",
-            "checked_at": "2026-12-26T00:45:58.950855+00:00",
+            "sha256": "1f6ae20723747e49aaabed0b3bf9a7a8e89f6eece54db58531706942aac0d095",
+            "checked_at": "2026-12-26T06:51:19.711046+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1662,8 +1677,8 @@
             "final_url": "https://0404.go.kr/bbs/safetyNtc/1297255/detail2?ntnCd=215",
             "tls_verify": "0",
             "bytes": 170717,
-            "sha256": "8faf4a517d2337077b6a60c2af5b29090c64002db8d3794784028c2d0b1e9f2d",
-            "checked_at": "2026-12-26T00:46:24.319295+00:00",
+            "sha256": "30500d832270ff1571115d670beff59e2f276953c62172ad1ae504d3b2e373b6",
+            "checked_at": "2026-12-26T06:51:41.409267+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1678,8 +1693,8 @@
             "final_url": "https://0404.go.kr/bbs/safetyNtc/1297254/detail2?ntnCd=215",
             "tls_verify": "0",
             "bytes": 164829,
-            "sha256": "708bfb7c035f6f4a1db09d0f3be33551a8e5e0ca791346cafc81ebdad461aa65",
-            "checked_at": "2026-12-26T00:46:23.850899+00:00",
+            "sha256": "7d7ddcdaf7b151e2bbd54cd90b9efa0517c6829447368c6eec5264fab9ca7c92",
+            "checked_at": "2026-12-26T06:51:41.457921+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1691,16 +1706,16 @@
         ]
       },
       "TH": {
-        "reason": "Official destination and notice redirect to maintenance page (HTTP 200, no destination advisory content). Retain prior evidence.",
+        "reason": "Official notice retrieved again after maintenance page; May 22 2026 advice: avoid nonessential travel to DRC and Uganda risk areas. No explicit grade or approved mapping.",
         "retrievals": [
           {
             "url": "https://www.mfa.go.th/",
             "status": 200,
-            "final_url": "https://maintenance-page.mfa.go.th/",
+            "final_url": "https://www.mfa.go.th/",
             "tls_verify": "0",
-            "bytes": 5034,
-            "sha256": "274daf9f684d879005b973d6331701d0ddcc065be456969d8f8e2797f235d8e9",
-            "checked_at": "2026-12-26T00:46:01.412409+00:00",
+            "bytes": 316190,
+            "sha256": "c38d1b95e456adf340ac712ff17f693fca05b1a244b162045b7b726677a1cc9a",
+            "checked_at": "2026-12-26T06:51:17.964248+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1712,11 +1727,11 @@
           {
             "url": "https://consular.mfa.go.th/th/content/22-5-69-001",
             "status": 200,
-            "final_url": "https://maintenance-page.mfa.go.th/",
+            "final_url": "https://consular.mfa.go.th/th/content/22-5-69-001",
             "tls_verify": "0",
-            "bytes": 5034,
-            "sha256": "274daf9f684d879005b973d6331701d0ddcc065be456969d8f8e2797f235d8e9",
-            "checked_at": "2026-12-26T00:46:11.412423+00:00",
+            "bytes": 120528,
+            "sha256": "3b4f99a3d5ba1760aa99d5c0f6fcdf797bde783b17dc186fac48f4131368c36e",
+            "checked_at": "2026-12-26T06:51:30.193904+00:00",
             "attempts": [
               {
                 "status": 200,
@@ -1725,7 +1740,11 @@
               }
             ]
           }
-        ]
+        ],
+        "source_published_at": "2026-05-22",
+        "source_updated_at": "2026-05-22",
+        "evidence": "หลีกเลี่ยงการเดินทางไปในพื้นที่เสี่ยงข้างต้น หากไม่มีความจำเป็น",
+        "recovery": true
       },
       "MY": {
         "reason": "Generic ministry registry only; no verified DRC classification.",
@@ -1736,8 +1755,8 @@
             "final_url": "https://www.kln.gov.my/",
             "tls_verify": "0",
             "bytes": 183889,
-            "sha256": "d465137e614602ef78523f6900969b191923286811dde284d54b75836fd9e21e",
-            "checked_at": "2026-12-26T00:45:59.876406+00:00",
+            "sha256": "b935e1cab943dc37df19188153e25147652e72b63d462d0570c9d00efe6a11b4",
+            "checked_at": "2026-12-26T06:51:19.959804+00:00",
             "attempts": [
               {
                 "status": 200,
