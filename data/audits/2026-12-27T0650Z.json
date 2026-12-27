@@ -1,0 +1,1225 @@
+{
+  "checked_at": "2026-12-27T06:50:48.884801+00:00",
+  "status": "counts blocked; advisory checks refreshed",
+  "base_commit": "62b7ac7bea6ad929f2497b264d436b963daab6b2",
+  "base_revision": "703218d7f490af02",
+  "revision": "2ab279f35748d761",
+  "previous_audit": "data/audits/2026-12-27T0050Z.json",
+  "counts": {
+    "status": "blocked",
+    "reason": "CDC/ECDC counts differ; retain published bundle for review",
+    "cases": 13392,
+    "deaths": 6710,
+    "as_of": "2026-12-15",
+    "verification_checked_at": "2026-12-18T18:54:04.533187+00:00"
+  },
+  "current_run_review": {
+    "CDC": {
+      "name": "CDC",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "report_as_of": "2026-12-19",
+      "cases": 13637,
+      "deaths": 6843,
+      "evidence": "Democratic Republic of the Congo 13,637 confirmed cases 6,843 confirmed deaths",
+      "sha256": "8cb74180a727593b695ea6b4bb8567fadec30cb20f3ba1ec216794c839a19bb9"
+    },
+    "ECDC": {
+      "name": "ECDC",
+      "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+      "report_as_of": "2026-12-22",
+      "data_through": "2026-12-21",
+      "cases": 13759,
+      "deaths": 6917,
+      "evidence": "As of 22 December 2026, the Democratic Republic of the Congo (DRC), where community transmission is ongoing, has reported a total of 13 759 confirmed cases, including 6 917 related deaths (from data up until 21 December)",
+      "sha256": "867c3ad3ce395bc37230fa08ae823ae598d1232e9fa16bc543f381f2a321f0a1"
+    },
+    "ECDC_update_schedule": {
+      "page_updated": "2026-12-23",
+      "next_planned": "2027-01-07",
+      "afterwards": "weekly Thursdays and ad hoc"
+    }
+  },
+  "drc_review": {
+    "report": 224,
+    "data_through": "2026-12-24",
+    "cases": 13946,
+    "deaths": 7021,
+    "INSP_recoveries": 3937,
+    "Ministry_recoveries": 3947,
+    "INSP_new_recoveries": 16,
+    "Ministry_new_recoveries": 18,
+    "INSP_frontline_affected": 297,
+    "Ministry_frontline_affected": 272,
+    "evidence": "Both N224 PDFs freshly retrieved, hash matched and page 1 read; INSP registry and Ministry dashboard latest N224. No N225 located. Secondary fields conflict; retain pending.",
+    "previous_evidence": "data/audits/2026-12-27T0050Z.json",
+    "retrieval_keys": [
+      "N224I",
+      "N224M",
+      "INSP",
+      "INSPposts",
+      "Ministry"
+    ]
+  },
+  "who_review": {
+    "daily_table": {
+      "table_through": "2026-12-22",
+      "DRC_data_through": "2026-12-20",
+      "cases": 13709,
+      "deaths": 6879,
+      "scope": "DRC row only; table date is not DRC data date."
+    },
+    "DON636": {
+      "published": "2026-12-18",
+      "data_through": "2026-12-15",
+      "cases": 13392,
+      "deaths": 6710
+    }
+  },
+  "reliefweb_review": {
+    "status": "blocked direct body HTTP 202 empty; search shows humanitarian reports but no newer comparable confirmed count; not independent corroboration",
+    "retrieval_keys": [
+      "ReliefWeb",
+      "ReliefWeb31"
+    ]
+  },
+  "research_history_review": {
+    "outcome": "WHO no licensed BVD vaccine/specific treatment; research ongoing; TUMAINI and EMA PDFs same hashes. CDC history body reviewed, no correction identified; population unchanged.",
+    "retrieval_keys": [
+      "WHOafro",
+      "research",
+      "TUMAINI",
+      "EMA",
+      "history"
+    ]
+  },
+  "entry_requirement_review": {
+    "outcome": "CDC page December 17 renewal and signed PDF byte-identical; no new amendment or rescission identified; independent asset unchanged",
+    "retrieval_keys": [
+      "attestation",
+      "renewal"
+    ]
+  },
+  "advisories": {
+    "verified": [
+      "US",
+      "GB",
+      "AU",
+      "CA",
+      "CN",
+      "TW",
+      "JP",
+      "SG"
+    ],
+    "blocked": {},
+    "pending": [
+      "FR",
+      "ES",
+      "PT",
+      "HK",
+      "MO",
+      "KR",
+      "TH",
+      "MY"
+    ],
+    "material_changes": [],
+    "recovered": [
+      "US"
+    ],
+    "evidence": {
+      "US": {
+        "record": {
+          "level": "Level 4 - Do not travel",
+          "normalized": "Very high",
+          "source_published_at": "2026-07-15",
+          "source_updated_at": "2026-09-17",
+          "source_date_kind": "separate",
+          "source_language": "en",
+          "evidence": "Level 4 - Do not travel"
+        },
+        "retrieval": {
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
+          "status": 200,
+          "exit": 0,
+          "tls": "0",
+          "final_url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
+          "bytes": 260907,
+          "sha256": "691875c65ffcdcf512733b88ef4ace058e6cb448fe576c3d7fce52a74c8df2ba",
+          "checked_at": "2026-12-27T06:48:00.672639+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit": 0,
+              "error": ""
+            }
+          ]
+        },
+        "hash_scope": "entire retrieved body",
+        "source_body_hash": "691875c65ffcdcf512733b88ef4ace058e6cb448fe576c3d7fce52a74c8df2ba"
+      },
+      "GB": {
+        "record": {
+          "level": "Against all travel / all but essential travel to parts of DRC",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": "2026-10-08",
+          "source_date_kind": "updated",
+          "source_language": "en",
+          "evidence": "FCDO regional warnings apply."
+        },
+        "retrieval": {
+          "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
+          "status": 200,
+          "exit": 0,
+          "tls": "0",
+          "final_url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
+          "bytes": 93197,
+          "sha256": "9a4c865f2b243f451697bc18d987fd3d54e84482fd3678f507ae9686d7af7881",
+          "checked_at": "2026-12-27T06:48:02.362086+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit": 0,
+              "error": ""
+            }
+          ]
+        },
+        "hash_scope": "entire retrieved body",
+        "source_body_hash": "9a4c865f2b243f451697bc18d987fd3d54e84482fd3678f507ae9686d7af7881"
+      },
+      "AU": {
+        "record": {
+          "level": "Do not travel",
+          "normalized": "Very high",
+          "source_published_at": null,
+          "source_updated_at": "2026-12-05",
+          "source_date_kind": "updated",
+          "source_language": "en",
+          "evidence": "Do not travel"
+        },
+        "retrieval": {
+          "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+          "status": 0,
+          "exit": 28,
+          "tls": "0",
+          "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "checked_at": "2026-12-27T06:48:43.912773+00:00",
+          "attempts": [
+            {
+              "status": 0,
+              "exit": 28,
+              "error": "curl: (28) Operation timed out after 24002 milliseconds with 0 bytes received"
+            },
+            {
+              "status": 0,
+              "exit": 28,
+              "error": "curl: (28) Operation timed out after 24002 milliseconds with 0 bytes received"
+            }
+          ]
+        },
+        "hash_scope": "official web retrieval excerpt; direct transport failed",
+        "source_body_hash": "954098bc7b6256ae6767cad7ed298c1ceb6926bd1c532744a9a361971149a9ac",
+        "web_reference": "turn996733756search0",
+        "web_excerpt": "Overall: Do not travel; Still current at: 27 December 2026; Updated: 05 December 2026; DRC-wide advisory due to volatile security and threat of conflict, violent protests, terrorism and kidnapping."
+      },
+      "CA": {
+        "record": {
+          "level": "AVOID ALL TRAVEL",
+          "normalized": "Very high",
+          "source_published_at": null,
+          "source_updated_at": "2026-11-27",
+          "source_date_kind": "updated",
+          "source_language": "en",
+          "evidence": "AVOID ALL TRAVEL"
+        },
+        "retrieval": {
+          "url": "https://travel.gc.ca/destinations/congo-kinshasa",
+          "status": 200,
+          "exit": 0,
+          "tls": "0",
+          "final_url": "https://travel.gc.ca/destinations/congo-kinshasa",
+          "bytes": 103155,
+          "sha256": "80ad1df0290666e3bfde117a263fe54577e932e761b11701720c01d9a31f9d52",
+          "checked_at": "2026-12-27T06:48:03.963345+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit": 0,
+              "error": ""
+            }
+          ]
+        },
+        "hash_scope": "entire retrieved body",
+        "source_body_hash": "80ad1df0290666e3bfde117a263fe54577e932e761b11701720c01d9a31f9d52"
+      },
+      "FR": {
+        "validation": "pending",
+        "reason": "South Kivu N5 Bukavu-Uvira security notice dated 24 Dec; regional red and essential-only advice. No approved grade mapping.",
+        "retrieval_keys": [
+          "FR",
+          "FR_dest",
+          "FR_security"
+        ],
+        "verification_time_not_advanced": true
+      },
+      "ES": {
+        "validation": "pending",
+        "reason": "DRC destination last updated 18 Aug 2026, advises against all nonessential travel, particularly eastern and northeastern regions; no approved grade mapping.",
+        "retrieval_keys": [
+          "ES",
+          "ES_dest"
+        ],
+        "verification_time_not_advanced": true
+      },
+      "PT": {
+        "validation": "pending",
+        "reason": "Registry HTTP 403; no verified destination classification.",
+        "retrieval_keys": [
+          "PT",
+          "PT"
+        ],
+        "verification_time_not_advanced": true
+      },
+      "CN": {
+        "record": {
+          "level": "极高风险",
+          "normalized": "Very high",
+          "source_published_at": "2026-05-29",
+          "source_published_raw": "2026-05-29 14:17",
+          "source_updated_at": null,
+          "source_date_kind": "published",
+          "source_language": "zh-Hans",
+          "alert_type": "epidemic-risk",
+          "assessment_authority": "WHO, quoted by China Consular Services",
+          "risk_geography": "DRC",
+          "risk_assessed_at": "2026-05-22",
+          "travel_advice": "谨慎前往，非必要不前往",
+          "evidence": "疫情风险等级：极高风险",
+          "registry_url": "https://cs.mfa.gov.cn/",
+          "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+          "source_name": "中国领事服务网"
+        },
+        "retrieval": {
+          "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+          "status": 200,
+          "exit": 0,
+          "tls": "0",
+          "final_url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+          "bytes": 57897,
+          "sha256": "ed97452e89a71a5f4d5a83bf4b038eadcb3bda534c28372aba440e918375cd4f",
+          "checked_at": "2026-12-27T06:48:01.881588+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit": 0,
+              "error": ""
+            }
+          ]
+        },
+        "hash_scope": "entire retrieved body",
+        "source_body_hash": "ed97452e89a71a5f4d5a83bf4b038eadcb3bda534c28372aba440e918375cd4f"
+      },
+      "HK": {
+        "validation": "pending",
+        "reason": "Official DRC health avoidance advice; OTA currently in force field has no explicit grade in retrieved destination text.",
+        "retrieval_keys": [
+          "HK",
+          "HK"
+        ],
+        "verification_time_not_advanced": true
+      },
+      "MO": {
+        "validation": "pending",
+        "reason": "Registry lists 26 Nov notice; linked notice unavailable. No verified classification.",
+        "retrieval_keys": [
+          "MO",
+          "MO"
+        ],
+        "verification_time_not_advanced": true
+      },
+      "TW": {
+        "record": {
+          "level": "第四級：紅色儘速離境",
+          "normalized": "Very high",
+          "source_published_at": null,
+          "source_updated_at": "2026-08-31",
+          "source_date_kind": "published_or_updated",
+          "source_language": "zh-Hant",
+          "source_field_labels": [
+            "發布/更新日期",
+            "警示等級"
+          ],
+          "evidence": "第四級：紅色儘速離境"
+        },
+        "retrieval": {
+          "url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
+          "status": 200,
+          "exit": 0,
+          "tls": "0",
+          "final_url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
+          "bytes": 37499,
+          "sha256": "b1a203c5dd326c735785dc09799eb63d0f66a3b10aed2aaeb3c1469bd60eebf6",
+          "checked_at": "2026-12-27T06:48:01.957721+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit": 0,
+              "error": ""
+            }
+          ]
+        },
+        "hash_scope": "entire retrieved body",
+        "source_body_hash": "b1a203c5dd326c735785dc09799eb63d0f66a3b10aed2aaeb3c1469bd60eebf6"
+      },
+      "JP": {
+        "record": {
+          "level": "レベル４：退避勧告／レベル３：渡航中止勧告／レベル２：不要不急の渡航中止／レベル１：十分注意（地域別）",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": "2026-04-08",
+          "source_date_kind": "updated",
+          "source_language": "ja",
+          "evidence": "地域別の危険情報"
+        },
+        "retrieval": {
+          "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
+          "status": 200,
+          "exit": 0,
+          "tls": "0",
+          "final_url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
+          "bytes": 55927,
+          "sha256": "2a9ee6d1fa822373a1ba7eb20a86a89f2650b205e2eedd2a168e3a1c15980d2f",
+          "checked_at": "2026-12-27T06:48:01.737909+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit": 0,
+              "error": ""
+            }
+          ]
+        },
+        "hash_scope": "entire retrieved body",
+        "source_body_hash": "2a9ee6d1fa822373a1ba7eb20a86a89f2650b205e2eedd2a168e3a1c15980d2f"
+      },
+      "KR": {
+        "validation": "pending",
+        "reason": "Dec 23 notice extends travel ban for all North Kivu, South Kivu, Ituri through 2027-07-31. Level 3 and special advisory elsewhere; Dec 24 notices on quarantine and visa. No approved regional grade mapping.",
+        "retrieval_keys": [
+          "KR",
+          "KR",
+          "KRnotice"
+        ],
+        "verification_time_not_advanced": true
+      },
+      "TH": {
+        "validation": "pending",
+        "reason": "May 22 official notice advises avoiding nonessential travel to DRC and Uganda risk areas; no explicit grade or approved mapping.",
+        "retrieval_keys": [
+          "TH",
+          "TH_dest"
+        ],
+        "verification_time_not_advanced": true
+      },
+      "MY": {
+        "validation": "pending",
+        "reason": "Generic registry only; no verified DRC-specific classification.",
+        "retrieval_keys": [
+          "MY",
+          "MY"
+        ],
+        "verification_time_not_advanced": true
+      },
+      "SG": {
+        "record": {
+          "level": "Defer all non-essential travel to the DRC",
+          "normalized": "High",
+          "source_published_at": "2026-05-25",
+          "source_updated_at": null,
+          "source_date_kind": "published",
+          "source_language": "en",
+          "evidence": "Defer all non-essential travel to the DRC"
+        },
+        "retrieval": {
+          "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
+          "status": 200,
+          "exit": 0,
+          "tls": "0",
+          "final_url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
+          "bytes": 294746,
+          "sha256": "539e074cb6d1dbf2808951a9fa475cec5d3ca1f03356329a38f35ce249615f2e",
+          "checked_at": "2026-12-27T06:48:05.535461+00:00",
+          "attempts": [
+            {
+              "status": 200,
+              "exit": 0,
+              "error": ""
+            }
+          ]
+        },
+        "hash_scope": "entire retrieved body",
+        "source_body_hash": "539e074cb6d1dbf2808951a9fa475cec5d3ca1f03356329a38f35ce249615f2e"
+      }
+    }
+  },
+  "actions_review": {
+    "run": 52063800041,
+    "job": 160982668491,
+    "conclusion": "failure",
+    "reason": "CDC/ECDC mismatch and US HTTP 403; validation and persistence steps succeeded",
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "conclusion": "success"
+      },
+      {
+        "name": "Validate publication and failure gates",
+        "conclusion": "success"
+      },
+      {
+        "name": "Fetch CDC and ECDC, compare, then publish atomically",
+        "conclusion": "success"
+      },
+      {
+        "name": "Read official travel alert levels and publication dates",
+        "conclusion": "success"
+      },
+      {
+        "name": "Persist validated bundle or failed-check report",
+        "conclusion": "success"
+      },
+      {
+        "name": "Surface blocked update",
+        "conclusion": "failure"
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "conclusion": "skipped"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ],
+    "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/52063800041/job/160982668491"
+  },
+  "official_source_reads": {
+    "US": {
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
+      "bytes": 260907,
+      "sha256": "691875c65ffcdcf512733b88ef4ace058e6cb448fe576c3d7fce52a74c8df2ba",
+      "checked_at": "2026-12-27T06:48:00.672639+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "GB": {
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
+      "bytes": 93197,
+      "sha256": "9a4c865f2b243f451697bc18d987fd3d54e84482fd3678f507ae9686d7af7881",
+      "checked_at": "2026-12-27T06:48:02.362086+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "AU": {
+      "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+      "status": 0,
+      "exit": 28,
+      "tls": "0",
+      "final_url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checked_at": "2026-12-27T06:48:43.912773+00:00",
+      "attempts": [
+        {
+          "status": 0,
+          "exit": 28,
+          "error": "curl: (28) Operation timed out after 24002 milliseconds with 0 bytes received"
+        },
+        {
+          "status": 0,
+          "exit": 28,
+          "error": "curl: (28) Operation timed out after 24002 milliseconds with 0 bytes received"
+        }
+      ]
+    },
+    "CA": {
+      "url": "https://travel.gc.ca/destinations/congo-kinshasa",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://travel.gc.ca/destinations/congo-kinshasa",
+      "bytes": 103155,
+      "sha256": "80ad1df0290666e3bfde117a263fe54577e932e761b11701720c01d9a31f9d52",
+      "checked_at": "2026-12-27T06:48:03.963345+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "FR": {
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs",
+      "bytes": 138390,
+      "sha256": "3b405d0ea034562058568540a71e23b40b5aa1b7e1fa0dce482c7aac9918aeba",
+      "checked_at": "2026-12-27T06:48:02.380731+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "ES": {
+      "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+      "bytes": 1165932,
+      "sha256": "437a03a8f3fa87c87504e2008ae67a5cc31b71dde7c7c90384bac9236b5a0243",
+      "checked_at": "2026-12-27T06:48:04.010928+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "PT": {
+      "url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
+      "status": 403,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
+      "bytes": 28540,
+      "sha256": "530cd1de5bdaad4eb840de92852baddf39e6f0e1fb0cd2b45850725b888e671a",
+      "checked_at": "2026-12-27T06:48:09.423464+00:00",
+      "attempts": [
+        {
+          "status": 503,
+          "exit": 0,
+          "error": ""
+        },
+        {
+          "status": 403,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "CN": {
+      "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+      "bytes": 57897,
+      "sha256": "ed97452e89a71a5f4d5a83bf4b038eadcb3bda534c28372aba440e918375cd4f",
+      "checked_at": "2026-12-27T06:48:01.881588+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "HK": {
+      "url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
+      "bytes": 76208,
+      "sha256": "ae5277ffec8b0b9be6ba533563103f2ac78078a3f28014871f08b1a2d45ff786",
+      "checked_at": "2026-12-27T06:48:02.198192+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "MO": {
+      "url": "https://ep.macaotourism.gov.mo/travelAlert/travelalert.php?country_code=CD&lang=en",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://ep.macaotourism.gov.mo/travelAlert/travelalert.php?country_code=CD&lang=en",
+      "bytes": 8452,
+      "sha256": "4c332b45d4e1d13ec79243cd29c15f9f57e51efa92db3168f6d4eca9a9e7965f",
+      "checked_at": "2026-12-27T06:48:01.841625+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "TW": {
+      "url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
+      "bytes": 37499,
+      "sha256": "b1a203c5dd326c735785dc09799eb63d0f66a3b10aed2aaeb3c1469bd60eebf6",
+      "checked_at": "2026-12-27T06:48:01.957721+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "JP": {
+      "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
+      "bytes": 55927,
+      "sha256": "2a9ee6d1fa822373a1ba7eb20a86a89f2650b205e2eedd2a168e3a1c15980d2f",
+      "checked_at": "2026-12-27T06:48:01.737909+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "KR": {
+      "url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
+      "bytes": 202377,
+      "sha256": "bedc58a880607e22727652be94c204ee108acf14d6694157b8cf5e85af2d6c1a",
+      "checked_at": "2026-12-27T06:48:02.867197+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "TH": {
+      "url": "https://www.mfa.go.th/",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.mfa.go.th/",
+      "bytes": 316192,
+      "sha256": "8af47aab71857101b485644628b58fe180f76f0bd6646efaf9219fbc6a7599fc",
+      "checked_at": "2026-12-27T06:48:01.425882+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "MY": {
+      "url": "https://www.kln.gov.my/",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.kln.gov.my/",
+      "bytes": 184137,
+      "sha256": "98365a82828c52e5cf5ab0fe5bdfaf3a8434fbddf16de5b10c5fb1d8e1a23615",
+      "checked_at": "2026-12-27T06:48:06.355010+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "SG": {
+      "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
+      "bytes": 294746,
+      "sha256": "539e074cb6d1dbf2808951a9fa475cec5d3ca1f03356329a38f35ce249615f2e",
+      "checked_at": "2026-12-27T06:48:05.535461+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "CDC": {
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "bytes": 72797,
+      "sha256": "b03b5526fd70dcddc6dc4202b64f866606e480512ad80febe9e4fecdfa810830",
+      "checked_at": "2026-12-27T06:48:05.388837+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "ECDC": {
+      "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
+      "bytes": 118182,
+      "sha256": "867c3ad3ce395bc37230fa08ae823ae598d1232e9fa16bc543f381f2a321f0a1",
+      "checked_at": "2026-12-27T06:48:06.597838+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "WHO": {
+      "url": "https://www.who.int/emergencies/alert-and-response",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.who.int/emergencies/alert-and-response",
+      "bytes": 397189,
+      "sha256": "b8467ce316a1fe1792d82b4853c777b6da73a02f3088ebadfa8b801c89375f47",
+      "checked_at": "2026-12-27T06:48:05.507144+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "DON": {
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+      "bytes": 224932,
+      "sha256": "25011c83e7c823fd413124c249baad2ea421de5929968832476816e75bd41712",
+      "checked_at": "2026-12-27T06:48:05.690148+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "WHOafro": {
+      "url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+      "bytes": 129342,
+      "sha256": "4a9bd2e94727b10d01a1623e1dacf807eb5697a7acbbb9a8300453b5f43e4256",
+      "checked_at": "2026-12-27T06:48:05.784925+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "history": {
+      "url": "https://www.cdc.gov/ebola/outbreaks/index.html",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.cdc.gov/ebola/outbreaks/index.html",
+      "bytes": 126212,
+      "sha256": "6e4b6c4aea4777369519db725ef090f916d26d92081a5f98943effaf570babba",
+      "checked_at": "2026-12-27T06:48:05.169259+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "research": {
+      "url": "https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances",
+      "bytes": 211851,
+      "sha256": "797b52a4616d62d9b9edf0810a0649e73c80ff91f8261c31b6da9c7e3f03a11e",
+      "checked_at": "2026-12-27T06:48:05.463277+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "attestation": {
+      "url": "https://www.cdc.gov/port-health/legal-authorities/attestation-order.html",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.cdc.gov/port-health/legal-authorities/attestation-order.html",
+      "bytes": 75782,
+      "sha256": "49f4a63e9030e9cf31117e0038bab59c785dbbab248b17bb8c1fff5fdb888816",
+      "checked_at": "2026-12-27T06:48:05.108699+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "renewal": {
+      "url": "https://www.cdc.gov/port-health/media/pdfs/2026/12/CDC-Ebola-Attestation-Order_17December2026signed2.pdf",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.cdc.gov/port-health/media/pdfs/2026/12/CDC-Ebola-Attestation-Order_17December2026signed2.pdf",
+      "bytes": 329374,
+      "sha256": "5826bf26e993f82ade4802de23337672807bf1cb23742348d0945fae82dc42c4",
+      "checked_at": "2026-12-27T06:48:05.427125+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "INSP": {
+      "url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=10",
+      "bytes": 22901,
+      "sha256": "9c09d15126926ab85245fe27f945fd6a5af76f4d88126f1016c1569b3de94ebc",
+      "checked_at": "2026-12-27T06:48:16.103064+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "INSPposts": {
+      "url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep&per_page=10",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://insp.cd/wp-json/wp/v2/posts?search=SitRep&per_page=10",
+      "bytes": 34553,
+      "sha256": "0b7d81fb1c6fdf74fb962bdec5ac622114f60222cb8cb7a246ca74288d20d673",
+      "checked_at": "2026-12-27T06:48:15.819876+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "Ministry": {
+      "url": "https://sante.gouv.cd/epidemie/ebola-bundibugyo?rapport=tous",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://sante.gouv.cd/epidemie/ebola-bundibugyo?rapport=tous",
+      "bytes": 1402726,
+      "sha256": "6c6e8088cfba172a380d55c6d92282e18503757d37fd7a314fba748396e8d0ad",
+      "checked_at": "2026-12-27T06:48:42.259548+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 28,
+          "error": "curl: (28) Operation timed out after 24003 milliseconds with 27802 bytes received"
+        },
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "N224I": {
+      "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N224_24-12-2026_VF.pdf",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N224_24-12-2026_VF.pdf",
+      "bytes": 919155,
+      "sha256": "f1114fd8a95fc2a32d15b1ca64f255c395f99434cc60b419f8ba395175b7a2d8",
+      "checked_at": "2026-12-27T06:48:12.499504+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "N224M": {
+      "url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_224_24_12_2026.pdf",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_224_24_12_2026.pdf",
+      "bytes": 749437,
+      "sha256": "ea0ccb5c79565d166be0c7a3fda46d91073523c532602fb3b549b1bdbdd54401",
+      "checked_at": "2026-12-27T06:48:11.836843+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "KRnotice": {
+      "url": "https://0404.go.kr/bbs/safetyNtc/1297253/detail2?ntnCd=215",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://0404.go.kr/bbs/safetyNtc/1297253/detail2?ntnCd=215",
+      "bytes": 166054,
+      "sha256": "61763fb8804d49c751ad2654836605ef497e5119a5c37cbb38e5b00b231a1907",
+      "checked_at": "2026-12-27T06:48:09.697773+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "FR_dest": {
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/dernieres-minutes-et-alertes",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/dernieres-minutes-et-alertes",
+      "bytes": 76361,
+      "sha256": "dd3457ecf7563c6819f998d6d07612b80702facab96a4a9eb1d565f8b27c7bc3",
+      "checked_at": "2026-12-27T06:48:13.791756+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "FR_security": {
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+      "bytes": 83807,
+      "sha256": "10295ef02e7bbf614ce02f0796bb27264b689f6cdd9ffb0bbe43bb4c50d1cc05",
+      "checked_at": "2026-12-27T06:48:16.968093+00:00",
+      "attempts": [
+        {
+          "status": 503,
+          "exit": 0,
+          "error": ""
+        },
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "ES_dest": {
+      "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
+      "bytes": 67931,
+      "sha256": "2f1a9d576ba5e81e52efc960b05c0e9a397b91d495624420b35f62cf0ef98e13",
+      "checked_at": "2026-12-27T06:48:13.290996+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "TH_dest": {
+      "url": "https://consular.mfa.go.th/th/content/22-5-69-001",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://consular.mfa.go.th/th/content/22-5-69-001",
+      "bytes": 120528,
+      "sha256": "3ca3982100f6544149d035dbd2c76838973a7580738795d8dffcf760bd5d1b5d",
+      "checked_at": "2026-12-27T06:48:13.183057+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "ReliefWeb": {
+      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-ebola-bundibugyo-outbreak-update-ndeg23",
+      "status": 202,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-ebola-bundibugyo-outbreak-update-ndeg23",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checked_at": "2026-12-27T06:48:15.683354+00:00",
+      "attempts": [
+        {
+          "status": 202,
+          "exit": 0,
+          "error": ""
+        },
+        {
+          "status": 202,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "ReliefWeb31": {
+      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-december-13-december-2026",
+      "status": 202,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-december-13-december-2026",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "checked_at": "2026-12-27T06:48:15.656084+00:00",
+      "attempts": [
+        {
+          "status": 202,
+          "exit": 0,
+          "error": ""
+        },
+        {
+          "status": 202,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "TUMAINI": {
+      "url": "https://cdn.who.int/media/docs/default-source/consultation-rdb/4-tumaini_filocorc14dec26.pdf",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://cdn.who.int/media/docs/default-source/consultation-rdb/4-tumaini_filocorc14dec26.pdf",
+      "bytes": 1861090,
+      "sha256": "427a9fa5202036b0d3eae91023981cd4d2d14a42212ac0947b5cdf3d9701164a",
+      "checked_at": "2026-12-27T06:48:14.084916+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    "EMA": {
+      "url": "https://cdn.who.int/media/docs/default-source/consultation-rdb/7-post-trial-access_filocorc14dec26.pdf",
+      "status": 200,
+      "exit": 0,
+      "tls": "0",
+      "final_url": "https://cdn.who.int/media/docs/default-source/consultation-rdb/7-post-trial-access_filocorc14dec26.pdf",
+      "bytes": 336437,
+      "sha256": "b6c173a538cb51854ec2dfbd02b118aecf35bc51d4c114a89e6c36a09129b71b",
+      "checked_at": "2026-12-27T06:48:13.926587+00:00",
+      "attempts": [
+        {
+          "status": 200,
+          "exit": 0,
+          "error": ""
+        }
+      ]
+    }
+  },
+  "population_review": "Unimplemented: no verified comparable versioned dataset and definition.",
+  "validation": {
+    "schema": true,
+    "counts_promotion_rejected": true,
+    "unrelated_fields_exact": true,
+    "markup_safe": true,
+    "python_tests": 24,
+    "node_test_suites": 5,
+    "js_syntax": "passed",
+    "static_build": "passed",
+    "actual_source_fixture_rejected_and_canonical_byte_identical": true
+  }
+}
