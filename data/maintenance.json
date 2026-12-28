@@ -2,15 +2,15 @@
   "checked_at": "2026-12-28T06:16:18.260063+00:00",
   "status": "failed",
   "published_changed": false,
-  "advisory_status": "blocked",
-  "advisory_checked_at": "2026-12-28T06:16:19.524134+00:00",
+  "advisory_status": "passed",
+  "advisory_checked_at": "2026-12-28T06:45:33.499909+00:00",
   "cloud_audit": {
-    "checked_at": "2026-12-28T00:47:56.976597+00:00",
-    "status": "counts blocked; 8 advisory checks refreshed; N225 pending; INSP registry recovered",
-    "base_commit": "87d088d56ad06f394089344eb0bd9aece090e4f6",
-    "base_revision": "c57ceb7de02317d7",
-    "revision": "98aeb1df3d9feac2",
-    "previous_audit": "data/audits/2026-12-27T1849Z.json",
+    "checked_at": "2026-12-28T06:45:33.499909+00:00",
+    "status": "counts blocked; 8 advisory checks refreshed; N225 PDF retained pending; INSP index blocked",
+    "base_commit": "2c06ae6b7da93ab1b646166ce66755d2e9ce5617",
+    "base_revision": "44ee0553d0c90565",
+    "revision": "3f46569ee9fbeb99",
+    "previous_audit": "data/audits/2026-12-28T0047Z.json",
     "counts": {
       "status": "blocked",
       "reason": "CDC/ECDC counts differ; retain published bundle for review",
@@ -37,7 +37,7 @@
         "cases": 13759,
         "deaths": 6917,
         "evidence": "As of 22 December 2026, the Democratic Republic of the Congo (DRC), where community transmission is ongoing, has reported a total of 13 759 confirmed cases, including 6 917 related deaths (from data up until 21 December)",
-        "sha256": "9e3d26ec9a80213588d6ec601659110469b50f0a6c9fbb48364cacfb89deec37"
+        "sha256": "605698630a5f373e4e1eaed5b65be6f6705de76c4d6532b947944159de5e6260"
       },
       "ECDC_update_schedule": {
         "page_updated": "2026-12-23",
@@ -45,7 +45,7 @@
         "afterwards": "weekly Thursdays and ad hoc"
       },
       "CDC_chart_review": {
-        "status": "direct page only meta redirect; no newer comparable counts verified",
+        "status": "configured direct URL returned meta redirect; no new counts verified",
         "retrieval_key": "CDCchart"
       }
     },
@@ -61,7 +61,7 @@
       "INSP_recoveries": 3945,
       "INSP_new_recoveries": 8,
       "INSP_frontline_affected": 297,
-      "published_status": "pending; CDC/ECDC mismatch; INSP latest N225 confirmed, ministry dashboard still N224",
+      "published_status": "pending; CDC/ECDC mismatch; N225 PDF freshly verified; INSP newest-report index unavailable during this check",
       "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf",
       "evidence": "Depuis le début de l’épidémie, 14 001 cas confirmés, dont 7 066 décès; table 1 total 55 new cases, 14 001 confirmed cases, 7 066 confirmed deaths. Official PDF pages 1–2 read.",
       "sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b",
@@ -97,18 +97,25 @@
         "Ministry",
         "MinistryRegistry",
         "N224I",
-        "N224M"
+        "N224M",
+        "MinistryOverview",
+        "INSPwww",
+        "INSPpostwww",
+        "INSPregistrywww"
       ],
-      "registry_note": "INSP media API, posts API, official Ebola listing and N225 post directly retrieved; all identify N225 (data Dec 25, report Dec 26, posted Dec 27) as newest. Ministry registry and homepage dashboards still N224; no later national report verified.",
-      "latest_media": {
-        "title": "SitRep_N225_25-12-2026_VF 2",
-        "date": "2026-12-27T07:57:39",
-        "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf"
-      },
-      "latest_post": {
-        "title": "SitRep N°225/MVE-BDBV/25/12/2026",
-        "date": "2026-12-27T07:58:58",
-        "url": "https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/"
+      "registry_note": "INSP media/posts APIs, home, dashboard, listing and N225 article timed out twice; prior registry observation retained separately. N225 PDF directly retrieved, identical to prior evidence; ministry dashboard and latest registry document still December 24 N224. Ministry overview page date is December 28 but document listing still N224. No N226+ report positively identified; cannot verify absence of newer INSP report.",
+      "prior_verified_registry_evidence": {
+        "path": "data/audits/2026-12-28T0047Z.json",
+        "latest_media": {
+          "title": "SitRep_N225_25-12-2026_VF 2",
+          "date": "2026-12-27T07:57:39",
+          "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf"
+        },
+        "latest_post": {
+          "title": "SitRep N°225/MVE-BDBV/25/12/2026",
+          "date": "2026-12-27T07:58:58",
+          "url": "https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/"
+        }
       }
     },
     "who_review": {
@@ -118,24 +125,26 @@
         "cases": 13709,
         "deaths": 6879,
         "scope": "DRC row only; table date is not DRC data date.",
-        "evidence": "Data as of 20 December 2026 Democratic Republic of the Congo* 249 13 709 6 879"
+        "evidence": "Data as of 20 December 2026 Democratic Republic of the Congo* 249 13 709 6 879",
+        "sha256": "5d7c9406fbcd16db9ba4a81c4c1f0911e6a477f102bb33adabd1c0184f9e4ead"
       },
       "DON636": {
         "published": "2026-12-18",
         "data_through": "2026-12-15",
         "cases": 13392,
-        "deaths": 6710
+        "deaths": 6710,
+        "sha256": "1ed70c0592c66a7069d389b07fc9a251d6d94a5a6e41da17542dcd0aa3f52409"
       }
     },
     "reliefweb_review": {
-      "status": "Both ReliefWeb reports HTTP 202 empty; fresh official search found no newer comparable counts; repost not independent.",
+      "status": "Both ReliefWeb reports returned HTTP 202 empty; fresh search no newer comparable report; repost not independent.",
       "retrieval_keys": [
         "ReliefWeb",
         "ReliefWeb31"
       ]
     },
     "research_history_review": {
-      "outcome": "WHO AFRO and WHO research page re-read; no licensed BVD vaccine or approved specific therapeutic. TUMAINI, EMA PDFs and CDC history byte-identical; WHO DON 636 trial status reviewed; no new verified research or history change.",
+      "outcome": "WHO AFRO body confirms no licensed BVD vaccine or approved specific therapeutic; WHO trial announcement and DON re-read; TUMAINI, EMA PDFs and CDC history identical; no new verified research/history change.",
       "retrieval_keys": [
         "WHOafro",
         "research",
@@ -146,19 +155,18 @@
       ]
     },
     "entry_requirement_review": {
-      "outcome": "CDC Dec 17 renewal page and signed PDF byte-identical to previous evidence; no new amendment found; separate asset checked_at unchanged.",
+      "outcome": "CDC December 17 page and signed renewal identical; signed text retains December 18, 2026 23:59 EST effective time and March 18, 2027 expiry; no legal change; independent asset unchanged.",
       "retrieval_keys": [
         "attestation",
         "renewal"
       ]
     },
     "actions_review": {
-      "run": 52179181873,
-      "job": 161352279843,
+      "run": 52237998480,
+      "job": 161540694658,
       "conclusion": "failure",
       "reason": "CDC/ECDC mismatch and US HTTP 403; validation and persistence succeeded",
-      "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/52179181873/job/161352279843",
-      "latest_pages_run": 52155219524,
+      "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/52237998480/job/161540694658",
       "steps": {
         "validation": "success",
         "counts_fetch": "success; comparison blocked",
@@ -173,14 +181,14 @@
       "counts_promotion_rejected": true,
       "unrelated_fields_exact": true,
       "markup_safe": true,
-      "fixture_counts_mismatch_exit_1": true,
-      "fixture_last_good_byte_identical": true,
       "python_unittest_24": true,
       "node_test_suites_5": true,
       "javascript_syntax": true,
-      "static_build": true
+      "static_build": true,
+      "fixture_counts_mismatch_exit_1": true,
+      "fixture_last_good_byte_identical": true
     },
-    "audit_path": "data/audits/2026-12-28T0047Z.json",
+    "audit_path": "data/audits/2026-12-28T0645Z.json",
     "advisories_summary": {
       "verified": [
         "US",
@@ -207,26 +215,6 @@
       "recovered": [
         "US"
       ]
-    },
-    "publication_readback": {
-      "commit": "d2985fda86422ba4eaf5cd6bc035f2349535cabd",
-      "revision": "98aeb1df3d9feac2",
-      "canonical_sha256": "744b9a8436a1454bbb2fa778b8d805cb2c93f87512de0984168eacc4f0dd82f4",
-      "pages_workflow": {
-        "id": 52197579326,
-        "conclusion": "success"
-      },
-      "checked_at": "2026-12-28T00:51:13.865Z",
-      "connector_all_exact": true,
-      "raw_main": "200 exact after retry",
-      "raw_bust": "200 exact after retry",
-      "raw_ref": "503 after retries",
-      "raw_commit": "503 after retries",
-      "maintenance_raw": "200 exact before receipt",
-      "site": "200, browser current revision; maintenance wording is ambiguous",
-      "pages": "200, browser current revision; deployment success",
-      "short_site": "404",
-      "outcome": "Canonical GitHub main and standard public raw (including version query) byte-identical. Alternate refs/heads and commit raw remain HTTP 503 after retrials. Both public browsers display the current revision and retained verified counts. Sites older loader mislabels maintenance failure as Bundled fallback; GitHub Pages displays accurate warning. Legacy short hostname remains 404."
     }
   },
   "last_successful_validation": {
@@ -257,5 +245,5 @@
     ]
   },
   "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "44ee0553d0c90565"
+  "revision": "3f46569ee9fbeb99"
 }
