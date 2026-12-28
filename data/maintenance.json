@@ -2,15 +2,15 @@
   "checked_at": "2026-12-28T16:44:42.098273+00:00",
   "status": "failed",
   "published_changed": false,
-  "advisory_status": "blocked",
-  "advisory_checked_at": "2026-12-28T16:44:43.172125+00:00",
+  "advisory_status": "passed",
+  "advisory_checked_at": "2026-12-28T18:44:48.511831+00:00",
   "cloud_audit": {
-    "checked_at": "2026-12-28T12:51:19.783753+00:00",
-    "status": "counts blocked; 8 advisory checks refreshed; N225 PDF retained pending; INSP index blocked",
-    "base_commit": "11ad8046724879f9494526331ddb18b667e31322",
-    "base_revision": "3f46569ee9fbeb99",
-    "revision": "9257262501b72c0d",
-    "previous_audit": "data/audits/2026-12-28T0645Z.json",
+    "checked_at": "2026-12-28T18:44:48.511831+00:00",
+    "status": "counts blocked; 8 advisory checks refreshed; CDC DRC agrees with N225 but ECDC mismatch; CDC global total anomaly",
+    "base_commit": "14a4710f6e34b987b55500865d2f6b2a98e97374",
+    "base_revision": "f26c352b0fbd4e98",
+    "revision": "e70b355482aae4e5",
+    "previous_audit": "data/audits/2026-12-28T1251Z.json",
     "counts": {
       "status": "blocked",
       "reason": "CDC/ECDC counts differ; retain published bundle for review",
@@ -23,11 +23,11 @@
       "CDC": {
         "name": "CDC",
         "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
-        "report_as_of": "2026-12-19",
-        "cases": 13637,
-        "deaths": 6843,
-        "evidence": "Democratic Republic of the Congo 13,637 confirmed cases 6,843 confirmed deaths",
-        "sha256": "8cb74180a727593b695ea6b4bb8567fadec30cb20f3ba1ec216794c839a19bb9"
+        "report_as_of": "2026-12-25",
+        "cases": 14001,
+        "deaths": 7066,
+        "evidence": "Democratic Republic of the Congo 14,001 confirmed cases 7,066 confirmed deaths",
+        "sha256": "3861560c858992e363958c187904c32ad1045bb61f828b99246d81b0326ca07c"
       },
       "ECDC": {
         "name": "ECDC",
@@ -37,7 +37,7 @@
         "cases": 13759,
         "deaths": 6917,
         "evidence": "As of 22 December 2026, the Democratic Republic of the Congo (DRC), where community transmission is ongoing, has reported a total of 13 759 confirmed cases, including 6 917 related deaths (from data up until 21 December)",
-        "sha256": "fe111df0528cc80844a2182bb1250b8361560430e25b3ae14a3f5a2a7f0a69a5"
+        "sha256": "4fee9da71da9917605ca0e1f71583ef2dd8b7617bd0c02e66bb181c0b4d21248"
       },
       "ECDC_update_schedule": {
         "page_updated": "2026-12-23",
@@ -47,7 +47,16 @@
       "CDC_chart_review": {
         "status": "configured direct URL returned meta redirect; no new counts verified",
         "retrieval_key": "CDCchart"
-      }
+      },
+      "CDC_page_updated": "2026-12-28",
+      "CDC_global_total_anomaly": {
+        "reported_confirmed_cases": 14032,
+        "reported_confirmed_deaths": 7040,
+        "DRC_confirmed_deaths": 7066,
+        "sum_country_confirmed_deaths": 7070,
+        "conclusion": "Global death total is below DRC alone; not used for DRC comparison or publication."
+      },
+      "CDC_INSP_comparison": "Both report 14,001 confirmed cases and 7,066 confirmed deaths, DRC data December 25. ECDC remains different."
     },
     "drc_review": {
       "report": 225,
@@ -61,7 +70,7 @@
       "INSP_recoveries": 3945,
       "INSP_new_recoveries": 8,
       "INSP_frontline_affected": 297,
-      "published_status": "pending; CDC/ECDC mismatch; N225 PDF and restored INSP registry freshly verified",
+      "published_status": "pending; N225 agrees with CDC DRC row; ECDC still different",
       "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf",
       "evidence": "Depuis le début de l’épidémie, 14 001 cas confirmés, dont 7 066 décès; table 1 total 55 new cases, 14 001 confirmed cases, 7 066 confirmed deaths. Official PDF pages 1–2 read.",
       "sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b",
@@ -103,7 +112,7 @@
         "INSPpostwww",
         "INSPregistrywww"
       ],
-      "registry_note": "INSP media/posts APIs, home, dashboard, listing and N225 post recovered HTTP 200. Media/posts latest N225 posted December 27; PDF report data December 25, published December 26. N226+ not identified in retrieved indexes. Ministry dashboard remains N224 December 24. N224 secondary fields conflict unresolved.",
+      "registry_note": "INSP registry/media/posts and N225 PDF freshly retrieved; latest media/post N225 posted December 27; PDF data December 25, report published December 26. No N226+ identified in indexes. Ministry dashboard/registry remains N224 December 24; secondary fields discrepancy remains.",
       "prior_verified_registry_evidence": {
         "path": "data/audits/2026-12-28T0047Z.json",
         "latest_media": {
@@ -117,7 +126,7 @@
           "url": "https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/"
         }
       },
-      "registry_recovery": true,
+      "registry_recovery": false,
       "latest_media": {
         "title": "SitRep_N225_25-12-2026_VF 2",
         "date": "2026-12-27T07:57:39",
@@ -155,14 +164,15 @@
       ]
     },
     "research_history_review": {
-      "outcome": "WHO AFRO body confirms no licensed BVD vaccine or approved specific therapeutic; WHO trial announcement and DON re-read; TUMAINI, EMA PDFs and CDC history identical; no new verified research/history change.",
+      "outcome": "WHO AFRO and situation body re-read: no licensed BVD vaccine or approved specific therapeutic; WHO trial announcement and DON reviewed; TUMAINI, EMA PDFs and CDC history identical; no verified change.",
       "retrieval_keys": [
         "WHOafro",
         "research",
         "TUMAINI",
         "EMA",
         "history",
-        "DON"
+        "DON",
+        "WHOsituation"
       ]
     },
     "entry_requirement_review": {
@@ -173,11 +183,11 @@
       ]
     },
     "actions_review": {
-      "run": 52237998480,
-      "job": 161540694658,
+      "run": 52339792182,
+      "job": 161879893912,
       "conclusion": "failure",
-      "reason": "CDC/ECDC mismatch and US HTTP 403; validation and persistence succeeded",
-      "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/52237998480/job/161540694658",
+      "reason": "CDC/ECDC mismatch and US HTTP 403; validation and persistence succeeded; US independently recovered in this audit",
+      "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/52339792182/job/161879893912",
       "steps": {
         "validation": "success",
         "counts_fetch": "success; comparison blocked",
@@ -185,7 +195,7 @@
         "persist": "success",
         "surface_blocked": "failure"
       },
-      "latest_check": "Latest Actions list at current main: last scheduled run 52237998480 (06:16 UTC) failed; no newer scheduled run visible as of this audit; latest Pages 52242111240 success."
+      "latest_check": "Latest scheduled Action failed; previous Pages 52298830591 succeeded"
     },
     "population_review": "Unimplemented: no verified comparable versioned dataset and definition.",
     "validation": {
@@ -200,7 +210,10 @@
       "fixture_counts_mismatch_exit_1": true,
       "fixture_last_good_byte_identical": true
     },
-    "audit_path": "data/audits/2026-12-28T1251Z.json",
+    "publication_readback": {
+      "status": "pending post-write readback"
+    },
+    "audit_path": "data/audits/2026-12-28T1844Z.json",
     "advisories_summary": {
       "verified": [
         "US",
@@ -224,237 +237,9 @@
       ],
       "blocked": {},
       "material_changes": [],
-      "recovered": []
-    },
-    "publication_readback": {
-      "commit": "dbba614a42fb88f12de63b8fcba2a0437a920d8d",
-      "revision": "9257262501b72c0d",
-      "canonical_sha256": "30f944f0efe98b5e7f36c314358cc75aaa0e88293e1c28f46d6b0870d3c9f7f3",
-      "checked_at": "2026-12-28T12:53:22.587921+00:00",
-      "connector_all_exact": true,
-      "pages_workflow": {
-        "id": 52298830591,
-        "conclusion": "success"
-      },
-      "public_reads": {
-        "raw_main": {
-          "requested_url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json",
-          "attempts": [
-            {
-              "http": "503",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json",
-              "bytes": 470,
-              "sha256": "39049b3c3faf59aa9eb0f26fbd2df5c52302c2f55173932b8d5ebe725fc750b0",
-              "exact": false,
-              "error": ""
-            },
-            {
-              "http": "200",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json",
-              "bytes": 30336,
-              "sha256": "30f944f0efe98b5e7f36c314358cc75aaa0e88293e1c28f46d6b0870d3c9f7f3",
-              "exact": true,
-              "error": ""
-            }
-          ]
-        },
-        "raw_bust": {
-          "requested_url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?check=dbba614a42fb88f12de63b8fcba2a0437a920d8d",
-          "attempts": [
-            {
-              "http": "503",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?check=dbba614a42fb88f12de63b8fcba2a0437a920d8d",
-              "bytes": 470,
-              "sha256": "f535cbaaa528be42d6f93b807383a7a4d53cceb17fa27acad23cec0d121956ee",
-              "exact": false,
-              "error": ""
-            },
-            {
-              "http": "200",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?check=dbba614a42fb88f12de63b8fcba2a0437a920d8d",
-              "bytes": 30336,
-              "sha256": "30f944f0efe98b5e7f36c314358cc75aaa0e88293e1c28f46d6b0870d3c9f7f3",
-              "exact": true,
-              "error": ""
-            }
-          ]
-        },
-        "raw_ref": {
-          "requested_url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/refs/heads/main/data/published.json",
-          "attempts": [
-            {
-              "http": "200",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/refs/heads/main/data/published.json",
-              "bytes": 30336,
-              "sha256": "30f944f0efe98b5e7f36c314358cc75aaa0e88293e1c28f46d6b0870d3c9f7f3",
-              "exact": true,
-              "error": ""
-            }
-          ]
-        },
-        "raw_commit": {
-          "requested_url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/dbba614a42fb88f12de63b8fcba2a0437a920d8d/data/published.json",
-          "attempts": [
-            {
-              "http": "503",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/dbba614a42fb88f12de63b8fcba2a0437a920d8d/data/published.json",
-              "bytes": 470,
-              "sha256": "ca68fc3c50680950ffc48effedfaab8a9f23c16e51fb1a241cc96d2a60e9a2d8",
-              "exact": false,
-              "error": ""
-            },
-            {
-              "http": "200",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/dbba614a42fb88f12de63b8fcba2a0437a920d8d/data/published.json",
-              "bytes": 30336,
-              "sha256": "30f944f0efe98b5e7f36c314358cc75aaa0e88293e1c28f46d6b0870d3c9f7f3",
-              "exact": true,
-              "error": ""
-            }
-          ]
-        },
-        "maintenance_raw": {
-          "requested_url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/maintenance.json?check=dbba614a42fb88f12de63b8fcba2a0437a920d8d",
-          "attempts": [
-            {
-              "http": "503",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/maintenance.json?check=dbba614a42fb88f12de63b8fcba2a0437a920d8d",
-              "bytes": 470,
-              "sha256": "2f1d95802ed670faf12c313e1ecb7eeb60ddecde8fcfee3188534458c17e7347",
-              "exact": false,
-              "error": ""
-            },
-            {
-              "http": "200",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/maintenance.json?check=dbba614a42fb88f12de63b8fcba2a0437a920d8d",
-              "bytes": 10224,
-              "sha256": "a21a53e3abea355c04c062198720d5e39b5a4c3c1fed16412550c9f7d58627b9",
-              "exact": true,
-              "error": ""
-            }
-          ]
-        },
-        "site": {
-          "requested_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
-          "attempts": [
-            {
-              "http": "200",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
-              "bytes": 4945,
-              "sha256": "6cf99c700a9e4317880c2c848db5a2c565f1251b893efb501eae1794d8c7661d",
-              "exact": null,
-              "error": "",
-              "loader": true,
-              "csp_raw": true
-            }
-          ]
-        },
-        "pages": {
-          "requested_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/",
-          "attempts": [
-            {
-              "http": "200",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/",
-              "bytes": 3831,
-              "sha256": "aed49bed41807d5ba3e76796da3a86dc3df12bbfe720582382f597a0f45df1fa",
-              "exact": null,
-              "error": "",
-              "loader": true,
-              "csp_raw": true
-            }
-          ]
-        },
-        "site_loader": {
-          "requested_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js",
-          "attempts": [
-            {
-              "http": "200",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js",
-              "bytes": 9277,
-              "sha256": "a9b5fdbbfa9dd23f9a8ae2d7af73463b4e0876d196f107d2c81387b4ca6da3f9",
-              "exact": null,
-              "error": "",
-              "canonical_raw": true
-            }
-          ]
-        },
-        "pages_loader": {
-          "requested_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js",
-          "attempts": [
-            {
-              "http": "200",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js",
-              "bytes": 10163,
-              "sha256": "9e6013f4efb7c65490a0a1dc33f1a48d42f85eceeadc55b0017580bbae3fe9f0",
-              "exact": null,
-              "error": "",
-              "canonical_raw": true
-            }
-          ]
-        },
-        "site_short": {
-          "requested_url": "https://watch.nayihoney.chatgpt.site/",
-          "attempts": [
-            {
-              "http": "404",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://watch.nayihoney.chatgpt.site/",
-              "bytes": 6604,
-              "sha256": "54c1854ccf197f49a3ccfdbc4521d8ec17bbf8ee5ff034ff7c083e7df30b3272",
-              "exact": null,
-              "error": ""
-            },
-            {
-              "http": "404",
-              "tls": "0",
-              "exit": 0,
-              "url": "https://watch.nayihoney.chatgpt.site/",
-              "bytes": 6604,
-              "sha256": "afbd2b462d584f370d698afd0f2595d399589ca0debf8fce88429f2cb4140407",
-              "exact": null,
-              "error": ""
-            }
-          ]
-        }
-      },
-      "browser": {
-        "site": {
-          "initial": "Bundled fallback 50c5d800",
-          "after_reload": "Data verified, version 92572625; 13,392 cases and 6,710 deaths; warning text Bundled fallback conflicts with current version badge; specific failed-maintenance notice not observed."
-        },
-        "pages": {
-          "after_load": "Data verified, version 92572625; 13,392 cases and 6,710 deaths; failed-maintenance and stale warnings visible."
-        },
-        "environment": "Cloud Chrome; direct iPhone Safari not verified"
-      },
-      "outcome": "All four public canonical raw paths and maintenance raw returned byte-identical after retry; initial 503 on main, bust, commit and maintenance. Both public entrances and data-client loaders HTTP 200 TLS validated, same canonical URL and CSP permission. GitHub Pages correctly warned of failed data verification. Sites initially fallback; reload recovered canonical revision but retained misleading fallback warning. Legacy short URL still 404."
+      "recovered": [
+        "US"
+      ]
     }
   },
   "last_successful_validation": {
@@ -485,5 +270,5 @@
     ]
   },
   "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "f26c352b0fbd4e98"
+  "revision": "e70b355482aae4e5"
 }
