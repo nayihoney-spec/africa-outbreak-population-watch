@@ -3,14 +3,14 @@
   "status": "failed",
   "published_changed": false,
   "advisory_status": "passed",
-  "advisory_checked_at": "2026-12-28T06:45:33.499909+00:00",
+  "advisory_checked_at": "2026-12-28T12:51:19.783753+00:00",
   "cloud_audit": {
-    "checked_at": "2026-12-28T06:45:33.499909+00:00",
+    "checked_at": "2026-12-28T12:51:19.783753+00:00",
     "status": "counts blocked; 8 advisory checks refreshed; N225 PDF retained pending; INSP index blocked",
-    "base_commit": "2c06ae6b7da93ab1b646166ce66755d2e9ce5617",
-    "base_revision": "44ee0553d0c90565",
-    "revision": "3f46569ee9fbeb99",
-    "previous_audit": "data/audits/2026-12-28T0047Z.json",
+    "base_commit": "11ad8046724879f9494526331ddb18b667e31322",
+    "base_revision": "3f46569ee9fbeb99",
+    "revision": "9257262501b72c0d",
+    "previous_audit": "data/audits/2026-12-28T0645Z.json",
     "counts": {
       "status": "blocked",
       "reason": "CDC/ECDC counts differ; retain published bundle for review",
@@ -37,7 +37,7 @@
         "cases": 13759,
         "deaths": 6917,
         "evidence": "As of 22 December 2026, the Democratic Republic of the Congo (DRC), where community transmission is ongoing, has reported a total of 13 759 confirmed cases, including 6 917 related deaths (from data up until 21 December)",
-        "sha256": "605698630a5f373e4e1eaed5b65be6f6705de76c4d6532b947944159de5e6260"
+        "sha256": "fe111df0528cc80844a2182bb1250b8361560430e25b3ae14a3f5a2a7f0a69a5"
       },
       "ECDC_update_schedule": {
         "page_updated": "2026-12-23",
@@ -61,7 +61,7 @@
       "INSP_recoveries": 3945,
       "INSP_new_recoveries": 8,
       "INSP_frontline_affected": 297,
-      "published_status": "pending; CDC/ECDC mismatch; N225 PDF freshly verified; INSP newest-report index unavailable during this check",
+      "published_status": "pending; CDC/ECDC mismatch; N225 PDF and restored INSP registry freshly verified",
       "source_url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf",
       "evidence": "Depuis le début de l’épidémie, 14 001 cas confirmés, dont 7 066 décès; table 1 total 55 new cases, 14 001 confirmed cases, 7 066 confirmed deaths. Official PDF pages 1–2 read.",
       "sha256": "8a4445e18f4b135dafbad684377dadfa849fdec448a36c74c4227287dcf5715b",
@@ -103,7 +103,7 @@
         "INSPpostwww",
         "INSPregistrywww"
       ],
-      "registry_note": "INSP media/posts APIs, home, dashboard, listing and N225 article timed out twice; prior registry observation retained separately. N225 PDF directly retrieved, identical to prior evidence; ministry dashboard and latest registry document still December 24 N224. Ministry overview page date is December 28 but document listing still N224. No N226+ report positively identified; cannot verify absence of newer INSP report.",
+      "registry_note": "INSP media/posts APIs, home, dashboard, listing and N225 post recovered HTTP 200. Media/posts latest N225 posted December 27; PDF report data December 25, published December 26. N226+ not identified in retrieved indexes. Ministry dashboard remains N224 December 24. N224 secondary fields conflict unresolved.",
       "prior_verified_registry_evidence": {
         "path": "data/audits/2026-12-28T0047Z.json",
         "latest_media": {
@@ -116,6 +116,17 @@
           "date": "2026-12-27T07:58:58",
           "url": "https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/"
         }
+      },
+      "registry_recovery": true,
+      "latest_media": {
+        "title": "SitRep_N225_25-12-2026_VF 2",
+        "date": "2026-12-27T07:57:39",
+        "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf"
+      },
+      "latest_post": {
+        "title": "SitRep N°225/MVE-BDBV/25/12/2026",
+        "date": "2026-12-27T07:58:58",
+        "url": "https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/"
       }
     },
     "who_review": {
@@ -126,14 +137,14 @@
         "deaths": 6879,
         "scope": "DRC row only; table date is not DRC data date.",
         "evidence": "Data as of 20 December 2026 Democratic Republic of the Congo* 249 13 709 6 879",
-        "sha256": "5d7c9406fbcd16db9ba4a81c4c1f0911e6a477f102bb33adabd1c0184f9e4ead"
+        "sha256": "9f79e214114c669d7337cecb7148e9a31a974fa96cf7f5e168012cbe925c52bd"
       },
       "DON636": {
         "published": "2026-12-18",
         "data_through": "2026-12-15",
         "cases": 13392,
         "deaths": 6710,
-        "sha256": "1ed70c0592c66a7069d389b07fc9a251d6d94a5a6e41da17542dcd0aa3f52409"
+        "sha256": "c50753e8e08c191cf26abc6bc15b1f7d092eae8d65776f828614a2560a70442d"
       }
     },
     "reliefweb_review": {
@@ -173,7 +184,8 @@
         "advisory_fetch": "success; US blocked",
         "persist": "success",
         "surface_blocked": "failure"
-      }
+      },
+      "latest_check": "Latest Actions list at current main: last scheduled run 52237998480 (06:16 UTC) failed; no newer scheduled run visible as of this audit; latest Pages 52242111240 success."
     },
     "population_review": "Unimplemented: no verified comparable versioned dataset and definition.",
     "validation": {
@@ -188,7 +200,7 @@
       "fixture_counts_mismatch_exit_1": true,
       "fixture_last_good_byte_identical": true
     },
-    "audit_path": "data/audits/2026-12-28T0645Z.json",
+    "audit_path": "data/audits/2026-12-28T1251Z.json",
     "advisories_summary": {
       "verified": [
         "US",
@@ -212,29 +224,7 @@
       ],
       "blocked": {},
       "material_changes": [],
-      "recovered": [
-        "US"
-      ]
-    },
-    "publication_readback": {
-      "commit": "5fc9a36fe52600bb2b2c0684e15dbf2a7e49f0fb",
-      "revision": "3f46569ee9fbeb99",
-      "canonical_sha256": "54a6b094625f37ec0438b0668910dc18dbcc257833ba499a4c29e1f01efe4a38",
-      "pages_workflow": {
-        "id": 52242111240,
-        "conclusion": "success"
-      },
-      "checked_at": "2026-12-28T06:47:35.121Z",
-      "connector_all_exact": true,
-      "raw_main": "200 exact after 503 retry",
-      "raw_bust": "200 exact after 503 retry",
-      "raw_ref": "200 exact",
-      "raw_commit": "200 exact",
-      "maintenance_raw": "200 exact before receipt",
-      "site": "200, browser current revision and stale warning; specific maintenance warning not observed",
-      "pages": "200, browser current revision and stale warning; specific maintenance warning not observed; deployment success",
-      "short_site": "404",
-      "outcome": "GitHub connector and four public raw paths exact; standard main and cache-busted initially 503, recovered after retry, ref and commit paths recovered. Both public browser entrances loaded current canonical revision and retained verified counts, with stale warning. The specific failed-maintenance warning was not observed on either browser (the maintenance raw endpoint returned exact failed-status JSON); cannot confirm the browser health-request path. Legacy short hostname still 404."
+      "recovered": []
     }
   },
   "last_successful_validation": {
@@ -265,5 +255,5 @@
     ]
   },
   "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "3f46569ee9fbeb99"
+  "revision": "9257262501b72c0d"
 }
