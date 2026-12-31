@@ -5,34 +5,34 @@
   "advisory_status": "blocked",
   "advisory_checked_at": "2026-12-31T14:26:20.182569+00:00",
   "cloud_audit": {
-    "checked_at": "2026-12-31T12:49:00+00:00",
-    "status": "Counts blocked; new Ministry N229 dashboard; nine existing alerts reverified; France and Korea regional official classifications manually verified; five authorities pending",
-    "revision": "394ebfa6913b8e38",
-    "previous_audit": "data/audits/2026-12-31T0647Z.json",
+    "checked_at": "2026-12-31T18:49:00+00:00",
+    "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; WHO updated Ervebo research guidance reviewed; no new approval; previous published counts retained",
+    "revision": "6b05e79ae7c23da6",
+    "previous_audit": "data/audits/2026-12-31T1249Z.json",
     "counts": {
       "status": "blocked",
-      "reason": "CDC/ECDC counts differ; WHO data older; new Ministry N229 dashboard not matched by current CDC/ECDC and notes geographic reconciliation difference; prior Ministry/INSP N227 and IMC discrepancies remain. Retain last-good counts.",
+      "reason": "CDC/ECDC DRC data mismatch; WHO and national report dates differ; N229 geographic reconciliation and N227 source discrepancies persist. Retain last-good counts.",
       "cases": 13392,
       "deaths": 6710,
       "as_of": "2026-12-15",
       "verification_checked_at": "2026-12-18T18:54:04.533187+00:00"
     },
-    "audit_path": "data/audits/2026-12-31T1249Z.json",
+    "audit_path": "data/audits/2026-12-31T1849Z.json",
     "advisories": {
-      "checked_at": "2026-12-31T12:49:00+00:00",
-      "audit_path": "data/audits/2026-12-31T1249Z.json",
+      "checked_at": "2026-12-31T18:49:00+00:00",
+      "audit_path": "data/audits/2026-12-31T1849Z.json",
       "verified": [
         "US",
         "GB",
         "AU",
         "CA",
+        "FR",
         "CN",
+        "HK",
         "TW",
         "JP",
-        "SG",
-        "HK",
-        "FR",
-        "KR"
+        "KR",
+        "SG"
       ],
       "pending": [
         "ES",
@@ -42,42 +42,13 @@
         "MY"
       ],
       "blocked": {
-        "ES": "Registry and destination fetch blocked; indexed official text insufficient for full classification.",
+        "ES": "Configured registry and destination body unavailable; official indexed current Dec31 text was read, but full direct classification not verified; no explicit grade.",
         "PT": "Configured registry retrieval failed; no verified destination classification.",
         "MO": "Official registry provides dated links/reminders; newest target notice inaccessible, no explicit alert grade."
       },
-      "material_changes": [
-        {
-          "code": "FR",
-          "previous": "pending",
-          "new": "Official red/orange regional classifications",
-          "classification_updated_at": "2026-03-12",
-          "security_page_updated_at": "2026-09-15",
-          "evidence_refs": [
-            "turn957169593view0",
-            "turn896021631view0"
-          ],
-          "note": "Manual classification from explicit official labels; no numeric mapping; preserve regional scope."
-        },
-        {
-          "code": "KR",
-          "previous": "pending",
-          "new": "Official Level 4, Level 3, special regional alert",
-          "level4_notice_date": "2026-12-23",
-          "level4_expiry": "2027-07-31",
-          "evidence_refs": [
-            "turn957169593view1",
-            "turn855408232view3",
-            "turn587173934view0",
-            "turn611257416view0"
-          ],
-          "note": "Explicit official classifications; no national level inferred or composite date invented."
-        }
-      ],
+      "material_changes": [],
       "recovered": [
-        "US official body reverified after Actions HTTP 403",
-        "NICD direct body retrieved",
-        "Ministry N229 dashboard retrieved"
+        "US official body verified after automated adapter HTTP 403, recurring known issue"
       ]
     },
     "drc_review": {
@@ -88,115 +59,38 @@
       "published_status": "pending",
       "zone_detail_difference": 3
     },
-    "publication_readback": {
-      "checked_at": "2026-12-31T12:53:10+00:00",
-      "commit": "f7ad8f11d6320833424faf94fe23be16305f15c8",
-      "revision": "394ebfa6913b8e38",
-      "canonical_git_blob_sha": "e964fc28c2582d3e84946cb41910b0b16ad11569",
-      "canonical_sha256": "99af52d277c31724350d5144774d28fe3c2a6c1d5c8f00fdc805df047b1e5513",
-      "connector_all_exact": true,
-      "connector_main_exact": true,
-      "public_raw_connector_exact": true,
-      "raw_browser_main": {
-        "revision": "394ebfa6913b8e38",
-        "raw_length_utf16": 36721,
-        "raw_fnv1a32": "f09d71b6",
-        "semantic_length_utf16": 29152,
-        "semantic_fnv1a32": "9c98babe",
-        "matches_expected_digest_length_revision": true,
-        "https_browser_rendered": true,
-        "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?v=f7ad8f11d6320833424faf94fe23be16305f15c8-1253",
-        "http_status_and_tls_details": "not independently exposed"
+    "research_review": {
+      "landing_page_date": "2026-12-29",
+      "pdf_title_date": "2026-12-24",
+      "sage_review_date": "2026-12-15",
+      "programmatic_BVD_use": "Insufficient evidence; BVD use only in research protocols",
+      "frontline_workers": "Preventive EVD vaccination in overlapping priority/BVD affected areas should generate evidence within research protocol; if infeasible due to logistics/security, preventive EVD vaccination with robust records and communication of unknown BVD efficacy",
+      "trial_enrollment": {
+        "as_of": "2026-12-16",
+        "participants": "more than 600",
+        "efficacy": "not established"
       },
-      "raw_browser_pinned": {
-        "revision": "394ebfa6913b8e38",
-        "raw_length_utf16": 36721,
-        "raw_fnv1a32": "f09d71b6",
-        "semantic_length_utf16": 29152,
-        "semantic_fnv1a32": "9c98babe",
-        "matches_expected_digest_length_revision": true,
-        "https_browser_rendered": true,
-        "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/f7ad8f11d6320833424faf94fe23be16305f15c8/data/published.json"
-      },
-      "pages_bundle_browser": {
-        "revision": "394ebfa6913b8e38",
-        "raw_length_utf16": 36721,
-        "raw_fnv1a32": "f09d71b6",
-        "semantic_length_utf16": 29152,
-        "semantic_fnv1a32": "9c98babe",
-        "matches_expected_digest_length_revision": true,
-        "https_browser_rendered": true,
-        "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/data/published.json?v=f7ad8f11d6320833424faf94fe23be16305f15c8-1252"
-      },
-      "pages_workflow": {
-        "run": 52967739528,
-        "conclusion": "success",
-        "head_sha": "f7ad8f11d6320833424faf94fe23be16305f15c8"
-      },
-      "public_entrances": {
-        "Sites": {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
-          "https_browser_rendered": true,
-          "http_status": "not exposed",
-          "tls_certificate_details": "not independently exposed",
-          "rendered_revision": "394ebfa6913b8e38",
-          "expected_revision": "394ebfa6913b8e38",
-          "rendered_cases": 13392,
-          "rendered_deaths": 6710,
-          "loader_script": "assets/data-client.js",
-          "meta_csp_connect_src_allows_raw": true,
-          "health_notice": "New canonical revision rendered; expected last-good confirmed counts and pending warning. Sites maintenance/status Bundled fallback label persists; direct Safari TLS unresolved.",
-          "direct_loader_read": "Web retrieval unavailable; Chrome net::ERR_BLOCKED_BY_CLIENT",
-          "regional_advisory_display": "France verified red/orange regional labels, March 12 classification date; Korea verified regional travel ban, departure recommendation and special advisory, no composite official date; Hong Kong Red OTA May 21. All rendered."
+      "sources": [
+        {
+          "url": "https://www.who.int/westernpacific/publications/i/item/B10003",
+          "status": "body_read",
+          "reference": "turn569722049view0",
+          "evidence": "WHO publication page dated December 29; SAGE review December 15. Evidence still insufficient for programmatic Ervebo use against Bundibugyo; urges accelerated trials and clarifies preventive vaccination of HCW/FLW.",
+          "checked_at": "2026-12-31T18:49:00+00:00",
+          "sha256": "2a9bfa4a949debcf24fda703afac22a05f05163ed2ba2541c79c4db842341af3",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         },
-        "GitHub_Pages": {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/",
-          "https_browser_rendered": true,
-          "http_status": "not exposed",
-          "tls_certificate_details": "not independently exposed",
-          "rendered_revision": "394ebfa6913b8e38",
-          "expected_revision": "394ebfa6913b8e38",
-          "rendered_cases": 13392,
-          "rendered_deaths": 6710,
-          "loader_script": "assets/data-client.js",
-          "meta_csp_connect_src_allows_raw": true,
-          "health_notice": "New canonical revision rendered; expected last-good confirmed counts and pending warning. Prior counts failed comparison and stale notice displayed.",
-          "direct_loader_read": "Web retrieval unavailable; Chrome net::ERR_BLOCKED_BY_CLIENT",
-          "regional_advisory_display": "France verified red/orange regional labels, March 12 classification date; Korea verified regional travel ban, departure recommendation and special advisory, no composite official date; Hong Kong Red OTA May 21. All rendered."
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/immunization/ebola/sage-recs_ervebo_bvd_20dec2026_24dec2026.pdf",
+          "status": "official_pdf_body_read",
+          "reference": "turn113445991view1",
+          "additional_reference": "turn569722049view1",
+          "evidence": "PDF title page dated December 24, landing page December 29. Reaffirms research-only BVD use, accelerates TUMAINI RCT; preventive EVD vaccination of HCW/FLW in priority areas overlapping BVD areas should be under robust research protocol; if infeasible, EVD preventive vaccination may proceed with systematic records and clear communication that BVD efficacy is unknown. TUMAINI >600 enrolled as of Dec16; not an efficacy result or approval.",
+          "checked_at": "2026-12-31T18:49:00+00:00",
+          "sha256": "43e703cb7974fbd0a8d614f5af429ce06f7a8317e1ca05a782a73f1e0a085a1c",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
-      },
-      "representative_loader_direct_read": "Both direct asset opens failed via web (turn132714167view0, turn132714167view1) and Chrome net::ERR_BLOCKED_BY_CLIENT. Do not infer server failures. Both DOMs reference loader and allow raw via CSP; repository loader SHA matches HEAD; static build/test passed.",
-      "direct_safari": "Prior owner-reported TLS failure on original Sites entrance not retested on device; owner previously confirmed GitHub Pages works on same iPhone. Both HTTPS homepages rendered in cloud Chrome, independent TLS certificate details unavailable.",
-      "status": "Publication confirmed: connector GitHub main and commit, public raw connector, Chrome main and pinned raw and deployed Pages data file match exact canonical revision and length/digests. Both entrances render new revision and FR/KR regional alerts. Initial cache delay recovered. Direct loader access and direct iPhone TLS remain unverified.",
-      "validation": {
-        "python_tests": 24,
-        "node_suites": 5,
-        "js_syntax": true,
-        "static_build": true,
-        "static_canonical_exact": true,
-        "cdc_ecdc_fixture_rejected": true,
-        "last_good_byte_exact": true,
-        "repo_source_hash_verification": 33,
-        "official_DRC_excerpt_parser_reproduced": true
-      },
-      "latest_actions": "Collector 52913826830 failed counts mismatch and US 403; no newer scheduled result at final check. Pages 52967739528 succeeded.",
-      "propagation_observation": {
-        "initial_browser_main_raw": {
-          "revision": "e4396112aa98e4af",
-          "raw_length_utf16": 31828,
-          "raw_fnv1a32": "d861414a",
-          "semantic_length_utf16": 25023,
-          "semantic_fnv1a32": "3d2ca536",
-          "matches_expected_digest_length_revision": false,
-          "matches_prior_verified_bundle": true,
-          "https_browser_rendered": true,
-          "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?v=f7ad8f11d6320833424faf94fe23be16305f15c8-1252",
-          "http_status_and_tls_details": "not exposed; old complete bundle still observed after cache-busted attempts"
-        },
-        "initial_public_rendered_revision": "e4396112aa98e4af",
-        "recovered_at": "2026-12-31T12:53:10+00:00",
-        "note": "Old cache persisted through cache-busted retries after successful Pages deployment. Final retry returned exact new raw main and both home and advisory pages rendered new revision. No site republish required."
-      }
+      ]
     }
   },
   "last_successful_validation": {
@@ -227,5 +121,5 @@
     ]
   },
   "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "50e16df5fcb7a8f6"
+  "revision": "6b05e79ae7c23da6"
 }
