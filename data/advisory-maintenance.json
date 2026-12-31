@@ -446,8 +446,8 @@
     }
   },
   "cloud_current_review": {
-    "checked_at": "2026-12-31T06:47:22+00:00",
-    "audit_path": "data/audits/2026-12-31T0647Z.json",
+    "checked_at": "2026-12-31T12:49:00+00:00",
+    "audit_path": "data/audits/2026-12-31T1249Z.json",
     "verified": [
       "US",
       "GB",
@@ -457,39 +457,54 @@
       "TW",
       "JP",
       "SG",
-      "HK"
+      "HK",
+      "FR",
+      "KR"
     ],
     "pending": [
-      "FR",
       "ES",
       "PT",
       "MO",
-      "KR",
       "TH",
       "MY"
     ],
     "blocked": {
-      "ES": "Configured registry and destination fetch failed. Prior indexed official text retained in prior audit; no verified grade this run.",
+      "ES": "Registry and destination fetch blocked; indexed official text insufficient for full classification.",
       "PT": "Configured registry retrieval failed; no verified destination classification.",
-      "MO": "Registry lists November 26 notice; target notice unavailable. No verified classification."
+      "MO": "Official registry provides dated links/reminders; newest target notice inaccessible, no explicit alert grade."
     },
     "material_changes": [
       {
-        "code": "HK",
+        "code": "FR",
         "previous": "pending",
-        "new": "Red Outbound Travel Alert",
-        "issue_date": "2026-05-21",
+        "new": "Official red/orange regional classifications",
+        "classification_updated_at": "2026-03-12",
+        "security_page_updated_at": "2026-09-15",
         "evidence_refs": [
-          "turn902983738view6",
-          "turn737493140view1"
+          "turn957169593view0",
+          "turn896021631view0"
         ],
-        "note": "Current official destination page red icon verified visually and matches dated official issuance."
+        "note": "Manual classification from explicit official labels; no numeric mapping; preserve regional scope."
+      },
+      {
+        "code": "KR",
+        "previous": "pending",
+        "new": "Official Level 4, Level 3, special regional alert",
+        "level4_notice_date": "2026-12-23",
+        "level4_expiry": "2027-07-31",
+        "evidence_refs": [
+          "turn957169593view1",
+          "turn855408232view3",
+          "turn587173934view0",
+          "turn611257416view0"
+        ],
+        "note": "Explicit official classifications; no national level inferred or composite date invented."
       }
     ],
     "recovered": [
-      "US destination body verified after Actions HTTP 403",
-      "CA direct destination body recovered",
-      "DRC Ministry official dashboard, registry and PDF directly recovered"
+      "US official body reverified after Actions HTTP 403",
+      "NICD direct body retrieved",
+      "Ministry N229 dashboard retrieved"
     ],
     "evidence": {
       "US": {
@@ -504,12 +519,12 @@
         },
         "retrieval": {
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
-          "checked_at": "2026-12-31T06:47:22+00:00",
+          "checked_at": "2026-12-31T12:49:00+00:00",
           "status": "body_read",
-          "reference": "turn902798816view0",
-          "evidence": "DRC Level 4 - Do not travel; advisory issued July 15 2026; separate guidance issued September 17; alternate official destination page explicitly labels Last Updated September 17 2026.",
-          "additional_reference": "turn349987800view3",
-          "sha256": "1c2b0a35f23bab5335df06487f5c584794b741055d0128990bee890219d3bf13",
+          "reference": "turn611257416view2",
+          "evidence": "DRC Level 4 - Do not travel; advisory issued July 15 2026; page Last Updated September 17 2026, and separate travel guidance issued September 17.",
+          "additional_reference": "turn855408232view0",
+          "sha256": "620357923e270c514c834b7db22ab1c18d4d157047262d1e335cbecb435e01e0",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
       },
@@ -525,10 +540,11 @@
         },
         "retrieval": {
           "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
-          "checked_at": "2026-12-31T06:47:22+00:00",
+          "checked_at": "2026-12-31T12:49:00+00:00",
           "status": "body_read",
-          "reference": "turn902798816view1",
+          "reference": "turn173256788view1",
           "evidence": "FCDO regional advice against all travel and all but essential travel; updated 8 October 2026.",
+          "additional_reference": "turn611257416view3",
           "sha256": "d2262b19b78e99d8a20494712fe86827d83c69d38ab38792b8ac87c11d4d6f10",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -545,10 +561,11 @@
         },
         "retrieval": {
           "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-          "checked_at": "2026-12-31T06:47:22+00:00",
+          "checked_at": "2026-12-31T12:49:00+00:00",
           "status": "body_read",
-          "reference": "turn902798816view2",
+          "reference": "turn173256788view2",
           "evidence": "DRC overall advice: Do not travel; updated 5 December 2026.",
+          "additional_reference": "turn611257416view4",
           "sha256": "747e2ffe2a5bfa9c43e4056ea825184c35b8118511c912b35142b3220b00b0eb",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -565,11 +582,37 @@
         },
         "retrieval": {
           "url": "https://travel.gc.ca/destinations/congo-kinshasa",
-          "checked_at": "2026-12-31T06:47:22+00:00",
+          "checked_at": "2026-12-31T12:49:00+00:00",
           "status": "body_read",
-          "reference": "turn902798816view3",
+          "reference": "turn173256788view3",
           "evidence": "DRC AVOID ALL TRAVEL; last updated November 27 2026 10:03 ET; security situation and Ebola cited; Canadian border measures through Feb 25 2027.",
+          "additional_reference": "turn611257416view5",
           "sha256": "56bc4cffee6291dffc28423d4623624f2e1d0a55e264d0ec4e948fee36392ef6",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "FR": {
+        "record": {
+          "level": "Zones formellement déconseillées (rouge : régions de l’Est, parcs et zones désignés, Tanganyika, Kwilu, Kwango, Kwamouth) / Zones déconseillées sauf raison impérative (orange : reste du pays)",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": "2026-03-12",
+          "source_date_kind": "updated",
+          "source_language": "fr",
+          "evidence": "Zones formellement déconseillées (en rouge) / Zones déconseillées sauf raison impérative (en orange)",
+          "registry_url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+          "source_page_updated_at": "2026-09-15",
+          "regional_scope": "Red: eastern regions including Goma and Bukavu, Virunga, Kahuzi-Biega, Garamba, Tanganyika, Kwilu and Kwango, Kwamouth/Bandundu and named southern Mai-Ndombe border and adjacent areas. Orange: rest of DRC. See official map for boundaries; tourist travel discouraged throughout. No nationwide uniform risk grade."
+        },
+        "retrieval": {
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+          "checked_at": "2026-12-31T12:49:00+00:00",
+          "status": "body_read",
+          "reference": "turn957169593view0",
+          "evidence": "Vigilance zones explicitly red: travel strictly discouraged in eastern regions, specified parks, Tanganyika, Kwilu and Kwango, Kwamouth area of Mai-Ndombe and named additional areas; orange: other areas unless imperative reason. Tourism discouraged nationwide. Zone classification last updated 2026-03-12; security page updated 2026-09-15; both marked current.",
+          "additional_reference": "turn896021631view0",
+          "sha256": "621a45e055188f2a8ae9c4981519fe8949027b6786a17f3dbdd5db82d3fe5e39",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
       },
@@ -585,9 +628,9 @@
         },
         "retrieval": {
           "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
-          "checked_at": "2026-12-31T06:47:22+00:00",
+          "checked_at": "2026-12-31T12:49:00+00:00",
           "status": "body_read",
-          "reference": "turn902798816view4",
+          "reference": "turn173256788view4",
           "evidence": "Official article: 疫情风险等级：极高风险; 发布时间 2026-05-29 14:17; WHO assessment May 22, avoid nonessential travel to DRC.",
           "sha256": "9b01766ec6a4b3d7c54f916560e009c1d0b70e553a05f93f9ef847e7c70362ac",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
@@ -605,18 +648,17 @@
         },
         "retrieval": {
           "url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
-          "checked_at": "2026-12-31T06:47:22+00:00",
+          "checked_at": "2026-12-31T12:49:00+00:00",
           "status": "body_read",
-          "reference": "turn902983738view6",
-          "evidence": "Current OTA issued May 21 2026; official destination page rendered in Chrome has red alert icon; official government release explicitly says Red Outbound Travel Alert and avoid non-essential travel to DRC.",
-          "additional_reference": "turn737493140view1",
+          "reference": "turn611257416view7",
+          "evidence": "May 21 2026 current OTA date; Chrome displayed red alert icon at destination. Dated HKSAR government release confirms Red OTA.",
+          "additional_reference": "turn603684552view7",
           "browser_evidence": {
-            "tab": "1351272215",
-            "visible_current_issue_date": "21 May 2026",
-            "current_indicator_image": "/assets/img/alert-icon/red.png"
+            "current_indicator_image": "/assets/img/alert-icon/red.png",
+            "current_issue_date": "21 May 2026"
           },
           "official_release_url": "https://www.info.gov.hk/gia/general/202605/21/P2026052100829.htm",
-          "sha256": "a38299d1d905470b3fd005ebdb38b80ea510cf93dcc45fe67b9d47621e5dee41",
+          "sha256": "cf8d80c11408fc161f63ae9f0380924b41817021237c3a327546be888f8cb0be",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
       },
@@ -632,9 +674,9 @@
         },
         "retrieval": {
           "url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
-          "checked_at": "2026-12-31T06:47:22+00:00",
+          "checked_at": "2026-12-31T12:49:00+00:00",
           "status": "body_read",
-          "reference": "turn902798816view5",
+          "reference": "turn173256788view5",
           "evidence": "Official BOCA DRC row: 第四級：紅色儘速離境; 發布/更新日期 2026-08-31.",
           "sha256": "27ae6e894d38dbd5a65a58b8217c2f33634d226150ab3f465ab47e8276b96d8e",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
@@ -652,11 +694,45 @@
         },
         "retrieval": {
           "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
-          "checked_at": "2026-12-31T06:47:22+00:00",
+          "checked_at": "2026-12-31T12:49:00+00:00",
           "status": "body_read",
-          "reference": "turn902798816view6",
+          "reference": "turn173256788view6",
           "evidence": "DRC regional security levels 1–4, dated 8 April 2026; separate May 17 infectious disease advisory level 1, not substituted.",
           "sha256": "3e4fa325a0f11cbed1f2a3c7d49b8298531fb3f859700504c34c6e12950cda94",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "KR": {
+        "record": {
+          "level": "4단계 여행금지(북키부·남키부·이투리주, 2027-07-31까지) / 3단계 출국권고(중앙아프리카공화국 국경 50km 이내 및 지정 8개 주) / 특별여행주의보(3·4단계 지정 지역 외)",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": null,
+          "source_date_kind": "unavailable",
+          "source_language": "ko",
+          "evidence": "출국권고 / 여행금지 / 특별여행주의보 — 3,4단계 지정 지역을 제외한 지역",
+          "regional_scope": "Level 4: North Kivu, South Kivu, Ituri until 2027-07-31. Level 3: CAR border within 50 km; Bas-Uele, Haut-Uele, Maniema, Kasai, Kasai Central, Kasai Oriental, Tanganyika, Haut-Lomami. Special advisory: areas outside levels 3 and 4. No nationwide uniform risk grade.",
+          "regional_source_dates": {
+            "level4_notice_published_at": "2026-12-23",
+            "level4_extension_until": "2027-07-31",
+            "regular_adjustment_published_at": "2026-12-22",
+            "regular_adjustment_effective_at": "2026-12-23",
+            "special_advisory_extension_published_at": "2026-12-02"
+          },
+          "regional_notice_urls": [
+            "https://www.0404.go.kr/bbs/safetyNtc/1297253/detail2?ntnCd=215",
+            "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048708/detail",
+            "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048694/detail"
+          ]
+        },
+        "retrieval": {
+          "url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
+          "checked_at": "2026-12-31T12:49:00+00:00",
+          "status": "body_read",
+          "reference": "turn957169593view1",
+          "evidence": "Destination page lists three regional categories: travel ban North Kivu, South Kivu and Ituri; departure recommendation within 50 km of CAR border and eight named provinces; special travel advisory for all other areas. No composite issue date stated. Dec 22 adjustment and Dec 23 notice confirm regional ban extension through July 31 2027. Dec 2 notice confirms special advisory extension outside levels 3/4.",
+          "additional_reference": "turn855408232view3",
+          "sha256": "31cfd49a1ace655fada19c886398d42c006071aa17b09cf3cde00b840996bb77",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
       },
@@ -672,9 +748,9 @@
         },
         "retrieval": {
           "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
-          "checked_at": "2026-12-31T06:47:22+00:00",
+          "checked_at": "2026-12-31T12:49:00+00:00",
           "status": "body_read",
-          "reference": "turn902798816view7",
+          "reference": "turn611257416view6",
           "evidence": "Official dated DRC travel advice 25 May 2026: Defer all non-essential travel to the DRC.",
           "sha256": "f52489a1f2eb34ca42adfe14ecfb7d5b2e10af6f4833c5876af5a76cf77bd2a6",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
@@ -682,11 +758,9 @@
       }
     },
     "pending_content_blockers": {
-      "FR": "December 24 Bukavu/Uvira alert; September 15 security guidance; regional red/orange advice, no approved grade mapping.",
-      "ES": "Configured registry and destination fetch failed. Prior indexed official text retained in prior audit; no verified grade this run.",
+      "ES": "Registry and destination fetch blocked; indexed official text insufficient for full classification.",
       "PT": "Configured registry retrieval failed; no verified destination classification.",
-      "MO": "Registry lists November 26 notice; target notice unavailable. No verified classification.",
-      "KR": "Destination-specific regional warnings read; December 23 notice original body on official www host now retrieved: Level 4 travel ban for North Kivu, South Kivu and Ituri through July 31 2027. No approved mapping to published alert column.",
+      "MO": "Official registry provides dated links/reminders; newest target notice inaccessible, no explicit alert grade.",
       "TH": "Official consular destination notice accessible again; dated May 22 2026, avoid nonessential travel to affected areas; no explicit official grade.",
       "MY": "Destination notice body dated May 27 2019; page header July 7 2026 is not the signed advice date. Health precautions; no official alert grade."
     }
@@ -700,7 +774,9 @@
     "TW",
     "JP",
     "SG",
-    "HK"
+    "HK",
+    "FR",
+    "KR"
   ],
   "manual_evidence": {
     "US": {
@@ -715,12 +791,12 @@
       },
       "retrieval": {
         "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
-        "checked_at": "2026-12-31T06:47:22+00:00",
+        "checked_at": "2026-12-31T12:49:00+00:00",
         "status": "body_read",
-        "reference": "turn902798816view0",
-        "evidence": "DRC Level 4 - Do not travel; advisory issued July 15 2026; separate guidance issued September 17; alternate official destination page explicitly labels Last Updated September 17 2026.",
-        "additional_reference": "turn349987800view3",
-        "sha256": "1c2b0a35f23bab5335df06487f5c584794b741055d0128990bee890219d3bf13",
+        "reference": "turn611257416view2",
+        "evidence": "DRC Level 4 - Do not travel; advisory issued July 15 2026; page Last Updated September 17 2026, and separate travel guidance issued September 17.",
+        "additional_reference": "turn855408232view0",
+        "sha256": "620357923e270c514c834b7db22ab1c18d4d157047262d1e335cbecb435e01e0",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
     },
@@ -736,10 +812,11 @@
       },
       "retrieval": {
         "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
-        "checked_at": "2026-12-31T06:47:22+00:00",
+        "checked_at": "2026-12-31T12:49:00+00:00",
         "status": "body_read",
-        "reference": "turn902798816view1",
+        "reference": "turn173256788view1",
         "evidence": "FCDO regional advice against all travel and all but essential travel; updated 8 October 2026.",
+        "additional_reference": "turn611257416view3",
         "sha256": "d2262b19b78e99d8a20494712fe86827d83c69d38ab38792b8ac87c11d4d6f10",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -756,10 +833,11 @@
       },
       "retrieval": {
         "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
-        "checked_at": "2026-12-31T06:47:22+00:00",
+        "checked_at": "2026-12-31T12:49:00+00:00",
         "status": "body_read",
-        "reference": "turn902798816view2",
+        "reference": "turn173256788view2",
         "evidence": "DRC overall advice: Do not travel; updated 5 December 2026.",
+        "additional_reference": "turn611257416view4",
         "sha256": "747e2ffe2a5bfa9c43e4056ea825184c35b8118511c912b35142b3220b00b0eb",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -776,11 +854,37 @@
       },
       "retrieval": {
         "url": "https://travel.gc.ca/destinations/congo-kinshasa",
-        "checked_at": "2026-12-31T06:47:22+00:00",
+        "checked_at": "2026-12-31T12:49:00+00:00",
         "status": "body_read",
-        "reference": "turn902798816view3",
+        "reference": "turn173256788view3",
         "evidence": "DRC AVOID ALL TRAVEL; last updated November 27 2026 10:03 ET; security situation and Ebola cited; Canadian border measures through Feb 25 2027.",
+        "additional_reference": "turn611257416view5",
         "sha256": "56bc4cffee6291dffc28423d4623624f2e1d0a55e264d0ec4e948fee36392ef6",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      }
+    },
+    "FR": {
+      "record": {
+        "level": "Zones formellement déconseillées (rouge : régions de l’Est, parcs et zones désignés, Tanganyika, Kwilu, Kwango, Kwamouth) / Zones déconseillées sauf raison impérative (orange : reste du pays)",
+        "normalized": "Region-dependent",
+        "source_published_at": null,
+        "source_updated_at": "2026-03-12",
+        "source_date_kind": "updated",
+        "source_language": "fr",
+        "evidence": "Zones formellement déconseillées (en rouge) / Zones déconseillées sauf raison impérative (en orange)",
+        "registry_url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/",
+        "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+        "source_page_updated_at": "2026-09-15",
+        "regional_scope": "Red: eastern regions including Goma and Bukavu, Virunga, Kahuzi-Biega, Garamba, Tanganyika, Kwilu and Kwango, Kwamouth/Bandundu and named southern Mai-Ndombe border and adjacent areas. Orange: rest of DRC. See official map for boundaries; tourist travel discouraged throughout. No nationwide uniform risk grade."
+      },
+      "retrieval": {
+        "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+        "checked_at": "2026-12-31T12:49:00+00:00",
+        "status": "body_read",
+        "reference": "turn957169593view0",
+        "evidence": "Vigilance zones explicitly red: travel strictly discouraged in eastern regions, specified parks, Tanganyika, Kwilu and Kwango, Kwamouth area of Mai-Ndombe and named additional areas; orange: other areas unless imperative reason. Tourism discouraged nationwide. Zone classification last updated 2026-03-12; security page updated 2026-09-15; both marked current.",
+        "additional_reference": "turn896021631view0",
+        "sha256": "621a45e055188f2a8ae9c4981519fe8949027b6786a17f3dbdd5db82d3fe5e39",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
     },
@@ -796,9 +900,9 @@
       },
       "retrieval": {
         "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
-        "checked_at": "2026-12-31T06:47:22+00:00",
+        "checked_at": "2026-12-31T12:49:00+00:00",
         "status": "body_read",
-        "reference": "turn902798816view4",
+        "reference": "turn173256788view4",
         "evidence": "Official article: 疫情风险等级：极高风险; 发布时间 2026-05-29 14:17; WHO assessment May 22, avoid nonessential travel to DRC.",
         "sha256": "9b01766ec6a4b3d7c54f916560e009c1d0b70e553a05f93f9ef847e7c70362ac",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
@@ -816,18 +920,17 @@
       },
       "retrieval": {
         "url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
-        "checked_at": "2026-12-31T06:47:22+00:00",
+        "checked_at": "2026-12-31T12:49:00+00:00",
         "status": "body_read",
-        "reference": "turn902983738view6",
-        "evidence": "Current OTA issued May 21 2026; official destination page rendered in Chrome has red alert icon; official government release explicitly says Red Outbound Travel Alert and avoid non-essential travel to DRC.",
-        "additional_reference": "turn737493140view1",
+        "reference": "turn611257416view7",
+        "evidence": "May 21 2026 current OTA date; Chrome displayed red alert icon at destination. Dated HKSAR government release confirms Red OTA.",
+        "additional_reference": "turn603684552view7",
         "browser_evidence": {
-          "tab": "1351272215",
-          "visible_current_issue_date": "21 May 2026",
-          "current_indicator_image": "/assets/img/alert-icon/red.png"
+          "current_indicator_image": "/assets/img/alert-icon/red.png",
+          "current_issue_date": "21 May 2026"
         },
         "official_release_url": "https://www.info.gov.hk/gia/general/202605/21/P2026052100829.htm",
-        "sha256": "a38299d1d905470b3fd005ebdb38b80ea510cf93dcc45fe67b9d47621e5dee41",
+        "sha256": "cf8d80c11408fc161f63ae9f0380924b41817021237c3a327546be888f8cb0be",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
     },
@@ -843,9 +946,9 @@
       },
       "retrieval": {
         "url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
-        "checked_at": "2026-12-31T06:47:22+00:00",
+        "checked_at": "2026-12-31T12:49:00+00:00",
         "status": "body_read",
-        "reference": "turn902798816view5",
+        "reference": "turn173256788view5",
         "evidence": "Official BOCA DRC row: 第四級：紅色儘速離境; 發布/更新日期 2026-08-31.",
         "sha256": "27ae6e894d38dbd5a65a58b8217c2f33634d226150ab3f465ab47e8276b96d8e",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
@@ -863,11 +966,45 @@
       },
       "retrieval": {
         "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
-        "checked_at": "2026-12-31T06:47:22+00:00",
+        "checked_at": "2026-12-31T12:49:00+00:00",
         "status": "body_read",
-        "reference": "turn902798816view6",
+        "reference": "turn173256788view6",
         "evidence": "DRC regional security levels 1–4, dated 8 April 2026; separate May 17 infectious disease advisory level 1, not substituted.",
         "sha256": "3e4fa325a0f11cbed1f2a3c7d49b8298531fb3f859700504c34c6e12950cda94",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      }
+    },
+    "KR": {
+      "record": {
+        "level": "4단계 여행금지(북키부·남키부·이투리주, 2027-07-31까지) / 3단계 출국권고(중앙아프리카공화국 국경 50km 이내 및 지정 8개 주) / 특별여행주의보(3·4단계 지정 지역 외)",
+        "normalized": "Region-dependent",
+        "source_published_at": null,
+        "source_updated_at": null,
+        "source_date_kind": "unavailable",
+        "source_language": "ko",
+        "evidence": "출국권고 / 여행금지 / 특별여행주의보 — 3,4단계 지정 지역을 제외한 지역",
+        "regional_scope": "Level 4: North Kivu, South Kivu, Ituri until 2027-07-31. Level 3: CAR border within 50 km; Bas-Uele, Haut-Uele, Maniema, Kasai, Kasai Central, Kasai Oriental, Tanganyika, Haut-Lomami. Special advisory: areas outside levels 3 and 4. No nationwide uniform risk grade.",
+        "regional_source_dates": {
+          "level4_notice_published_at": "2026-12-23",
+          "level4_extension_until": "2027-07-31",
+          "regular_adjustment_published_at": "2026-12-22",
+          "regular_adjustment_effective_at": "2026-12-23",
+          "special_advisory_extension_published_at": "2026-12-02"
+        },
+        "regional_notice_urls": [
+          "https://www.0404.go.kr/bbs/safetyNtc/1297253/detail2?ntnCd=215",
+          "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048708/detail",
+          "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048694/detail"
+        ]
+      },
+      "retrieval": {
+        "url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
+        "checked_at": "2026-12-31T12:49:00+00:00",
+        "status": "body_read",
+        "reference": "turn957169593view1",
+        "evidence": "Destination page lists three regional categories: travel ban North Kivu, South Kivu and Ituri; departure recommendation within 50 km of CAR border and eight named provinces; special travel advisory for all other areas. No composite issue date stated. Dec 22 adjustment and Dec 23 notice confirm regional ban extension through July 31 2027. Dec 2 notice confirms special advisory extension outside levels 3/4.",
+        "additional_reference": "turn855408232view3",
+        "sha256": "31cfd49a1ace655fada19c886398d42c006071aa17b09cf3cde00b840996bb77",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
     },
@@ -883,9 +1020,9 @@
       },
       "retrieval": {
         "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
-        "checked_at": "2026-12-31T06:47:22+00:00",
+        "checked_at": "2026-12-31T12:49:00+00:00",
         "status": "body_read",
-        "reference": "turn902798816view7",
+        "reference": "turn611257416view6",
         "evidence": "Official dated DRC travel advice 25 May 2026: Defer all non-essential travel to the DRC.",
         "sha256": "f52489a1f2eb34ca42adfe14ecfb7d5b2e10af6f4833c5876af5a76cf77bd2a6",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
@@ -893,15 +1030,13 @@
     }
   },
   "pending_current_run": [
-    "FR",
     "ES",
     "PT",
     "MO",
-    "KR",
     "TH",
     "MY"
   ],
-  "outcome": "counts blocked; CDC/ECDC/WHO and N227 discrepancy persists; eight alert bodies reverified and HK Red OTA newly verified; Ministry dashboard/registry/PDF direct recovered; NICD direct blocked, official indexed body corroborates",
+  "outcome": "Counts blocked; new Ministry N229 dashboard; nine existing alerts reverified; France and Korea regional official classifications manually verified; five authorities pending",
   "manual_review": {
     "checked_at": "2026-12-23T18:49:16.204451+00:00",
     "AU": {
@@ -945,9 +1080,9 @@
     "outcome": "AU verified from current official destination body; direct transport failed"
   },
   "cloud_audit": {
-    "checked_at": "2026-12-31T06:47:22+00:00",
-    "audit_path": "data/audits/2026-12-31T0647Z.json",
-    "revision": "e4396112aa98e4af",
-    "previous_audit": "data/audits/2026-12-31T0049Z.json"
+    "checked_at": "2026-12-31T12:49:00+00:00",
+    "audit_path": "data/audits/2026-12-31T1249Z.json",
+    "revision": "394ebfa6913b8e38",
+    "previous_audit": "data/audits/2026-12-31T0647Z.json"
   }
 }
