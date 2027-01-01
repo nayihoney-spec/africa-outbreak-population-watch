@@ -5,22 +5,22 @@
   "advisory_status": "blocked",
   "advisory_checked_at": "2026-12-31T23:31:01.301251+00:00",
   "cloud_audit": {
-    "checked_at": "2026-12-31T18:49:00+00:00",
-    "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; WHO updated Ervebo research guidance reviewed; no new approval; previous published counts retained",
-    "revision": "6b05e79ae7c23da6",
-    "previous_audit": "data/audits/2026-12-31T1249Z.json",
+    "checked_at": "2027-01-01T00:45:00+00:00",
+    "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; N228 and N229 official reports newly retrieved; N229 internal count conflict; no new approval; previous published counts retained",
+    "revision": "992a28ded024cc5b",
+    "previous_audit": "data/audits/2026-12-31T1849Z.json",
     "counts": {
       "status": "blocked",
-      "reason": "CDC/ECDC DRC data mismatch; WHO and national report dates differ; N229 geographic reconciliation and N227 source discrepancies persist. Retain last-good counts.",
+      "reason": "CDC/ECDC DRC mismatch; N229 official PDF has 14,259 vs 14,256 within the same report; N227 discrepancy persists. Retain last-good counts.",
       "cases": 13392,
       "deaths": 6710,
       "as_of": "2026-12-15",
       "verification_checked_at": "2026-12-18T18:54:04.533187+00:00"
     },
-    "audit_path": "data/audits/2026-12-31T1849Z.json",
+    "audit_path": "data/audits/2027-01-01T0045Z.json",
     "advisories": {
-      "checked_at": "2026-12-31T18:49:00+00:00",
-      "audit_path": "data/audits/2026-12-31T1849Z.json",
+      "checked_at": "2027-01-01T00:45:00+00:00",
+      "audit_path": "data/audits/2027-01-01T0045Z.json",
       "verified": [
         "US",
         "GB",
@@ -48,7 +48,8 @@
       },
       "material_changes": [],
       "recovered": [
-        "US official body verified after automated adapter HTTP 403, recurring known issue"
+        "US official body verified after adapter HTTP 403",
+        "CA official body verified after adapter timeout"
       ]
     },
     "drc_review": {
@@ -57,99 +58,32 @@
       "Ministry_cases": 14259,
       "Ministry_deaths": 7239,
       "published_status": "pending",
-      "zone_detail_difference": 3
+      "report_published": "2026-12-30",
+      "summary_cases": 14256,
+      "zone_detail_difference": 3,
+      "N228": {
+        "date": "2026-12-28",
+        "cases": 14195,
+        "deaths": 7184,
+        "published": "2026-12-29"
+      }
     },
     "research_review": {
       "landing_page_date": "2026-12-29",
-      "pdf_title_date": "2026-12-24",
       "sage_review_date": "2026-12-15",
-      "programmatic_BVD_use": "Insufficient evidence; BVD use only in research protocols",
-      "frontline_workers": "Preventive EVD vaccination in overlapping priority/BVD affected areas should generate evidence within research protocol; if infeasible due to logistics/security, preventive EVD vaccination with robust records and communication of unknown BVD efficacy",
-      "trial_enrollment": {
-        "as_of": "2026-12-16",
-        "participants": "more than 600",
-        "efficacy": "not established"
-      },
+      "programmatic_BVD_use": "Insufficient evidence; research protocols only",
       "sources": [
         {
           "url": "https://www.who.int/westernpacific/publications/i/item/B10003",
           "status": "body_read",
-          "reference": "turn569722049view0",
-          "evidence": "WHO publication page dated December 29; SAGE review December 15. Evidence still insufficient for programmatic Ervebo use against Bundibugyo; urges accelerated trials and clarifies preventive vaccination of HCW/FLW.",
-          "checked_at": "2026-12-31T18:49:00+00:00",
-          "sha256": "2a9bfa4a949debcf24fda703afac22a05f05163ed2ba2541c79c4db842341af3",
-          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
-        },
-        {
-          "url": "https://cdn.who.int/media/docs/default-source/immunization/ebola/sage-recs_ervebo_bvd_20dec2026_24dec2026.pdf",
-          "status": "official_pdf_body_read",
-          "reference": "turn113445991view1",
-          "additional_reference": "turn569722049view1",
-          "evidence": "PDF title page dated December 24, landing page December 29. Reaffirms research-only BVD use, accelerates TUMAINI RCT; preventive EVD vaccination of HCW/FLW in priority areas overlapping BVD areas should be under robust research protocol; if infeasible, EVD preventive vaccination may proceed with systematic records and clear communication that BVD efficacy is unknown. TUMAINI >600 enrolled as of Dec16; not an efficacy result or approval.",
-          "checked_at": "2026-12-31T18:49:00+00:00",
-          "sha256": "43e703cb7974fbd0a8d614f5af429ce06f7a8317e1ca05a782a73f1e0a085a1c",
+          "reference": "turn793120427view6",
+          "evidence": "WHO December 29 Ervebo guidance, SAGE review Dec 15; insufficient evidence for programmatic BVD use; research emphasis.",
+          "checked_at": "2027-01-01T00:45:00+00:00",
+          "sha256": "b2ea9dfa2931b9914f071b417033eea0e3f14bed9e583aecdbdb7b4b6fdad1b6",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
-      ]
-    },
-    "publication_readback": {
-      "checked_at": "2026-12-31T18:53:05Z",
-      "canonical_commit": "c5222726a616d80171be8e8880c291f8a0cf58d9",
-      "revision": "6b05e79ae7c23da6",
-      "github_canonical_blob_sha": "e746e48d565ca9b643466ec293ca54b04078a954",
-      "github_commit_files_exact": 5,
-      "github_main_canonical_exact": true,
-      "github_connector_raw_exact": true,
-      "public_browser_readback": {
-        "main_raw": {
-          "exact_signature_match": true,
-          "revision": "6b05e79ae7c23da6"
-        },
-        "pinned_raw": {
-          "exact_signature_match": true,
-          "revision": "6b05e79ae7c23da6"
-        },
-        "github_pages_data": {
-          "exact_signature_match": true,
-          "revision": "6b05e79ae7c23da6"
-        },
-        "signature": {
-          "raw_utf16_length": 37665,
-          "raw_fnv1a32": "16e30d1d",
-          "semantic_utf16_length": 29938,
-          "semantic_fnv1a32": "5c66676b"
-        }
-      },
-      "Sites": {
-        "https_homepage_rendered": true,
-        "rendered_revision": "6b05e79a",
-        "figures": [
-          13392,
-          6710
-        ],
-        "advisory_page_rendered": true,
-        "loader_present": true,
-        "csp_allows_raw": true,
-        "maintenance_fallback_label": true
-      },
-      "GitHub_Pages": {
-        "https_homepage_rendered": true,
-        "rendered_revision": "6b05e79a",
-        "figures": [
-          13392,
-          6710
-        ],
-        "advisory_page_rendered": true,
-        "loader_present": true,
-        "csp_allows_raw": true,
-        "deploy_run": 53020191441,
-        "deploy_conclusion": "success"
-      },
-      "limitations": [
-        "Direct browser navigation to both loader JavaScript assets failed with net::ERR_BLOCKED_BY_CLIENT; loaded homepage and advisory views independently showed the newly published revision. Direct script byte comparison was unavailable.",
-        "Sites maintenance display still labels bundled fallback. Public data revision rendering and canonical raw readback succeeded.",
-        "Prior owner-reported iPhone Safari TLS issue remains unverified on that device; no direct TLS certificate details available in this browser."
-      ]
+      ],
+      "prior_full_pdf_review": "data/audits/2026-12-31T1849Z.json"
     }
   },
   "last_successful_validation": {
@@ -180,5 +114,5 @@
     ]
   },
   "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "14a48460e8722ef4"
+  "revision": "992a28ded024cc5b"
 }
