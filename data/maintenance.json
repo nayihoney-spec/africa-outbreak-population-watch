@@ -5,22 +5,22 @@
   "advisory_status": "blocked",
   "advisory_checked_at": "2027-01-01T06:45:17.649686+00:00",
   "cloud_audit": {
-    "checked_at": "2027-01-01T12:48:30+00:00",
-    "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; N228 and N229 official reports reread; previously recorded N229 internal count conflict; no new approval; previous published counts retained",
-    "revision": "db0ebddbf693b829",
-    "previous_audit": "data/audits/2027-01-01T0644Z.json",
+    "checked_at": "2027-01-01T18:53:58+00:00",
+    "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; new INSP N230 report retrieved; INSP N228 internal conflict and N229 alternate edition documented; no new approval; previous published counts retained",
+    "revision": "d47ce16b9bcdbb7e",
+    "previous_audit": "data/audits/2027-01-01T1248Z.json",
     "counts": {
       "status": "blocked",
-      "reason": "CDC/ECDC DRC mismatch; N229 official PDF has 14,259 vs 14,256 within the same report; N227 discrepancy persists. Retain last-good counts.",
+      "reason": "CDC/ECDC DRC mismatch; INSP N230 is newer but cannot satisfy CDC/ECDC gate; INSP N228 narrative 14,196 versus tables 14,195, Ministry N229 internal count 14,259 versus 14,256; N227 discrepancy persists. Retain last-good counts.",
       "cases": 13392,
       "deaths": 6710,
       "as_of": "2026-12-15",
       "verification_checked_at": "2026-12-18T18:54:04.533187+00:00"
     },
-    "audit_path": "data/audits/2027-01-01T1248Z.json",
+    "audit_path": "data/audits/2027-01-01T1853Z.json",
     "advisories": {
-      "checked_at": "2027-01-01T12:48:30+00:00",
-      "audit_path": "data/audits/2027-01-01T1248Z.json",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "audit_path": "data/audits/2027-01-01T1853Z.json",
       "verified": [
         "US",
         "GB",
@@ -42,27 +42,36 @@
         "MY"
       ],
       "blocked": {
+        "ES": "Configured registry unavailable; current exact destination direct request timed out; prior verified Jan 1 body (Aug 18 update) retained, no explicit grade.",
         "PT": "Configured registry retrieval failed; no verified destination classification.",
         "MO": "Official registry reread, latest 26 November reminder target inaccessible; no explicit grade."
       },
       "material_changes": [],
       "recovered": [
-        "AU official body verified despite local automated adapter HTTP 403",
-        "US official body rechecked; local adapter passed; previous automated Action had HTTP 403"
+        "AU official destination body verified through web after local adapter timeout",
+        "US official destination body verified despite previous Actions adapter HTTP 403"
       ]
     },
     "drc_review": {
-      "report": 229,
-      "data_through": "2026-12-29",
-      "Ministry_cases": 14259,
-      "Ministry_deaths": 7239,
+      "report": 230,
+      "data_through": "2026-12-30",
+      "INSP_cases": 14324,
+      "INSP_deaths": 7270,
       "published_status": "pending",
-      "report_published": "2026-12-30",
-      "summary_cases": 14256,
-      "zone_detail_difference": 3,
+      "report_published": "2026-12-31",
+      "N229": {
+        "date": "2026-12-29",
+        "Ministry_narrative_cases": 14259,
+        "Ministry_summary_cases": 14256,
+        "INSP_cases": 14259,
+        "deaths": 7239,
+        "published": "2026-12-30"
+      },
       "N228": {
         "date": "2026-12-28",
-        "cases": 14195,
+        "Ministry_cases": 14195,
+        "INSP_table_cases": 14195,
+        "INSP_narrative_cases": 14196,
         "deaths": 7184,
         "published": "2026-12-29"
       }
@@ -76,35 +85,26 @@
           "url": "https://www.who.int/westernpacific/publications/i/item/B10003",
           "status": "body_read",
           "evidence": "WHO December 29 Ervebo guidance, SAGE review Dec 15; insufficient evidence for programmatic BVD use; research emphasis.",
-          "reference": "turn264808604view7",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn391657465view7",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "b2ea9dfa2931b9914f071b417033eea0e3f14bed9e583aecdbdb7b4b6fdad1b6",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         },
         {
           "url": "https://cdn.who.int/media/docs/default-source/immunization/ebola/sage-recs_ervebo_bvd_20dec2026_24dec2026.pdf",
           "status": "official_pdf_body_read",
-          "evidence": "December 29 WHO interim guidance PDF, text reviewed: insufficient evidence for programmatic Ervebo use against BVD; retain use within well-designed research protocols; accelerate TUMAINI randomized evidence.",
-          "checked_at": "2027-01-01T12:48:30+00:00",
-          "sha256": "f612ee80b19605947f6de618e99cfb36b6420e9b066f55f6415554a84afeb224",
-          "hash_scope": "recorded evidence excerpt/summary; not original response bytes",
+          "additional_reference": "turn569722049view1",
+          "evidence": "Direct PDF body reread, dated December 24, landing page December 29. SAGE reviewed December 15; insufficient evidence for programmatic use of Ervebo against BVD, use only in research protocols; separate Zaire EVD preventive vaccination context.",
+          "prior_status": "official_pdf_body_read",
           "response_bytes_sha256": "c7b321f4b8424a5211f6941d3b031a00d0d49dfddd52946e1be497d9db69103f",
           "response_bytes": 376914,
-          "transport": "Direct HTTPS with normal certificate validation; source body inspected"
+          "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "402e0f418ea53724d5ddaedb2f7ae65321926371b9240eef0f231c75dc51b5ce",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
       ],
-      "prior_full_pdf_review": "data/audits/2027-01-01T0644Z.json"
-    },
-    "publication_readback": {
-      "checked_at": "2027-01-01T12:51:30Z",
-      "canonical_commit": "d831689a20df1e9c7f94a2ab7b4b2e38d9b975ac",
-      "revision": "db0ebddbf693b829",
-      "github_main_exact": true,
-      "raw_exact": true,
-      "sites_live_revision": "db0ebddb",
-      "pages_live_revision": "db0ebddb",
-      "direct_safari": "not independently retested",
-      "audit_path": "data/audits/2027-01-01T1248Z.json"
+      "prior_full_pdf_review": "data/audits/2027-01-01T1248Z.json"
     }
   },
   "last_successful_validation": {
@@ -135,5 +135,5 @@
     ]
   },
   "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "db0ebddbf693b829"
+  "revision": "d47ce16b9bcdbb7e"
 }

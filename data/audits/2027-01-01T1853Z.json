@@ -1,0 +1,1192 @@
+{
+  "checked_at": "2027-01-01T18:53:58+00:00",
+  "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; new INSP N230 report retrieved; INSP N228 internal conflict and N229 alternate edition documented; no new approval; previous published counts retained",
+  "base_commit": "b58bc43761536d7f31cfc96b9987a32d42d54bea",
+  "base_revision": "db0ebddbf693b829",
+  "revision": "d47ce16b9bcdbb7e",
+  "previous_audit": "data/audits/2027-01-01T1248Z.json",
+  "counts": {
+    "status": "blocked",
+    "reason": "CDC/ECDC DRC mismatch; INSP N230 is newer but cannot satisfy CDC/ECDC gate; INSP N228 narrative 14,196 versus tables 14,195, Ministry N229 internal count 14,259 versus 14,256; N227 discrepancy persists. Retain last-good counts.",
+    "cases": 13392,
+    "deaths": 6710,
+    "as_of": "2026-12-15",
+    "verification_checked_at": "2026-12-18T18:54:04.533187+00:00"
+  },
+  "current_run_review": {
+    "CDC": {
+      "name": "CDC",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "report_as_of": "2026-12-27",
+      "cases": 14141,
+      "deaths": 7139,
+      "evidence": "Democratic Republic of the Congo 14,141 confirmed cases 7,139 confirmed deaths",
+      "sha256": "1bbe203f0bff488a5be73eb88d3c62cb816ca84c9ae05f381c91e93e690db5c9",
+      "hash_scope": "reconstructed official visible text excerpt, not source HTML"
+    },
+    "ECDC": {
+      "name": "ECDC",
+      "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+      "report_as_of": "2026-12-22",
+      "data_through": "2026-12-21",
+      "cases": 13759,
+      "deaths": 6917,
+      "evidence": "As of 22 December 2026, the Democratic Republic of the Congo (DRC), where community transmission is ongoing, has reported a total of 13 759 confirmed cases, including 6 917 related deaths (from data up until 21 December)",
+      "sha256": "50f19763305785dce546236deca0c3577361b33e420761b397b13b9dd8eee229",
+      "hash_scope": "reconstructed official visible text excerpt, not source HTML"
+    },
+    "CDC_page_updated": "2026-12-29",
+    "ECDC_update_schedule": "Next January 7 2027; page updated December 23",
+    "difference": {
+      "cases": 382,
+      "deaths": 222
+    }
+  },
+  "drc_review": {
+    "report": 230,
+    "data_through": "2026-12-30",
+    "report_published": "2026-12-31",
+    "published_status": "pending; CDC/ECDC matching gate failed",
+    "Ministry": {
+      "cases": 14259,
+      "deaths": 7239,
+      "recovered": 4020,
+      "new_cases": 61,
+      "new_deaths": 34,
+      "health_zones": 70,
+      "dashboard": {
+        "url": "https://www.sante.gouv.cd/epidemie/ebola-bundibugyo",
+        "status": "body_read",
+        "evidence": "N229 dashboard data through Dec 29: 14,259 confirmed cases, 7,239 confirmed deaths, 4,020 recovered; geographic detail 3 cases fewer; now PDF separately retrieved.",
+        "reference": "turn824667046view5",
+        "response_bytes_sha256": "532744e3202afe4f97830138962e75b2d52034b454bf27f2bdfde5c01010a6a1",
+        "response_bytes": 1436281,
+        "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "04011f0d00ad7b9e72247793f1898ff7779b25dfa0d81c329f798d78e47aec2a",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      }
+    },
+    "comparison": "INSP N228 narrative differs from summary/province/zone by one; Ministry N228 gives 14,195. INSP N229 consistent with 14,259; Ministry N229 narrative/province 14,259 vs summary/zone 14,256, recovered 4,020 vs INSP 3,999. INSP N229 to N230 cumulative cases +65 and deaths +31 coincide with new notifications; N228 table to N230 cumulative changes +129 cases and +86 deaths vs sum new notifications 126 and 65; reconciliation not inferred. CDC/ECDC gate remains blocked.",
+    "prior_N227": {
+      "audit_path": "data/audits/2026-12-31T0647Z.json",
+      "data_through": "2026-12-27",
+      "Ministry_cases": 14140,
+      "INSP_cases": 14141,
+      "deaths": 7139,
+      "Ministry_recovered": 3986,
+      "INSP_recovered": 3963,
+      "INSP_retrieval": {
+        "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N227_27-12-2026_VF.pdf",
+        "status": "official_pdf_body_read",
+        "evidence": "Data Dec 27, published Dec 28, 14,141 confirmed cases, 7,139 deaths, 59 new cases, 26 new deaths; Ministry N227 previously 14,140 cases.",
+        "reference": "turn824667046view7",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "047eaf54dfdb8209dbba0d156f27f007a5e942607fad18cbb73a7349c16c7689",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      },
+      "Ministry_PDF_current_attempt": {
+        "url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_227_27_12_2026.pdf",
+        "status": "official_pdf_body_read",
+        "evidence": "Ministry N227, Dec 27 data: 14,140 confirmed cases, 7,139 deaths, 3,986 recovered; INSP N227 instead 14,141 and 3,963 recovered; same death count.",
+        "prior_status": "prior_evidence_only",
+        "reference": "turn420161169view4",
+        "response_bytes_sha256": "93f672038540ecf421c4a08c6ae147af946020e00f55c8c7ea307705ef1ac458",
+        "response_bytes": 765629,
+        "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "57e8242a7f7e347f8a3e6e297897e4be2158b2f7c93a8e502b591e058778ea8b",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      }
+    },
+    "registry_note": "Ministry registry still 130 items with N229 latest; official INSP N228, N229, N230 alternate PDFs newly found and directly read. No N231 verified.",
+    "N228": {
+      "report": 228,
+      "data_through": "2026-12-28",
+      "report_published": "2026-12-29",
+      "cases": 14195,
+      "deaths": 7184,
+      "new_cases": 55,
+      "new_deaths": 43,
+      "retrieval": {
+        "url": "https://administration.sante.gouv.cd/wp-content/uploads/2027/01/SitRep_MVEBDB_228_28_12_2026.pdf",
+        "status": "official_pdf_body_read",
+        "evidence": "N228, data Dec 28, published Dec 29; 14,195 confirmed cases, 7,184 confirmed deaths; 55 new cases and 43 new deaths. Cumulative totals consistent; narrative inconsistently says no new health zone then identifies Kamango.",
+        "reference": "turn420161169view3",
+        "response_bytes_sha256": "4a71fddb08900251b13beb4228baae693e026515d578451e5b7a91bc7692cfcd",
+        "response_bytes": 750707,
+        "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "8df474a7f5a2b0139842d30d9eb29741f767dcf27c9e945057f369eb172f6ad8",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      },
+      "INSP": {
+        "narrative_cases": 14196,
+        "summary_province_zone_cases": 14195,
+        "deaths": 7184,
+        "recovered": 3982,
+        "retrieval": {
+          "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N228_28-12-2026_VF.pdf",
+          "status": "official_pdf_body_read",
+          "reference": "turn738900850view0",
+          "evidence": "Data Dec 28; published Dec 29. Summary, province and health-zone totals 14,195 confirmed cases; narrative 14,196; deaths 7,184 throughout. 55 new confirmed cases, 43 deaths; 3,982 recovered. One-case inconsistency within INSP report.",
+          "response_bytes_sha256": "62f3c3de0d3e3839506b7bb8f60532d7095d4c51b14a2426ecf607ac69f9a70f",
+          "response_bytes": 533694,
+          "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "f1bfdde6df6eb6181111870aed1f4c22ce81b465e525406614c1f18fcd03442a",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      }
+    },
+    "N229": {
+      "report": 229,
+      "data_through": "2026-12-29",
+      "report_published": "2026-12-30",
+      "narrative_and_province_cases": 14259,
+      "summary_and_health_zone_cases": 14256,
+      "deaths": 7239,
+      "retrieval": {
+        "url": "https://administration.sante.gouv.cd/wp-content/uploads/2027/01/SitRep_MVEBDB_229_29_12_2026_Update.pdf",
+        "status": "official_pdf_body_read",
+        "evidence": "N229, data Dec 29, published Dec 30; narrative and provincial total 14,259 confirmed cases, summary card and health-zone total 14,256; 7,239 confirmed deaths. 61 new cases, 34 new deaths; 4,020 recovered; 70 health zones. Difference of 3 remains within same report.",
+        "reference": "turn738900850view3",
+        "response_bytes_sha256": "bea667c16a44f1e994424733937b4adc298b3394b6179661135c1c28d39ba3ca",
+        "response_bytes": 1443359,
+        "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "8c916f998d94d3a4cc2f3de527d7c06fe02a7d2a4f78f57ef4db36012783526e",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      },
+      "INSP": {
+        "cases": 14259,
+        "deaths": 7239,
+        "recovered": 3999,
+        "retrieval": {
+          "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N229_29-12-2026_VF.pdf",
+          "status": "official_pdf_body_read",
+          "reference": "turn738900850view1",
+          "evidence": "Data Dec 29; published Dec 30. Summary, narrative, provincial and health-zone totals 14,259 confirmed cases and 7,239 deaths; recovered 3,999; 61 new cases and 34 new deaths. Ministry alternate edition summary/zone total 14,256, recovered 4,020.",
+          "response_bytes_sha256": "fe64667a4ff461eaa40cb1b7e70e0f416893f1256d944f4ade23d05c61ffb43f",
+          "response_bytes": 532840,
+          "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "eb335a0eda2f224c8e62e8146bd0bd8bfd4b43727a4a3b9f41b2bf10fd40fd31",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      }
+    },
+    "latest_Ministry_report": 229,
+    "latest_Ministry_data_through": "2026-12-29",
+    "N230": {
+      "report": 230,
+      "data_through": "2026-12-30",
+      "report_published": "2026-12-31",
+      "cases": 14324,
+      "deaths": 7270,
+      "recovered": 4016,
+      "new_cases": 65,
+      "new_deaths": 31,
+      "community_deaths": 19,
+      "treatment_centre_deaths": 12,
+      "health_zones": 70,
+      "provinces": 8,
+      "retrieval": {
+        "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N230_30-12-2026_VF.pdf",
+        "status": "official_pdf_body_read",
+        "reference": "turn738900850view2",
+        "evidence": "Data Dec 30; published Dec 31. Summary, narrative, provincial and health-zone totals agree: 14,324 confirmed cases, 7,270 deaths; 4,016 recovered; 65 new confirmed cases, 31 new confirmed deaths (19 community, 12 treatment centres); 8 provinces, 70 health zones, CFR 50.8%; Tshopo harmonization ongoing.",
+        "response_bytes_sha256": "2327bce827ba76067c0ebecb6a399db831767a7a73d565ceddc125244efa9188",
+        "response_bytes": 533292,
+        "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "4ee071e60666efa173aa4f5d8f6bb8726876a63819019c8b97baf806f7a11e40",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      }
+    }
+  },
+  "who_review": {
+    "daily_table": {
+      "date": "2026-12-22",
+      "data_through": "2026-12-20",
+      "cases": 13709,
+      "deaths": 6879,
+      "retrieval": {
+        "url": "https://www.who.int/emergencies/alert-and-response",
+        "status": "body_read",
+        "evidence": "WHO daily table dated Dec 22 data through Dec 20: 13,709 confirmed cases and 6,879 deaths.",
+        "reference": "turn824667046view2",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "0c2c4588b42905f21f789909070294511beb45942e17ecb6ae39c8ca7f6d9581",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      }
+    },
+    "DON636": {
+      "date": "2026-12-18",
+      "data_through": "2026-12-15",
+      "cases": 13392,
+      "deaths": 6710,
+      "retrieval": {
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+        "status": "body_read",
+        "evidence": "WHO DON636 dated Dec 18; data through Dec 15: 13,392 confirmed cases and 6,710 confirmed deaths.",
+        "reference": "turn824667046view3",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "40fc8ed192ec3b9431cb53d59e3c9298b255776a159e77f034ba11cc54bc640d",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      }
+    }
+  },
+  "reliefweb_review": {
+    "status": "No newer comparable national count verified; IMC date conflict remains. Dec24 attachment prior audit only.",
+    "IMC29": {
+      "data_through": "2026-12-27",
+      "cases": 14001,
+      "deaths": 7066,
+      "retrieval": {
+        "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026",
+        "status": "body_read",
+        "evidence": "Dec 29 report states Dec 27 DRC 14,001 confirmed cases and 7,066 deaths; conflicts with CDC and INSP same data date.",
+        "reference": "turn391657465view3",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "bd3fb87b3ec3a767f4e8734d47768dee1f3df90efdfc3921782eaf60548d6122",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      }
+    },
+    "NICD": {
+      "data_through": "2026-12-22",
+      "cases": 13828,
+      "deaths": 6955,
+      "recovered": 3908,
+      "retrieval": {
+        "url": "https://www.nicd.ac.za/bundibugyo-virus-disease-updates/",
+        "status": "body_read",
+        "evidence": "Official NICD DRC update: data through Dec 22, 13,828 confirmed cases, 6,955 deaths, 3,908 recovered; newer comparable data not verified.",
+        "reference": "turn391657465view1",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "0647c42e6d44728cb80dda7f98cd2b50d470b2cd16260d649cb80a72626bdf4d",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+      },
+      "status": "body_read"
+    },
+    "IOM32": {
+      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-32-14-20-december-2026",
+      "status": "body_read",
+      "evidence": "Dec 29 publication covering Dec 14–20; 231 DRC operational alerts, 50 validated and referred; 75 cumulative cases detected through IOM-supported surveillance, not national incidence.",
+      "reference": "turn391657465view2",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "0e2b4cd463f2c2b24cddd6ff1a627957dff54c4874dc63e65dba662b3bdf7725",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    }
+  },
+  "research_history_review": {
+    "outcome": "Dec29 WHO Ervebo guidance landing page and full technical PDF reread. No new licensed or proven effective BVD vaccine or therapy, or historical event change verified.",
+    "new_guidance": {
+      "landing_page_date": "2026-12-29",
+      "sage_review_date": "2026-12-15",
+      "programmatic_BVD_use": "Insufficient evidence; research protocols only",
+      "sources": [
+        {
+          "url": "https://www.who.int/westernpacific/publications/i/item/B10003",
+          "status": "body_read",
+          "evidence": "WHO December 29 Ervebo guidance, SAGE review Dec 15; insufficient evidence for programmatic BVD use; research emphasis.",
+          "reference": "turn391657465view7",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "b2ea9dfa2931b9914f071b417033eea0e3f14bed9e583aecdbdb7b4b6fdad1b6",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        },
+        {
+          "url": "https://cdn.who.int/media/docs/default-source/immunization/ebola/sage-recs_ervebo_bvd_20dec2026_24dec2026.pdf",
+          "status": "official_pdf_body_read",
+          "additional_reference": "turn569722049view1",
+          "evidence": "Direct PDF body reread, dated December 24, landing page December 29. SAGE reviewed December 15; insufficient evidence for programmatic use of Ervebo against BVD, use only in research protocols; separate Zaire EVD preventive vaccination context.",
+          "prior_status": "official_pdf_body_read",
+          "response_bytes_sha256": "c7b321f4b8424a5211f6941d3b031a00d0d49dfddd52946e1be497d9db69103f",
+          "response_bytes": 376914,
+          "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "402e0f418ea53724d5ddaedb2f7ae65321926371b9240eef0f231c75dc51b5ce",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      ],
+      "prior_full_pdf_review": "data/audits/2027-01-01T1248Z.json"
+    },
+    "retrieval_keys": [
+      "WHOafro",
+      "research",
+      "WHOsituation",
+      "history",
+      "WHOnew",
+      "WHOnewPDF"
+    ]
+  },
+  "entry_requirement_review": {
+    "outcome": "CDC December 17 signed renewal still expires March 18 2027 or earlier amendment/rescission; no new change verified; independently dated asset preserved.",
+    "retrieval_keys": [
+      "attestation",
+      "renewal"
+    ]
+  },
+  "actions_review": {
+    "run": 53102440486,
+    "conclusion": "failure",
+    "reason": "Counts mismatch; US adapter HTTP 403; seven adapters passed. Validation, collectors and persistence completed; blocked gate surfaced. No newer scheduled run at prewrite check.",
+    "url": "https://github.com/nayihoney-spec/africa-outbreak-population-watch/actions/runs/53102440486",
+    "last_pages_run": 53141080919,
+    "last_pages_conclusion": "success"
+  },
+  "population_review": {
+    "outcome": "No verified versioned denominator/population/displacement dataset change; unchanged."
+  },
+  "official_source_reads": {
+    "US": {
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
+      "status": "body_read",
+      "evidence": "DRC Level 4 - Do not travel; advisory issued July 15 2026; separate travel guidance issued September 17 2026.",
+      "reference": "turn939231570view0",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "c44986332bfece193f60d65502e90045fa7719213501f8a026faea3566a46e5a",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "GB": {
+      "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
+      "status": "body_read",
+      "evidence": "Regional recommendations against all travel and all but essential travel; official update October 8 2026.",
+      "reference": "turn939231570view1",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "af34109e99ae5f280df82a637670f20100cd6d4e93e400724a1dbb5dfb026635",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "AU": {
+      "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+      "status": "body_read",
+      "evidence": "Overall DRC advice Do not travel; December 5 2026 update.",
+      "reference": "turn939231570view2",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "2a71345c5d38a771c570813f775e0fcd766d88311018384611c0ed4ab0dea2d4",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "CA": {
+      "url": "https://travel.gc.ca/destinations/congo-kinshasa",
+      "status": "body_read",
+      "evidence": "Avoid all travel; November 27 2026 official last update. Destination body read.",
+      "reference": "turn939231570view3",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "eeca339d86c56b366212cc6c1a165d5cf5cc8d3534011393c02f7fd3a3030395",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "FR": {
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+      "status": "body_read",
+      "evidence": "DRC security page: red zones formally discouraged and orange zones discouraged except imperative reasons; zones updated March 12 2026, security page September 15 2026.",
+      "reference": "turn939231570view4",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "ae41cb48eff17372dc83b7e5aeb195aa1bd3a585a98d619fde35188c0cfeafa5",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "FR_security": {
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+      "status": "body_read",
+      "evidence": "DRC security page: red zones formally discouraged and orange zones discouraged except imperative reasons; zones updated March 12 2026, security page September 15 2026.",
+      "reference": "turn939231570view4",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "ae41cb48eff17372dc83b7e5aeb195aa1bd3a585a98d619fde35188c0cfeafa5",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "ES": {
+      "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+      "status": "blocked",
+      "evidence": "Configured registry unavailable; exact destination retrieval timed out this run, previous verified body dated Jan 1 current / Aug 18 updated retained by audit reference; no explicit grade.",
+      "reference": "turn939231570view5",
+      "checked_at": "2027-01-01T18:53:58+00:00"
+    },
+    "PT": {
+      "url": "https://portaldascomunidades.mne.gov.pt/pt/conselhos-aos-viajantes",
+      "status": "blocked",
+      "evidence": "Configured registry unavailable; direct HTTPS returned HTTP 503, no destination-specific grade.",
+      "reference": "turn939231570view6",
+      "checked_at": "2027-01-01T18:53:58+00:00"
+    },
+    "CN": {
+      "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+      "status": "body_read",
+      "evidence": "Official article quotes WHO epidemic risk assessment as 极高风险; published 2026-05-29 14:17, assessment May 22; avoid nonessential travel.",
+      "reference": "turn939231570view7",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "3cc72ebf65d635e1c405834d938b227a90b25b4429fd4c2899449211a9d07861",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "HK": {
+      "url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
+      "status": "body_read",
+      "evidence": "Country-specific page red OTA icon and announcement both verified: May 21 2026 red OTA.",
+      "additional_references": [
+        "turn286649494view0",
+        "turn881257183view3"
+      ],
+      "reference": "turn864579823view0",
+      "red_icon_reference": "turn738900850view6",
+      "response_bytes_sha256": "27621a836c295a49ad3b7e1109e63d4080c2a1df2a43436595a180320dc3c059",
+      "response_bytes": 76178,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "a609824350d21800ed19cc4a9d05c7638c72eccdb5fbb4b6fc527c0743112ee7",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "MO": {
+      "url": "https://ep.macaotourism.gov.mo/travelAlert/travelalert.php?country_code=CD&lang=en",
+      "status": "metadata_only",
+      "evidence": "Official registry lists dated reminders; newest notice click failed; no grade verified.",
+      "reference": "turn864579823view1",
+      "response_bytes_sha256": "4c332b45d4e1d13ec79243cd29c15f9f57e51efa92db3168f6d4eca9a9e7965f",
+      "response_bytes": 8452,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00"
+    },
+    "TW": {
+      "url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
+      "status": "body_read",
+      "evidence": "DRC 第四級：紅色儘速離境; BOCA combined publication/update date August 31 2026.",
+      "reference": "turn864579823view2",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "23c96d98bfff25200695139b56700a1473c3f0014ca09deb87c707b26049c253",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "JP": {
+      "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
+      "status": "body_read",
+      "evidence": "Regional danger levels 1–4, April 8 2026; distinct infection-related advice.",
+      "reference": "turn864579823view3",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "df00488ea61cb6d5e4601b3587a94506915a77ef86c3fa855e0e8ee3bea66d55",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "KR": {
+      "url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
+      "status": "body_read",
+      "evidence": "Regional travel warnings on destination page; separate official notices confirm special alert and prohibition renewal to July 31 2027.",
+      "reference": "turn864579823view4",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "b62b3c653d0e57d0a5be1b93e91a82c4b12f13e764f97ae505bfe0c6c2f2106b",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "TH": {
+      "url": "https://www.mfa.go.th/",
+      "status": "metadata_only",
+      "evidence": "Ministry registry; destination-specific consular notice reviewed separately, no grade.",
+      "reference": "turn864579823view5",
+      "checked_at": "2027-01-01T18:53:58+00:00"
+    },
+    "MY": {
+      "url": "https://www.kln.gov.my/",
+      "status": "metadata_only",
+      "evidence": "Ministry registry; separately dated 2019 destination advisory, no official grade.",
+      "reference": "turn864579823view6",
+      "checked_at": "2027-01-01T18:53:58+00:00"
+    },
+    "SG": {
+      "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
+      "status": "body_read",
+      "evidence": "Date May 25 2026; defer all non-essential travel to DRC.",
+      "reference": "turn864579823view7",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "d5c81d31afb0ea13cf8fe96eb1bf7d389330e7e141016edfe7a125c7521435da",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "CDC": {
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "status": "body_read",
+      "evidence": "DRC confirmed 14,141 cases, 7,139 deaths, zero probable; data as of Dec 27, page updated Dec 29; all-country totals excluded.",
+      "reference": "turn824667046view0",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "5cd38c8299c22aa3ecef0772caa5101de5968f838afec1643a186a85d9484c55",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "ECDC": {
+      "url": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+      "status": "body_read",
+      "evidence": "As of Dec 22 DRC 13,759 confirmed cases and 6,917 deaths; data through Dec 21; next update Jan 7.",
+      "reference": "turn824667046view1",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "ffcd527497a1850f2b671b7aaa190d82df3d5efd2879d68692ddf9476d7787f4",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "WHO": {
+      "url": "https://www.who.int/emergencies/alert-and-response",
+      "status": "body_read",
+      "evidence": "WHO daily table dated Dec 22 data through Dec 20: 13,709 confirmed cases and 6,879 deaths.",
+      "reference": "turn824667046view2",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "0c2c4588b42905f21f789909070294511beb45942e17ecb6ae39c8ca7f6d9581",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "DON": {
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+      "status": "body_read",
+      "evidence": "WHO DON636 dated Dec 18; data through Dec 15: 13,392 confirmed cases and 6,710 confirmed deaths.",
+      "reference": "turn824667046view3",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "40fc8ed192ec3b9431cb53d59e3c9298b255776a159e77f034ba11cc54bc640d",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "Ministry": {
+      "url": "https://www.sante.gouv.cd/epidemie/ebola-bundibugyo",
+      "status": "body_read",
+      "evidence": "N229 dashboard data through Dec 29: 14,259 confirmed cases, 7,239 confirmed deaths, 4,020 recovered; geographic detail 3 cases fewer; now PDF separately retrieved.",
+      "reference": "turn824667046view5",
+      "response_bytes_sha256": "532744e3202afe4f97830138962e75b2d52034b454bf27f2bdfde5c01010a6a1",
+      "response_bytes": 1436281,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "04011f0d00ad7b9e72247793f1898ff7779b25dfa0d81c329f798d78e47aec2a",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "MinistryRegistry": {
+      "url": "https://www.sante.gouv.cd/documents/sitreps",
+      "status": "body_read",
+      "evidence": "130 records, newest listed N229 (Dec 29 data); N228 and N229 PDFs read; new INSP N230 official PDF separately retrieved.",
+      "reference": "turn824667046view4",
+      "response_bytes_sha256": "472128ab9c0e29750e9cc7fbabc413c62707dadc5e76c36c7518e64fd95c0f84",
+      "response_bytes": 108720,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "014197f4287f005bfbaf013ab282371d9e7ebd3da6a0535c6da3880f809f5f54",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "INSP_registry": {
+      "url": "https://insp.cd/sitrep/",
+      "status": "blocked",
+      "evidence": "Registry unavailable by web retrieval; INSP N227, N228, N229 and N230 official direct PDFs independently retrieved. Search for N231 yielded no verified report.",
+      "reference": "turn824667046view6",
+      "checked_at": "2027-01-01T18:53:58+00:00"
+    },
+    "N227I": {
+      "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N227_27-12-2026_VF.pdf",
+      "status": "official_pdf_body_read",
+      "evidence": "Data Dec 27, published Dec 28, 14,141 confirmed cases, 7,139 deaths, 59 new cases, 26 new deaths; Ministry N227 previously 14,140 cases.",
+      "reference": "turn824667046view7",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "047eaf54dfdb8209dbba0d156f27f007a5e942607fad18cbb73a7349c16c7689",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "AfricaCDCRegistry": {
+      "url": "https://africacdc.org/bundibugyo-virus-disease-bvd-ebola-outbreak/",
+      "status": "metadata_only",
+      "evidence": "Official BVD outbreak registry inspected; no newer comparable DRC report verified.",
+      "reference": "turn391657465view0",
+      "checked_at": "2027-01-01T18:53:58+00:00"
+    },
+    "NICD": {
+      "url": "https://www.nicd.ac.za/bundibugyo-virus-disease-updates/",
+      "status": "body_read",
+      "evidence": "Official NICD DRC update: data through Dec 22, 13,828 confirmed cases, 6,955 deaths, 3,908 recovered; newer comparable data not verified.",
+      "reference": "turn391657465view1",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "0647c42e6d44728cb80dda7f98cd2b50d470b2cd16260d649cb80a72626bdf4d",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "IOM32": {
+      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-32-14-20-december-2026",
+      "status": "body_read",
+      "evidence": "Dec 29 publication covering Dec 14–20; 231 DRC operational alerts, 50 validated and referred; 75 cumulative cases detected through IOM-supported surveillance, not national incidence.",
+      "reference": "turn391657465view2",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "0e2b4cd463f2c2b24cddd6ff1a627957dff54c4874dc63e65dba662b3bdf7725",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "IMC29": {
+      "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026",
+      "status": "body_read",
+      "evidence": "Dec 29 report states Dec 27 DRC 14,001 confirmed cases and 7,066 deaths; conflicts with CDC and INSP same data date.",
+      "reference": "turn391657465view3",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "bd3fb87b3ec3a767f4e8734d47768dee1f3df90efdfc3921782eaf60548d6122",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "WHOafro": {
+      "url": "https://www.afro.who.int/health-topics/ebola-disease/outbreak-drc-26",
+      "status": "body_read",
+      "evidence": "Official WHO Africa outbreak page reviewed; no newer comparable national count verified.",
+      "reference": "turn391657465view4",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "4486582e7e05f071f6042339c4e74c9bfa832129ff2f82236b661fc636e4b912",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "research": {
+      "url": "https://www.who.int/news/item/04-11-2026-two-new-candidate-vaccines-to-join-ebola-trial-as-treatment-research-advances",
+      "status": "body_read",
+      "evidence": "Nov 4 WHO trial update: candidate vaccines and therapeutic research, no new approval established.",
+      "reference": "turn391657465view5",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "b99e9862ec3e268ef971804eeb7077871a3acdd1048cb1f10d627dc9af0061ba",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "WHOsituation": {
+      "url": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026?hl=en-US",
+      "status": "body_read",
+      "evidence": "WHO situation page reviewed for newer guidance/report; latest Ervebo guidance dated Dec 29.",
+      "reference": "turn391657465view6",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "e26a056a348f390c98eca90f2f79a9e263e45da1a98d87d72950753020483d2e",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "WHOnew": {
+      "url": "https://www.who.int/westernpacific/publications/i/item/B10003",
+      "status": "body_read",
+      "evidence": "WHO December 29 Ervebo guidance, SAGE review Dec 15; insufficient evidence for programmatic BVD use; research emphasis.",
+      "reference": "turn391657465view7",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "b2ea9dfa2931b9914f071b417033eea0e3f14bed9e583aecdbdb7b4b6fdad1b6",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "history": {
+      "url": "https://www.cdc.gov/ebola/outbreaks/index.html",
+      "status": "body_read",
+      "evidence": "Current CDC history reviewed; no verified historical event change.",
+      "reference": "turn391657465view8",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "0ed43c0e4960aa253a2c8544dedd9f1e0afba8168aeb24c0e3288697145cedc2",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "attestation": {
+      "url": "https://www.cdc.gov/port-health/legal-authorities/attestation-order.html",
+      "status": "body_read",
+      "evidence": "CDC attestation page links corrected December 17 renewal; no new change verified.",
+      "reference": "turn391657465view9",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "7f3bbffc32d21cfa3d9bb571934110294272d15d0bc709a2c22bca8fd4315acf",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "renewal": {
+      "url": "https://www.cdc.gov/port-health/media/pdfs/2026/12/CDC-Ebola-Attestation-Order_17December2026signed2.pdf",
+      "status": "official_pdf_body_read",
+      "evidence": "Corrected signed renewal: expires March 18 2027 or earlier rescission/modification; 21-day DRC declaration; effective Dec 18 2026 23:59 EST.",
+      "additional_reference": "turn286649494view3",
+      "reference": "turn386003063view8",
+      "response_bytes_sha256": "5826bf26e993f82ade4802de23337672807bf1cb23742348d0945fae82dc42c4",
+      "response_bytes": 329374,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "541ebbc6d9a4713782d4047c090ab150d80b227dc5e57dae36c65b04928b160d",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "FR_dest": {
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/dernieres-minutes-et-alertes",
+      "status": "body_read",
+      "evidence": "Official destination alert for Bukavu/Uvira dated Dec 24; separate from regional designation.",
+      "reference": "turn386003063view0",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "dbe431b9fdc59b5012e0b16c907d89a856ce355bb74a942f202f6c86ccd6f2fc",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "ES_dest": {
+      "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Republica-Democratica-del-Congo",
+      "status": "blocked",
+      "evidence": "Official destination web retrieval failed and direct HTTPS timed out on this run. Prior successful retrieval in immediately previous audit preserved.",
+      "reference": "turn386003063view1",
+      "checked_at": "2027-01-01T18:53:58+00:00"
+    },
+    "HK_release": {
+      "url": "https://www.info.gov.hk/gia/general/202605/21/P2026052100829.htm",
+      "status": "body_read",
+      "evidence": "May 21 2026 official announcement expressly issued Red OTA for DRC.",
+      "reference": "turn386003063view2",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "705b6f9f8b8f96fccdd488dfef855a5326eaccdf73c1cac417ac6f8b7853e5dd",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "KRnotice": {
+      "url": "https://www.0404.go.kr/bbs/safetyNtc/1297253/detail2?ntnCd=215",
+      "status": "body_read",
+      "evidence": "Official current notice reviewed; geographic warnings retained.",
+      "reference": "turn386003063view3",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "7cb1cb28cada4db1934d73d3453e081f18d9c7ce562ac3b4cf502cefdcf798c1",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "KR_adjustment": {
+      "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048708/detail",
+      "status": "body_read",
+      "evidence": "Official adjustment notice confirms applicable prohibition period through July 31 2027.",
+      "reference": "turn386003063view4",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "f24baf548a3fa9a3de8fd54457da07b38df93badac0c59cd4d461f893ba099fd",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "KR_special": {
+      "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048694/detail",
+      "status": "body_read",
+      "evidence": "Official special alert notice reviewed; regional applicability retained.",
+      "reference": "turn386003063view5",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "1e1144200be3c57017e2cefc6cc11bb53b3f224814fc3b35e4369cdc3dcfb3a6",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "TH_dest": {
+      "url": "https://consular.mfa.go.th/th/content/22-5-69-001",
+      "status": "body_read",
+      "evidence": "May 22 2026 official notice advises avoiding nonessential travel to affected areas; no official grade.",
+      "reference": "turn386003063view6",
+      "response_bytes_sha256": "40168f218de0fe35f9687eb20fee39390c76e77c4f6f89ebd258735f33664ff4",
+      "response_bytes": 120889,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "192d87dc837dfc1d980a63d408d5fbccb2378690874d365b5e9bfe259d8a592c",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "MY_dest": {
+      "url": "https://www.kln.gov.my/web/guest/post/travel-advisory-for-malaysians-visiting-countries-affected-by-ebola-viral-disease-evd-",
+      "status": "body_read",
+      "evidence": "Official notice signed May 27 2019; no official alert grade.",
+      "reference": "turn386003063view7",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "305f07d5f498e7b2109b08aaaa094ea35b26dbe0eb410e7c7509e5cfb7b21df3",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "MO_notice": {
+      "url": "https://ep.macaotourism.gov.mo/travelAlert/travelalert.php?country_code=CD&lang=en",
+      "status": "blocked",
+      "evidence": "Most recent linked Nov 26 reminder target returned HTTP 403, no explicit grade verified.",
+      "reference": "turn738900850view7",
+      "checked_at": "2027-01-01T18:53:58+00:00"
+    },
+    "N228M": {
+      "url": "https://administration.sante.gouv.cd/wp-content/uploads/2027/01/SitRep_MVEBDB_228_28_12_2026.pdf",
+      "status": "official_pdf_body_read",
+      "evidence": "N228, data Dec 28, published Dec 29; 14,195 confirmed cases, 7,184 confirmed deaths; 55 new cases and 43 new deaths. Cumulative totals consistent; narrative inconsistently says no new health zone then identifies Kamango.",
+      "reference": "turn420161169view3",
+      "response_bytes_sha256": "4a71fddb08900251b13beb4228baae693e026515d578451e5b7a91bc7692cfcd",
+      "response_bytes": 750707,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "8df474a7f5a2b0139842d30d9eb29741f767dcf27c9e945057f369eb172f6ad8",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "N229M": {
+      "url": "https://administration.sante.gouv.cd/wp-content/uploads/2027/01/SitRep_MVEBDB_229_29_12_2026_Update.pdf",
+      "status": "official_pdf_body_read",
+      "evidence": "N229, data Dec 29, published Dec 30; narrative and provincial total 14,259 confirmed cases, summary card and health-zone total 14,256; 7,239 confirmed deaths. 61 new cases, 34 new deaths; 4,020 recovered; 70 health zones. Difference of 3 remains within same report.",
+      "reference": "turn738900850view3",
+      "response_bytes_sha256": "bea667c16a44f1e994424733937b4adc298b3394b6179661135c1c28d39ba3ca",
+      "response_bytes": 1443359,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "8c916f998d94d3a4cc2f3de527d7c06fe02a7d2a4f78f57ef4db36012783526e",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "ReliefWeb24": {
+      "url": "https://reliefweb.int/report/democratic-republic-congo/situation-update-2026-ebola-outbreak-caused-bundibugyo-virus-24-dec-2026",
+      "status": "prior_evidence_only",
+      "evidence": "Repost metadata read; attachment not retrieved this run.",
+      "prior_status": "metadata_only",
+      "prior_audit": "data/audits/2027-01-01T1248Z.json"
+    },
+    "WHOnewPDF": {
+      "url": "https://cdn.who.int/media/docs/default-source/immunization/ebola/sage-recs_ervebo_bvd_20dec2026_24dec2026.pdf",
+      "status": "official_pdf_body_read",
+      "additional_reference": "turn569722049view1",
+      "evidence": "Direct PDF body reread, dated December 24, landing page December 29. SAGE reviewed December 15; insufficient evidence for programmatic use of Ervebo against BVD, use only in research protocols; separate Zaire EVD preventive vaccination context.",
+      "prior_status": "official_pdf_body_read",
+      "response_bytes_sha256": "c7b321f4b8424a5211f6941d3b031a00d0d49dfddd52946e1be497d9db69103f",
+      "response_bytes": 376914,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "402e0f418ea53724d5ddaedb2f7ae65321926371b9240eef0f231c75dc51b5ce",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "TUMAINI": {
+      "url": "https://cdn.who.int/media/docs/default-source/consultation-rdb/4-tumaini_filocorc14dec26.pdf",
+      "status": "prior_evidence_only",
+      "evidence": "Prior slide deck retained; not re-read this audit. New WHO technical guidance supplies newer enrollment context.",
+      "prior_status": "prior_evidence_only",
+      "prior_audit": "data/audits/2027-01-01T1248Z.json"
+    },
+    "EMA": {
+      "url": "https://cdn.who.int/media/docs/default-source/consultation-rdb/7-post-trial-access_filocorc14dec26.pdf",
+      "status": "prior_evidence_only",
+      "evidence": "Prior post-trial access evidence retained; no new approval verified from current WHO technical guidance.",
+      "prior_status": "prior_evidence_only",
+      "prior_audit": "data/audits/2027-01-01T1248Z.json"
+    },
+    "ReliefWeb24PDF": {
+      "url": "https://reliefweb.int/attachments/67243b22-b6c0-47c1-92e2-2f6a50547e6d/Daily_Update_of_BVD_Dec24_2026.pdf",
+      "status": "prior_evidence_only",
+      "evidence": "Prior audit retained; current registry and situation report sources reviewed separately.",
+      "prior_status": "prior_evidence_only",
+      "prior_audit": "data/audits/2027-01-01T1248Z.json"
+    },
+    "N227M": {
+      "url": "https://administration.sante.gouv.cd/wp-content/uploads/2026/12/SitRep_MVEBDB_227_27_12_2026.pdf",
+      "status": "official_pdf_body_read",
+      "evidence": "Ministry N227, Dec 27 data: 14,140 confirmed cases, 7,139 deaths, 3,986 recovered; INSP N227 instead 14,141 and 3,963 recovered; same death count.",
+      "prior_status": "prior_evidence_only",
+      "reference": "turn420161169view4",
+      "response_bytes_sha256": "93f672038540ecf421c4a08c6ae147af946020e00f55c8c7ea307705ef1ac458",
+      "response_bytes": 765629,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "57e8242a7f7e347f8a3e6e297897e4be2158b2f7c93a8e502b591e058778ea8b",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "AfricaCDC": {
+      "url": "https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-24-2026/",
+      "status": "prior_evidence_only",
+      "evidence": "Prior audit retained; current registry and situation report sources reviewed separately.",
+      "prior_status": "prior_evidence_only",
+      "prior_audit": "data/audits/2027-01-01T1248Z.json"
+    },
+    "ReliefWeb": {
+      "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-ebola-bundibugyo-outbreak-update-ndeg23",
+      "status": "prior_evidence_only",
+      "evidence": "Prior audit retained; current registry and situation report sources reviewed separately.",
+      "prior_status": "prior_evidence_only",
+      "prior_audit": "data/audits/2027-01-01T1248Z.json"
+    },
+    "N228I": {
+      "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N228_28-12-2026_VF.pdf",
+      "status": "official_pdf_body_read",
+      "reference": "turn738900850view0",
+      "evidence": "Data Dec 28; published Dec 29. Summary, province and health-zone totals 14,195 confirmed cases; narrative 14,196; deaths 7,184 throughout. 55 new confirmed cases, 43 deaths; 3,982 recovered. One-case inconsistency within INSP report.",
+      "response_bytes_sha256": "62f3c3de0d3e3839506b7bb8f60532d7095d4c51b14a2426ecf607ac69f9a70f",
+      "response_bytes": 533694,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "f1bfdde6df6eb6181111870aed1f4c22ce81b465e525406614c1f18fcd03442a",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "N229I": {
+      "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N229_29-12-2026_VF.pdf",
+      "status": "official_pdf_body_read",
+      "reference": "turn738900850view1",
+      "evidence": "Data Dec 29; published Dec 30. Summary, narrative, provincial and health-zone totals 14,259 confirmed cases and 7,239 deaths; recovered 3,999; 61 new cases and 34 new deaths. Ministry alternate edition summary/zone total 14,256, recovered 4,020.",
+      "response_bytes_sha256": "fe64667a4ff461eaa40cb1b7e70e0f416893f1256d944f4ade23d05c61ffb43f",
+      "response_bytes": 532840,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "eb335a0eda2f224c8e62e8146bd0bd8bfd4b43727a4a3b9f41b2bf10fd40fd31",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    },
+    "N230I": {
+      "url": "https://insp.cd/wp-content/uploads/2026/12/SitRep_N230_30-12-2026_VF.pdf",
+      "status": "official_pdf_body_read",
+      "reference": "turn738900850view2",
+      "evidence": "Data Dec 30; published Dec 31. Summary, narrative, provincial and health-zone totals agree: 14,324 confirmed cases, 7,270 deaths; 4,016 recovered; 65 new confirmed cases, 31 new confirmed deaths (19 community, 12 treatment centres); 8 provinces, 70 health zones, CFR 50.8%; Tshopo harmonization ongoing.",
+      "response_bytes_sha256": "2327bce827ba76067c0ebecb6a399db831767a7a73d565ceddc125244efa9188",
+      "response_bytes": 533292,
+      "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+      "checked_at": "2027-01-01T18:53:58+00:00",
+      "sha256": "4ee071e60666efa173aa4f5d8f6bb8726876a63819019c8b97baf806f7a11e40",
+      "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+    }
+  },
+  "advisories": {
+    "checked_at": "2027-01-01T18:53:58+00:00",
+    "audit_path": "data/audits/2027-01-01T1853Z.json",
+    "verified": [
+      "US",
+      "GB",
+      "AU",
+      "CA",
+      "FR",
+      "CN",
+      "HK",
+      "TW",
+      "JP",
+      "KR",
+      "SG"
+    ],
+    "pending": [
+      "ES",
+      "PT",
+      "MO",
+      "TH",
+      "MY"
+    ],
+    "blocked": {
+      "ES": "Configured registry unavailable; current exact destination direct request timed out; prior verified Jan 1 body (Aug 18 update) retained, no explicit grade.",
+      "PT": "Configured registry retrieval failed; no verified destination classification.",
+      "MO": "Official registry reread, latest 26 November reminder target inaccessible; no explicit grade."
+    },
+    "material_changes": [],
+    "recovered": [
+      "AU official destination body verified through web after local adapter timeout",
+      "US official destination body verified despite previous Actions adapter HTTP 403"
+    ],
+    "evidence": {
+      "US": {
+        "record": {
+          "level": "Level 4 - Do not travel",
+          "normalized": "Very high",
+          "source_published_at": "2026-07-15",
+          "source_updated_at": "2026-09-17",
+          "source_date_kind": "separate",
+          "source_language": "en",
+          "evidence": "Level 4 - Do not travel"
+        },
+        "retrieval": {
+          "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
+          "status": "body_read",
+          "evidence": "DRC Level 4 - Do not travel; advisory issued July 15 2026; separate travel guidance issued September 17 2026.",
+          "reference": "turn939231570view0",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "c44986332bfece193f60d65502e90045fa7719213501f8a026faea3566a46e5a",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "GB": {
+        "record": {
+          "level": "Against all travel / all but essential travel to parts of DRC",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": "2026-10-08",
+          "source_date_kind": "updated",
+          "source_language": "en",
+          "evidence": "FCDO regional warnings apply."
+        },
+        "retrieval": {
+          "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
+          "status": "body_read",
+          "evidence": "Regional recommendations against all travel and all but essential travel; official update October 8 2026.",
+          "reference": "turn939231570view1",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "af34109e99ae5f280df82a637670f20100cd6d4e93e400724a1dbb5dfb026635",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "AU": {
+        "record": {
+          "level": "Do not travel",
+          "normalized": "Very high",
+          "source_published_at": null,
+          "source_updated_at": "2026-12-05",
+          "source_date_kind": "updated",
+          "source_language": "en",
+          "evidence": "Do not travel"
+        },
+        "retrieval": {
+          "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
+          "status": "body_read",
+          "evidence": "Overall DRC advice Do not travel; December 5 2026 update.",
+          "reference": "turn939231570view2",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "2a71345c5d38a771c570813f775e0fcd766d88311018384611c0ed4ab0dea2d4",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "CA": {
+        "record": {
+          "level": "AVOID ALL TRAVEL",
+          "normalized": "Very high",
+          "source_published_at": null,
+          "source_updated_at": "2026-11-27",
+          "source_date_kind": "updated",
+          "source_language": "en",
+          "evidence": "AVOID ALL TRAVEL"
+        },
+        "retrieval": {
+          "url": "https://travel.gc.ca/destinations/congo-kinshasa",
+          "status": "body_read",
+          "evidence": "Avoid all travel; November 27 2026 official last update. Destination body read.",
+          "reference": "turn939231570view3",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "eeca339d86c56b366212cc6c1a165d5cf5cc8d3534011393c02f7fd3a3030395",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "FR": {
+        "record": {
+          "level": "Zones formellement déconseillées (rouge : régions de l’Est, parcs et zones désignés, Tanganyika, Kwilu, Kwango, Kwamouth) / Zones déconseillées sauf raison impérative (orange : reste du pays)",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": "2026-03-12",
+          "source_date_kind": "updated",
+          "source_language": "fr",
+          "evidence": "Zones formellement déconseillées (en rouge) / Zones déconseillées sauf raison impérative (en orange)",
+          "registry_url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/",
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+          "source_page_updated_at": "2026-09-15",
+          "regional_scope": "Red: eastern regions including Goma and Bukavu, Virunga, Kahuzi-Biega, Garamba, Tanganyika, Kwilu and Kwango, Kwamouth/Bandundu and named southern Mai-Ndombe border and adjacent areas. Orange: rest of DRC. See official map for boundaries; tourist travel discouraged throughout. No nationwide uniform risk grade."
+        },
+        "retrieval": {
+          "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
+          "status": "body_read",
+          "evidence": "DRC security page: red zones formally discouraged and orange zones discouraged except imperative reasons; zones updated March 12 2026, security page September 15 2026.",
+          "reference": "turn939231570view4",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "ae41cb48eff17372dc83b7e5aeb195aa1bd3a585a98d619fde35188c0cfeafa5",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "CN": {
+        "record": {
+          "level": "极高风险",
+          "normalized": "Very high",
+          "source_published_at": "2026-05-29",
+          "source_updated_at": null,
+          "source_date_kind": "published",
+          "source_language": "zh-Hans",
+          "evidence": "疫情风险等级：极高风险"
+        },
+        "retrieval": {
+          "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
+          "status": "body_read",
+          "evidence": "Official article quotes WHO epidemic risk assessment as 极高风险; published 2026-05-29 14:17, assessment May 22; avoid nonessential travel.",
+          "reference": "turn939231570view7",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "3cc72ebf65d635e1c405834d938b227a90b25b4429fd4c2899449211a9d07861",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "HK": {
+        "record": {
+          "level": "Red Outbound Travel Alert",
+          "normalized": "High",
+          "source_published_at": "2026-05-21",
+          "source_updated_at": null,
+          "source_date_kind": "published",
+          "source_language": "en",
+          "evidence": "Red Outbound Travel Alert (OTA); avoid non-essential travel to the Democratic Republic of the Congo."
+        },
+        "retrieval": {
+          "url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
+          "status": "body_read",
+          "evidence": "Country-specific page red OTA icon and announcement both verified: May 21 2026 red OTA.",
+          "additional_references": [
+            "turn286649494view0",
+            "turn881257183view3"
+          ],
+          "reference": "turn864579823view0",
+          "red_icon_reference": "turn738900850view6",
+          "response_bytes_sha256": "27621a836c295a49ad3b7e1109e63d4080c2a1df2a43436595a180320dc3c059",
+          "response_bytes": 76178,
+          "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "a609824350d21800ed19cc4a9d05c7638c72eccdb5fbb4b6fc527c0743112ee7",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "TW": {
+        "record": {
+          "level": "第四級：紅色儘速離境",
+          "normalized": "Very high",
+          "source_published_at": null,
+          "source_updated_at": "2026-08-31",
+          "source_date_kind": "published_or_updated",
+          "source_language": "zh-Hant",
+          "evidence": "第四級：紅色儘速離境"
+        },
+        "retrieval": {
+          "url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
+          "status": "body_read",
+          "evidence": "DRC 第四級：紅色儘速離境; BOCA combined publication/update date August 31 2026.",
+          "reference": "turn864579823view2",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "23c96d98bfff25200695139b56700a1473c3f0014ca09deb87c707b26049c253",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "JP": {
+        "record": {
+          "level": "レベル４：退避勧告／レベル３：渡航中止勧告／レベル２：不要不急の渡航中止／レベル１：十分注意（地域別）",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": "2026-04-08",
+          "source_date_kind": "updated",
+          "source_language": "ja",
+          "evidence": "地域別の危険情報"
+        },
+        "retrieval": {
+          "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
+          "status": "body_read",
+          "evidence": "Regional danger levels 1–4, April 8 2026; distinct infection-related advice.",
+          "reference": "turn864579823view3",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "df00488ea61cb6d5e4601b3587a94506915a77ef86c3fa855e0e8ee3bea66d55",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "KR": {
+        "record": {
+          "level": "4단계 여행금지(북키부·남키부·이투리주, 2027-07-31까지) / 3단계 출국권고(중앙아프리카공화국 국경 50km 이내 및 지정 8개 주) / 특별여행주의보(3·4단계 지정 지역 외)",
+          "normalized": "Region-dependent",
+          "source_published_at": null,
+          "source_updated_at": null,
+          "source_date_kind": "unavailable",
+          "source_language": "ko",
+          "evidence": "출국권고 / 여행금지 / 특별여행주의보 — 3,4단계 지정 지역을 제외한 지역",
+          "regional_scope": "Level 4: North Kivu, South Kivu, Ituri until 2027-07-31. Level 3: CAR border within 50 km; Bas-Uele, Haut-Uele, Maniema, Kasai, Kasai Central, Kasai Oriental, Tanganyika, Haut-Lomami. Special advisory: areas outside levels 3 and 4. No nationwide uniform risk grade.",
+          "regional_source_dates": {
+            "level4_notice_published_at": "2026-12-23",
+            "level4_extension_until": "2027-07-31",
+            "regular_adjustment_published_at": "2026-12-22",
+            "regular_adjustment_effective_at": "2026-12-23",
+            "special_advisory_extension_published_at": "2026-12-02"
+          },
+          "regional_notice_urls": [
+            "https://www.0404.go.kr/bbs/safetyNtc/1297253/detail2?ntnCd=215",
+            "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048708/detail",
+            "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048694/detail"
+          ]
+        },
+        "retrieval": {
+          "url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
+          "status": "body_read",
+          "evidence": "Regional travel warnings on destination page; separate official notices confirm special alert and prohibition renewal to July 31 2027.",
+          "reference": "turn864579823view4",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "b62b3c653d0e57d0a5be1b93e91a82c4b12f13e764f97ae505bfe0c6c2f2106b",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      },
+      "SG": {
+        "record": {
+          "level": "Defer all non-essential travel to the DRC",
+          "normalized": "High",
+          "source_published_at": "2026-05-25",
+          "source_updated_at": null,
+          "source_date_kind": "published",
+          "source_language": "en",
+          "evidence": "Defer all non-essential travel to the DRC"
+        },
+        "retrieval": {
+          "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
+          "status": "body_read",
+          "evidence": "Date May 25 2026; defer all non-essential travel to DRC.",
+          "reference": "turn864579823view7",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "d5c81d31afb0ea13cf8fe96eb1bf7d389330e7e141016edfe7a125c7521435da",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
+        }
+      }
+    },
+    "pending_content_blockers": {
+      "ES": "Configured registry unavailable; current exact destination direct request timed out; prior verified Jan 1 body (Aug 18 update) retained, no explicit grade.",
+      "PT": "Configured registry retrieval failed; no verified destination classification.",
+      "MO": "Official registry reread, latest 26 November reminder target inaccessible; no explicit grade.",
+      "TH": "Exact consular body retrieved directly, dated 22 May 2026, no explicit grade.",
+      "MY": "Destination notice body dated May 27 2019; page header July 7 2026 is not the signed advice date. Health precautions; no official alert grade."
+    }
+  },
+  "validation": {
+    "schema": true,
+    "counts_promotion_rejected": true,
+    "unrelated_fields_exact": true,
+    "markup_safe": true,
+    "official_DRC_excerpt_parser_reproduced": true,
+    "repo_source_hash_verification": 37,
+    "python_unit_tests_passed": 24,
+    "node_tests_passed": 5,
+    "javascript_syntax_and_static_build_passed": true,
+    "local_counts_collector_exit": 1,
+    "local_advisory_collector_exit": 1,
+    "local_advisory_blocked": {
+      "AU": "timeout; manually verified via official web body"
+    },
+    "mismatch_fixture_preserved_canonical_bytes": true
+  },
+  "publication_baseline": {
+    "base_revision": "db0ebddbf693b829",
+    "prior_publication_receipt": "data/audits/2027-01-01T1248Z.json",
+    "direct_safari": "Prior owner-reported TLS unresolved; independent entrance previously verified by owner."
+  }
+}

@@ -446,8 +446,8 @@
     }
   },
   "cloud_current_review": {
-    "checked_at": "2027-01-01T12:48:30+00:00",
-    "audit_path": "data/audits/2027-01-01T1248Z.json",
+    "checked_at": "2027-01-01T18:53:58+00:00",
+    "audit_path": "data/audits/2027-01-01T1853Z.json",
     "verified": [
       "US",
       "GB",
@@ -469,13 +469,14 @@
       "MY"
     ],
     "blocked": {
+      "ES": "Configured registry unavailable; current exact destination direct request timed out; prior verified Jan 1 body (Aug 18 update) retained, no explicit grade.",
       "PT": "Configured registry retrieval failed; no verified destination classification.",
       "MO": "Official registry reread, latest 26 November reminder target inaccessible; no explicit grade."
     },
     "material_changes": [],
     "recovered": [
-      "AU official body verified despite local automated adapter HTTP 403",
-      "US official body rechecked; local adapter passed; previous automated Action had HTTP 403"
+      "AU official destination body verified through web after local adapter timeout",
+      "US official destination body verified despite previous Actions adapter HTTP 403"
     ],
     "evidence": {
       "US": {
@@ -492,8 +493,8 @@
           "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
           "status": "body_read",
           "evidence": "DRC Level 4 - Do not travel; advisory issued July 15 2026; separate travel guidance issued September 17 2026.",
-          "reference": "turn914247367view0",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn939231570view0",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "c44986332bfece193f60d65502e90045fa7719213501f8a026faea3566a46e5a",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -512,8 +513,8 @@
           "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
           "status": "body_read",
           "evidence": "Regional recommendations against all travel and all but essential travel; official update October 8 2026.",
-          "reference": "turn914247367view1",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn939231570view1",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "af34109e99ae5f280df82a637670f20100cd6d4e93e400724a1dbb5dfb026635",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -532,8 +533,8 @@
           "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
           "status": "body_read",
           "evidence": "Overall DRC advice Do not travel; December 5 2026 update.",
-          "reference": "turn914247367view2",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn939231570view2",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "2a71345c5d38a771c570813f775e0fcd766d88311018384611c0ed4ab0dea2d4",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -551,10 +552,10 @@
         "retrieval": {
           "url": "https://travel.gc.ca/destinations/congo-kinshasa",
           "status": "body_read",
-          "evidence": "Avoid all travel; official last update November 27 2026; destination body read.",
-          "reference": "turn914247367view3",
-          "checked_at": "2027-01-01T12:48:30+00:00",
-          "sha256": "1e799e7f921494ae4d0848bad80ade163695e8542e1c1631ebbe0397fa11c4d7",
+          "evidence": "Avoid all travel; November 27 2026 official last update. Destination body read.",
+          "reference": "turn939231570view3",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "eeca339d86c56b366212cc6c1a165d5cf5cc8d3534011393c02f7fd3a3030395",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
       },
@@ -576,8 +577,8 @@
           "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
           "status": "body_read",
           "evidence": "DRC security page: red zones formally discouraged and orange zones discouraged except imperative reasons; zones updated March 12 2026, security page September 15 2026.",
-          "reference": "turn914247367view4",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn939231570view4",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "ae41cb48eff17372dc83b7e5aeb195aa1bd3a585a98d619fde35188c0cfeafa5",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -596,8 +597,8 @@
           "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
           "status": "body_read",
           "evidence": "Official article quotes WHO epidemic risk assessment as 极高风险; published 2026-05-29 14:17, assessment May 22; avoid nonessential travel.",
-          "reference": "turn914247367view7",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn939231570view7",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "3cc72ebf65d635e1c405834d938b227a90b25b4429fd4c2899449211a9d07861",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -615,14 +616,19 @@
         "retrieval": {
           "url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
           "status": "body_read",
-          "evidence": "Current OTA issued 21 May 2026; live HTML associates current OTA with red.png; explicit red announcement also retrieved. Direct validated HTTPS HTML confirms red.png; official current-icon click also resolves to red.png.",
-          "reference": "turn290416138view0",
-          "checked_at": "2027-01-01T12:48:30+00:00",
-          "sha256": "179748d5698b94bbd0b4722a1bab54eba07142ab21f4677ee1dfab0df60903ab",
-          "hash_scope": "recorded evidence excerpt/summary; not original response bytes",
-          "response_bytes_sha256": "14268091055338f9c67d3e75339cc57edcd524d610a63a72fa6170477ea968ba",
+          "evidence": "Country-specific page red OTA icon and announcement both verified: May 21 2026 red OTA.",
+          "additional_references": [
+            "turn286649494view0",
+            "turn881257183view3"
+          ],
+          "reference": "turn864579823view0",
+          "red_icon_reference": "turn738900850view6",
+          "response_bytes_sha256": "27621a836c295a49ad3b7e1109e63d4080c2a1df2a43436595a180320dc3c059",
           "response_bytes": 76178,
-          "transport": "Direct HTTPS with normal certificate validation; source body inspected"
+          "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+          "checked_at": "2027-01-01T18:53:58+00:00",
+          "sha256": "a609824350d21800ed19cc4a9d05c7638c72eccdb5fbb4b6fc527c0743112ee7",
+          "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
       },
       "TW": {
@@ -639,8 +645,8 @@
           "url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
           "status": "body_read",
           "evidence": "DRC 第四級：紅色儘速離境; BOCA combined publication/update date August 31 2026.",
-          "reference": "turn290416138view2",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn864579823view2",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "23c96d98bfff25200695139b56700a1473c3f0014ca09deb87c707b26049c253",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -659,8 +665,8 @@
           "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
           "status": "body_read",
           "evidence": "Regional danger levels 1–4, April 8 2026; distinct infection-related advice.",
-          "reference": "turn290416138view3",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn864579823view3",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "df00488ea61cb6d5e4601b3587a94506915a77ef86c3fa855e0e8ee3bea66d55",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -692,8 +698,8 @@
           "url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
           "status": "body_read",
           "evidence": "Regional travel warnings on destination page; separate official notices confirm special alert and prohibition renewal to July 31 2027.",
-          "reference": "turn290416138view4",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn864579823view4",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "b62b3c653d0e57d0a5be1b93e91a82c4b12f13e764f97ae505bfe0c6c2f2106b",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
@@ -712,15 +718,15 @@
           "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
           "status": "body_read",
           "evidence": "Date May 25 2026; defer all non-essential travel to DRC.",
-          "reference": "turn290416138view7",
-          "checked_at": "2027-01-01T12:48:30+00:00",
+          "reference": "turn864579823view7",
+          "checked_at": "2027-01-01T18:53:58+00:00",
           "sha256": "d5c81d31afb0ea13cf8fe96eb1bf7d389330e7e141016edfe7a125c7521435da",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
       }
     },
     "pending_content_blockers": {
-      "ES": "Configured registry unavailable; exact destination body retrieved with normal HTTPS, current Jan 1 2027, updated Aug 18 2026; no explicit grade.",
+      "ES": "Configured registry unavailable; current exact destination direct request timed out; prior verified Jan 1 body (Aug 18 update) retained, no explicit grade.",
       "PT": "Configured registry retrieval failed; no verified destination classification.",
       "MO": "Official registry reread, latest 26 November reminder target inaccessible; no explicit grade.",
       "TH": "Exact consular body retrieved directly, dated 22 May 2026, no explicit grade.",
@@ -755,8 +761,8 @@
         "url": "https://travel.state.gov/en/international-travel/travel-advisories/destination.cod.html",
         "status": "body_read",
         "evidence": "DRC Level 4 - Do not travel; advisory issued July 15 2026; separate travel guidance issued September 17 2026.",
-        "reference": "turn914247367view0",
-        "checked_at": "2027-01-01T12:48:30+00:00",
+        "reference": "turn939231570view0",
+        "checked_at": "2027-01-01T18:53:58+00:00",
         "sha256": "c44986332bfece193f60d65502e90045fa7719213501f8a026faea3566a46e5a",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -775,8 +781,8 @@
         "url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
         "status": "body_read",
         "evidence": "Regional recommendations against all travel and all but essential travel; official update October 8 2026.",
-        "reference": "turn914247367view1",
-        "checked_at": "2027-01-01T12:48:30+00:00",
+        "reference": "turn939231570view1",
+        "checked_at": "2027-01-01T18:53:58+00:00",
         "sha256": "af34109e99ae5f280df82a637670f20100cd6d4e93e400724a1dbb5dfb026635",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -795,8 +801,8 @@
         "url": "https://www.smartraveller.gov.au/destinations/africa/democratic-republic-congo",
         "status": "body_read",
         "evidence": "Overall DRC advice Do not travel; December 5 2026 update.",
-        "reference": "turn914247367view2",
-        "checked_at": "2027-01-01T12:48:30+00:00",
+        "reference": "turn939231570view2",
+        "checked_at": "2027-01-01T18:53:58+00:00",
         "sha256": "2a71345c5d38a771c570813f775e0fcd766d88311018384611c0ed4ab0dea2d4",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -814,10 +820,10 @@
       "retrieval": {
         "url": "https://travel.gc.ca/destinations/congo-kinshasa",
         "status": "body_read",
-        "evidence": "Avoid all travel; official last update November 27 2026; destination body read.",
-        "reference": "turn914247367view3",
-        "checked_at": "2027-01-01T12:48:30+00:00",
-        "sha256": "1e799e7f921494ae4d0848bad80ade163695e8542e1c1631ebbe0397fa11c4d7",
+        "evidence": "Avoid all travel; November 27 2026 official last update. Destination body read.",
+        "reference": "turn939231570view3",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "eeca339d86c56b366212cc6c1a165d5cf5cc8d3534011393c02f7fd3a3030395",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
     },
@@ -839,8 +845,8 @@
         "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-democratique-du-congo/conseils-aux-voyageurs-securite",
         "status": "body_read",
         "evidence": "DRC security page: red zones formally discouraged and orange zones discouraged except imperative reasons; zones updated March 12 2026, security page September 15 2026.",
-        "reference": "turn914247367view4",
-        "checked_at": "2027-01-01T12:48:30+00:00",
+        "reference": "turn939231570view4",
+        "checked_at": "2027-01-01T18:53:58+00:00",
         "sha256": "ae41cb48eff17372dc83b7e5aeb195aa1bd3a585a98d619fde35188c0cfeafa5",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -859,8 +865,8 @@
         "url": "https://cs.mfa.gov.cn/zyxx/202607/t20260723_11990742.html",
         "status": "body_read",
         "evidence": "Official article quotes WHO epidemic risk assessment as 极高风险; published 2026-05-29 14:17, assessment May 22; avoid nonessential travel.",
-        "reference": "turn914247367view7",
-        "checked_at": "2027-01-01T12:48:30+00:00",
+        "reference": "turn939231570view7",
+        "checked_at": "2027-01-01T18:53:58+00:00",
         "sha256": "3cc72ebf65d635e1c405834d938b227a90b25b4429fd4c2899449211a9d07861",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -878,14 +884,19 @@
       "retrieval": {
         "url": "https://www.sb.gov.hk/eng/ota/note-Congo.html",
         "status": "body_read",
-        "evidence": "Current OTA issued 21 May 2026; live HTML associates current OTA with red.png; explicit red announcement also retrieved. Direct validated HTTPS HTML confirms red.png; official current-icon click also resolves to red.png.",
-        "reference": "turn290416138view0",
-        "checked_at": "2027-01-01T12:48:30+00:00",
-        "sha256": "179748d5698b94bbd0b4722a1bab54eba07142ab21f4677ee1dfab0df60903ab",
-        "hash_scope": "recorded evidence excerpt/summary; not original response bytes",
-        "response_bytes_sha256": "14268091055338f9c67d3e75339cc57edcd524d610a63a72fa6170477ea968ba",
+        "evidence": "Country-specific page red OTA icon and announcement both verified: May 21 2026 red OTA.",
+        "additional_references": [
+          "turn286649494view0",
+          "turn881257183view3"
+        ],
+        "reference": "turn864579823view0",
+        "red_icon_reference": "turn738900850view6",
+        "response_bytes_sha256": "27621a836c295a49ad3b7e1109e63d4080c2a1df2a43436595a180320dc3c059",
         "response_bytes": 76178,
-        "transport": "Direct HTTPS with normal certificate validation; source body inspected"
+        "transport": "Direct HTTPS with normal certificate validation; source body inspected",
+        "checked_at": "2027-01-01T18:53:58+00:00",
+        "sha256": "a609824350d21800ed19cc4a9d05c7638c72eccdb5fbb4b6fc527c0743112ee7",
+        "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
     },
     "TW": {
@@ -902,8 +913,8 @@
         "url": "https://www.boca.gov.tw/sp-trwa-content-3100-f3f00-1.html",
         "status": "body_read",
         "evidence": "DRC 第四級：紅色儘速離境; BOCA combined publication/update date August 31 2026.",
-        "reference": "turn290416138view2",
-        "checked_at": "2027-01-01T12:48:30+00:00",
+        "reference": "turn864579823view2",
+        "checked_at": "2027-01-01T18:53:58+00:00",
         "sha256": "23c96d98bfff25200695139b56700a1473c3f0014ca09deb87c707b26049c253",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -922,8 +933,8 @@
         "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_103.html",
         "status": "body_read",
         "evidence": "Regional danger levels 1–4, April 8 2026; distinct infection-related advice.",
-        "reference": "turn290416138view3",
-        "checked_at": "2027-01-01T12:48:30+00:00",
+        "reference": "turn864579823view3",
+        "checked_at": "2027-01-01T18:53:58+00:00",
         "sha256": "df00488ea61cb6d5e4601b3587a94506915a77ef86c3fa855e0e8ee3bea66d55",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -955,8 +966,8 @@
         "url": "https://0404.go.kr/ntnSafetyInfo/215/detail",
         "status": "body_read",
         "evidence": "Regional travel warnings on destination page; separate official notices confirm special alert and prohibition renewal to July 31 2027.",
-        "reference": "turn290416138view4",
-        "checked_at": "2027-01-01T12:48:30+00:00",
+        "reference": "turn864579823view4",
+        "checked_at": "2027-01-01T18:53:58+00:00",
         "sha256": "b62b3c653d0e57d0a5be1b93e91a82c4b12f13e764f97ae505bfe0c6c2f2106b",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -975,8 +986,8 @@
         "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/democratic-republic-of-congo/",
         "status": "body_read",
         "evidence": "Date May 25 2026; defer all non-essential travel to DRC.",
-        "reference": "turn290416138view7",
-        "checked_at": "2027-01-01T12:48:30+00:00",
+        "reference": "turn864579823view7",
+        "checked_at": "2027-01-01T18:53:58+00:00",
         "sha256": "d5c81d31afb0ea13cf8fe96eb1bf7d389330e7e141016edfe7a125c7521435da",
         "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
       }
@@ -989,7 +1000,7 @@
     "TH",
     "MY"
   ],
-  "outcome": "Counts blocked; 11 official alert classifications reverified, 5 pending; N228 and N229 official reports reread; previously recorded N229 internal count conflict; no new approval; previous published counts retained",
+  "outcome": "Counts blocked; 11 official alert classifications reverified, 5 pending; new INSP N230 report retrieved; INSP N228 internal conflict and N229 alternate edition documented; no new approval; previous published counts retained",
   "manual_review": {
     "checked_at": "2026-12-23T18:49:16.204451+00:00",
     "AU": {
@@ -1033,9 +1044,9 @@
     "outcome": "AU verified from current official destination body; direct transport failed"
   },
   "cloud_audit": {
-    "checked_at": "2027-01-01T12:48:30+00:00",
-    "audit_path": "data/audits/2027-01-01T1248Z.json",
-    "revision": "db0ebddbf693b829",
-    "previous_audit": "data/audits/2027-01-01T0644Z.json"
+    "checked_at": "2027-01-01T18:53:58+00:00",
+    "audit_path": "data/audits/2027-01-01T1853Z.json",
+    "revision": "d47ce16b9bcdbb7e",
+    "previous_audit": "data/audits/2027-01-01T1248Z.json"
   }
 }
