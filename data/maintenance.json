@@ -5,10 +5,10 @@
   "advisory_status": "blocked",
   "advisory_checked_at": "2027-01-02T06:00:16.428394+00:00",
   "cloud_audit": {
-    "checked_at": "2027-01-02T00:49:00+00:00",
-    "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; N230 reread, no newer comparable official report or changed risk grade verified; previous published counts retained.",
-    "revision": "12576c36daf47a9c",
-    "previous_audit": "data/audits/2027-01-01T1853Z.json",
+    "checked_at": "2027-01-02T06:49:00+00:00",
+    "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; N230 reread and corroborated on official INSP outbreak detail; no newer comparable official report or changed risk grade verified; previous published counts retained.",
+    "revision": "c26297c0e5554e66",
+    "previous_audit": "data/audits/2027-01-02T0049Z.json",
     "counts": {
       "status": "blocked",
       "reason": "CDC/ECDC DRC mismatch; INSP N230 is newer but cannot satisfy CDC/ECDC gate; INSP N228 narrative 14,196 versus tables 14,195, Ministry N229 internal count 14,259 versus 14,256; N227 discrepancy persists. Retain last-good counts.",
@@ -17,10 +17,10 @@
       "as_of": "2026-12-15",
       "verification_checked_at": "2026-12-18T18:54:04.533187+00:00"
     },
-    "audit_path": "data/audits/2027-01-02T0049Z.json",
+    "audit_path": "data/audits/2027-01-02T0649Z.json",
     "advisories": {
-      "checked_at": "2027-01-02T00:49:00+00:00",
-      "audit_path": "data/audits/2027-01-02T0049Z.json",
+      "checked_at": "2027-01-02T06:49:00+00:00",
+      "audit_path": "data/audits/2027-01-02T0649Z.json",
       "verified": [
         "US",
         "GB",
@@ -47,8 +47,7 @@
       },
       "material_changes": [],
       "recovered": [
-        "US official body now verified by current local collector after Actions HTTP 403",
-        "ES destination body recovered; classification still pending; registry remains blocked"
+        "US official body verified after latest Actions HTTP 403; AU manual official body review after local adapter HTTP 403"
       ],
       "registry_blocked": {
         "ES": "Configured registry unavailable; exact destination body recovered via HTTPS, current Jan 2 and updated Aug 18; nonessential travel discouraged, no explicit grade."
@@ -87,8 +86,8 @@
           "url": "https://www.who.int/westernpacific/publications/i/item/B10003",
           "status": "body_read",
           "evidence": "WHO December 29 Ervebo guidance, SAGE review Dec 15; insufficient evidence for programmatic BVD use; research emphasis.",
-          "reference": "turn671114997view7",
-          "checked_at": "2027-01-02T00:49:00+00:00",
+          "checked_at": "2027-01-02T06:49:00+00:00",
+          "reference": "turn685237369view2",
           "sha256": "b2ea9dfa2931b9914f071b417033eea0e3f14bed9e583aecdbdb7b4b6fdad1b6",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         },
@@ -96,7 +95,7 @@
           "url": "https://cdn.who.int/media/docs/default-source/immunization/ebola/sage-recs_ervebo_bvd_20dec2026_24dec2026.pdf",
           "status": "official_pdf_body_read",
           "evidence": "Direct PDF body reread, dated December 24, landing page December 29. SAGE reviewed December 15; insufficient evidence for programmatic use of Ervebo against BVD, use only in research protocols; separate Zaire EVD preventive vaccination context.",
-          "checked_at": "2027-01-02T00:49:00+00:00",
+          "checked_at": "2027-01-02T06:49:00+00:00",
           "response_bytes_sha256": "c7b321f4b8424a5211f6941d3b031a00d0d49dfddd52946e1be497d9db69103f",
           "response_bytes": 376914,
           "transport": "Direct HTTPS with normal certificate validation; body inspected",
@@ -105,164 +104,6 @@
         }
       ],
       "prior_full_pdf_review": "data/audits/2027-01-01T1853Z.json"
-    },
-    "publication_readback": {
-      "checked_at": "2027-01-02T00:50:58Z",
-      "canonical_commit": "c83fe7ddd0c9bd425d3b7d0b3533c0598f17b56d",
-      "revision": "12576c36daf47a9c",
-      "github_canonical_blob_sha": "46fa43ab2b5e34b2964f3435639e848fba3a59f5",
-      "github_commit_files_exact": 5,
-      "github_main_canonical_exact": true,
-      "github_connector_raw_exact": true,
-      "public_raw_https_bytes_exact": true,
-      "Sites": {
-        "https_homepage_rendered": true,
-        "rendered_revision": "12576c36",
-        "figures": [
-          13392,
-          6710
-        ],
-        "advisory_page_rendered": true,
-        "advisory_results": 45,
-        "advisory_rendered_revision": "12576c36",
-        "advisory_verified_time": "2027-01-02T00:49:00+00:00",
-        "loader_present": true,
-        "csp_allows_raw": true,
-        "maintenance_fallback_label": true
-      },
-      "GitHub_Pages": {
-        "https_homepage_rendered": true,
-        "rendered_revision": "12576c36",
-        "figures": [
-          13392,
-          6710
-        ],
-        "advisory_page_rendered": true,
-        "advisory_results": 45,
-        "advisory_rendered_revision": "12576c36",
-        "advisory_verified_time": "2027-01-02T00:49:00+00:00",
-        "loader_present": true,
-        "csp_allows_raw": true,
-        "maintenance_fallback_label": false,
-        "deployment_run": 53225359321,
-        "deployment_conclusion": "success"
-      },
-      "http_tls_checks": [
-        {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
-          "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
-          "http": 200,
-          "bytes": 4945,
-          "tls": "default certificate validation",
-          "loader": true,
-          "allow_raw": true,
-          "csp_present": true,
-          "canonical_url": false,
-          "sha256": "ce33392dad2fefdc038a53bbfe9035380c98abad48dcdc4fc215917f8c34b23e"
-        },
-        {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/advisories.html",
-          "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/advisories",
-          "http": 200,
-          "bytes": 5433,
-          "tls": "default certificate validation",
-          "loader": true,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": false,
-          "sha256": "d67288a9d55941cf5b683871aab1a686689da7cbb8ac285cd559f94ca3677b3b"
-        },
-        {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js",
-          "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js",
-          "http": 200,
-          "bytes": 9277,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": true,
-          "sha256": "a9b5fdbbfa9dd23f9a8ae2d7af73463b4e0876d196f107d2c81387b4ca6da3f9"
-        },
-        {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/advisories.js",
-          "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/advisories.js",
-          "http": 200,
-          "bytes": 7411,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": false,
-          "sha256": "ebc6a6c22e748caff1b9d6e6fa7f5294b237039bc08800ce3f98df99e8e194af"
-        },
-        {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/",
-          "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/",
-          "http": 200,
-          "bytes": 3831,
-          "tls": "default certificate validation",
-          "loader": true,
-          "allow_raw": true,
-          "csp_present": true,
-          "canonical_url": false,
-          "sha256": "aed49bed41807d5ba3e76796da3a86dc3df12bbfe720582382f597a0f45df1fa"
-        },
-        {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/advisories.html",
-          "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/advisories.html",
-          "http": 200,
-          "bytes": 4319,
-          "tls": "default certificate validation",
-          "loader": true,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": false,
-          "sha256": "09324c2d0a2b5138f2962bc70611d6ab0123aeea73ab923cc878802ad13fb0cb"
-        },
-        {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js",
-          "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js",
-          "http": 200,
-          "bytes": 10163,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": true,
-          "sha256": "9e6013f4efb7c65490a0a1dc33f1a48d42f85eceeadc55b0017580bbae3fe9f0"
-        },
-        {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/advisories.js",
-          "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/advisories.js",
-          "http": 200,
-          "bytes": 7411,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": false,
-          "sha256": "ebc6a6c22e748caff1b9d6e6fa7f5294b237039bc08800ce3f98df99e8e194af"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?audit=1798851002799626554",
-          "final_url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?audit=1798851002799626554",
-          "http": 200,
-          "bytes": 37755,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": true,
-          "canonical_url": false,
-          "sha256": "a2cb733d865801bdc31845f459883a836f49be763af2fadb018868234c81d6af",
-          "raw_canonical": true,
-          "raw_semantic": true,
-          "revision": "12576c36daf47a9c"
-        }
-      ],
-      "csp_review": "Both homepages allow raw.githubusercontent.com in observed CSP; advisory routes have no observed CSP header/meta; cloud Chrome rendered the new canonical revision and current advisory verification time on both.",
-      "direct_safari": "Owner's independent GitHub Pages iPhone test previously passed; prior chatgpt.site iPhone TLS error not independently retested.",
-      "notes": "No new verified disease totals or changed travel classification. Sites maintenance status uses bundled fallback while canonical figures and advisory revision match main."
     }
   },
   "last_successful_validation": {
@@ -293,5 +134,5 @@
     ]
   },
   "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "c801fd125eee22cc"
+  "revision": "c26297c0e5554e66"
 }
