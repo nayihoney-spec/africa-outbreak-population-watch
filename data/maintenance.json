@@ -5,10 +5,10 @@
   "advisory_status": "blocked",
   "advisory_checked_at": "2027-01-01T19:47:28.957647+00:00",
   "cloud_audit": {
-    "checked_at": "2027-01-01T18:53:58+00:00",
-    "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; new INSP N230 report retrieved; INSP N228 internal conflict and N229 alternate edition documented; no new approval; previous published counts retained",
-    "revision": "d47ce16b9bcdbb7e",
-    "previous_audit": "data/audits/2027-01-01T1248Z.json",
+    "checked_at": "2027-01-02T00:49:00+00:00",
+    "status": "Counts blocked; 11 official alert classifications reverified, 5 pending; N230 reread, no newer comparable official report or changed risk grade verified; previous published counts retained.",
+    "revision": "12576c36daf47a9c",
+    "previous_audit": "data/audits/2027-01-01T1853Z.json",
     "counts": {
       "status": "blocked",
       "reason": "CDC/ECDC DRC mismatch; INSP N230 is newer but cannot satisfy CDC/ECDC gate; INSP N228 narrative 14,196 versus tables 14,195, Ministry N229 internal count 14,259 versus 14,256; N227 discrepancy persists. Retain last-good counts.",
@@ -17,10 +17,10 @@
       "as_of": "2026-12-15",
       "verification_checked_at": "2026-12-18T18:54:04.533187+00:00"
     },
-    "audit_path": "data/audits/2027-01-01T1853Z.json",
+    "audit_path": "data/audits/2027-01-02T0049Z.json",
     "advisories": {
-      "checked_at": "2027-01-01T18:53:58+00:00",
-      "audit_path": "data/audits/2027-01-01T1853Z.json",
+      "checked_at": "2027-01-02T00:49:00+00:00",
+      "audit_path": "data/audits/2027-01-02T0049Z.json",
       "verified": [
         "US",
         "GB",
@@ -42,15 +42,17 @@
         "MY"
       ],
       "blocked": {
-        "ES": "Configured registry unavailable; current exact destination direct request timed out; prior verified Jan 1 body (Aug 18 update) retained, no explicit grade.",
         "PT": "Configured registry retrieval failed; no verified destination classification.",
         "MO": "Official registry reread, latest 26 November reminder target inaccessible; no explicit grade."
       },
       "material_changes": [],
       "recovered": [
-        "AU official destination body verified through web after local adapter timeout",
-        "US official destination body verified despite previous Actions adapter HTTP 403"
-      ]
+        "US official body now verified by current local collector after Actions HTTP 403",
+        "ES destination body recovered; classification still pending; registry remains blocked"
+      ],
+      "registry_blocked": {
+        "ES": "Configured registry unavailable; exact destination body recovered via HTTPS, current Jan 2 and updated Aug 18; nonessential travel discouraged, no explicit grade."
+      }
     },
     "drc_review": {
       "report": 230,
@@ -85,184 +87,24 @@
           "url": "https://www.who.int/westernpacific/publications/i/item/B10003",
           "status": "body_read",
           "evidence": "WHO December 29 Ervebo guidance, SAGE review Dec 15; insufficient evidence for programmatic BVD use; research emphasis.",
-          "reference": "turn391657465view7",
-          "checked_at": "2027-01-01T18:53:58+00:00",
+          "reference": "turn671114997view7",
+          "checked_at": "2027-01-02T00:49:00+00:00",
           "sha256": "b2ea9dfa2931b9914f071b417033eea0e3f14bed9e583aecdbdb7b4b6fdad1b6",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         },
         {
           "url": "https://cdn.who.int/media/docs/default-source/immunization/ebola/sage-recs_ervebo_bvd_20dec2026_24dec2026.pdf",
           "status": "official_pdf_body_read",
-          "additional_reference": "turn569722049view1",
           "evidence": "Direct PDF body reread, dated December 24, landing page December 29. SAGE reviewed December 15; insufficient evidence for programmatic use of Ervebo against BVD, use only in research protocols; separate Zaire EVD preventive vaccination context.",
-          "prior_status": "official_pdf_body_read",
+          "checked_at": "2027-01-02T00:49:00+00:00",
           "response_bytes_sha256": "c7b321f4b8424a5211f6941d3b031a00d0d49dfddd52946e1be497d9db69103f",
           "response_bytes": 376914,
-          "transport": "Direct HTTPS with normal certificate validation; source body inspected",
-          "checked_at": "2027-01-01T18:53:58+00:00",
+          "transport": "Direct HTTPS with normal certificate validation; body inspected",
           "sha256": "402e0f418ea53724d5ddaedb2f7ae65321926371b9240eef0f231c75dc51b5ce",
           "hash_scope": "recorded evidence excerpt/summary; not original response bytes"
         }
       ],
-      "prior_full_pdf_review": "data/audits/2027-01-01T1248Z.json"
-    },
-    "publication_readback": {
-      "checked_at": "2027-01-01T18:55:39Z",
-      "canonical_commit": "05cdc13f9e0f40afb1b3fd2725f4ca46c8ff8e13",
-      "revision": "d47ce16b9bcdbb7e",
-      "github_canonical_blob_sha": "5461771e29fa807559fde4018843d8e339c3186a",
-      "github_commit_files_exact": 5,
-      "github_main_canonical_exact": true,
-      "github_connector_raw_exact": true,
-      "public_raw_https_bytes_exact": true,
-      "Sites": {
-        "https_homepage_rendered": true,
-        "rendered_revision": "d47ce16b",
-        "figures": [
-          13392,
-          6710
-        ],
-        "advisory_page_rendered": true,
-        "advisory_results": 45,
-        "advisory_rendered_revision": "d47ce16b",
-        "advisory_verified_time": "2027-01-01T18:53:58+00:00",
-        "loader_present": true,
-        "csp_allows_raw": true,
-        "maintenance_fallback_label": true
-      },
-      "GitHub_Pages": {
-        "https_homepage_rendered": true,
-        "rendered_revision": "d47ce16b",
-        "figures": [
-          13392,
-          6710
-        ],
-        "advisory_page_rendered": true,
-        "advisory_results": 45,
-        "advisory_rendered_revision": "d47ce16b",
-        "advisory_verified_time": "2027-01-01T18:53:58+00:00",
-        "loader_present": true,
-        "csp_allows_raw": true,
-        "maintenance_fallback_label": false,
-        "deployment_run": 53183768493,
-        "deployment_conclusion": "success"
-      },
-      "http_tls_checks": [
-        {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
-          "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/",
-          "http": 200,
-          "bytes": 4945,
-          "tls": "default certificate validation",
-          "loader": true,
-          "allow_raw": true,
-          "csp_present": true,
-          "canonical_url": false,
-          "sha256": "2d34d5580ab35788985aa9f3df3d86c91827775c4e0ef60d46cd318d33f21660"
-        },
-        {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/advisories.html",
-          "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/pages/advisories",
-          "http": 200,
-          "bytes": 5433,
-          "tls": "default certificate validation",
-          "loader": true,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": false,
-          "sha256": "098d7c4fda9b3763ff96dcda17d2e172a0ca5aa49aacacae4bc0713c8c6c50c7"
-        },
-        {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js",
-          "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/data-client.js",
-          "http": 200,
-          "bytes": 9277,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": true,
-          "sha256": "a9b5fdbbfa9dd23f9a8ae2d7af73463b4e0876d196f107d2c81387b4ca6da3f9"
-        },
-        {
-          "url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/advisories.js",
-          "final_url": "https://africa-outbreak-population-watch.nayihoney.chatgpt.site/assets/advisories.js",
-          "http": 200,
-          "bytes": 7411,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": false,
-          "sha256": "ebc6a6c22e748caff1b9d6e6fa7f5294b237039bc08800ce3f98df99e8e194af"
-        },
-        {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/",
-          "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/",
-          "http": 200,
-          "bytes": 3831,
-          "tls": "default certificate validation",
-          "loader": true,
-          "allow_raw": true,
-          "csp_present": true,
-          "canonical_url": false,
-          "sha256": "aed49bed41807d5ba3e76796da3a86dc3df12bbfe720582382f597a0f45df1fa"
-        },
-        {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/advisories.html",
-          "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/pages/advisories.html",
-          "http": 200,
-          "bytes": 4319,
-          "tls": "default certificate validation",
-          "loader": true,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": false,
-          "sha256": "09324c2d0a2b5138f2962bc70611d6ab0123aeea73ab923cc878802ad13fb0cb"
-        },
-        {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js",
-          "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/data-client.js",
-          "http": 200,
-          "bytes": 10163,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": true,
-          "sha256": "9e6013f4efb7c65490a0a1dc33f1a48d42f85eceeadc55b0017580bbae3fe9f0"
-        },
-        {
-          "url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/advisories.js",
-          "final_url": "https://nayihoney-spec.github.io/africa-outbreak-population-watch/assets/advisories.js",
-          "http": 200,
-          "bytes": 7411,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": false,
-          "canonical_url": false,
-          "sha256": "ebc6a6c22e748caff1b9d6e6fa7f5294b237039bc08800ce3f98df99e8e194af"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?audit=1798829660374476874",
-          "final_url": "https://raw.githubusercontent.com/nayihoney-spec/africa-outbreak-population-watch/main/data/published.json?audit=1798829660374476874",
-          "http": 200,
-          "bytes": 37944,
-          "tls": "default certificate validation",
-          "loader": false,
-          "allow_raw": false,
-          "csp_present": true,
-          "canonical_url": false,
-          "sha256": "369fdfaa9ad5e159af79990e5bcec0126b5f82b7f5e88c11d2f441faf3936e98",
-          "raw_canonical": true,
-          "raw_semantic": true,
-          "revision": "d47ce16b9bcdbb7e"
-        }
-      ],
-      "csp_review": "Both homepages explicitly permit raw.githubusercontent.com in CSP; advisory routes have no CSP meta/header in observed responses, but live browsers rendered new canonical revision and exact verified dates on both.",
-      "direct_safari": "Owner previously verified independent GitHub Pages entrance on iPhone; original Sites direct Safari secure connection issue not independently retested.",
-      "notes": "New N230 and prior report discrepancy audit committed; counts intentionally unchanged. Sites maintenance status uses bundled fallback while canonical figures and advisory revision match main."
+      "prior_full_pdf_review": "data/audits/2027-01-01T1853Z.json"
     }
   },
   "last_successful_validation": {
@@ -293,5 +135,5 @@
     ]
   },
   "error": "CDC/ECDC counts differ; retain published bundle for review",
-  "revision": "6e849a01db4b3e8f"
+  "revision": "12576c36daf47a9c"
 }
